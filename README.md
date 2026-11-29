@@ -19,7 +19,7 @@
 <a href="https://ychenfen.github.io/a-share-daily/"><img alt="A-Share Pulse 市场天气台" src="assets/social-preview.png"></a>
 
 > [!NOTE]
-> **⚪ 休市 / 未开盘** · 目标日未开市或尚未产生行情，最近交易日 2026-11-27 · 最后检查 `2026-11-29 18:07`（北京时间）
+> **⚪ 休市 / 未开盘** · 目标日未开市或尚未产生行情，最近交易日 2026-11-27 · 最后检查 `2026-11-29 20:27`（北京时间）
 
 [🌐 在线大屏](https://ychenfen.github.io/a-share-daily/) · [一键生成自己的版本](https://github.com/ychenfen/a-share-daily/generate) · [最新 JSON](data/latest.json) · [运行状态](data/status.json) · [完整历史](data/) · [数据字典](docs/DATA_SCHEMA.md) · [自动任务](https://github.com/ychenfen/a-share-daily/actions) · [讨论区](https://github.com/ychenfen/a-share-daily/discussions) · [路线图](ROADMAP.md) · [参与贡献](CONTRIBUTING.md)
 
@@ -94,10 +94,10 @@
 
 | 事件线索 | 宏观传导 | A 股映射 | 观察指标 | 失效条件 |
 | --- | --- | --- | --- | --- |
-| 央行与利率（1 条） | 政策利率预期 → 美债收益率与美元 → 全球流动性 | 高估值成长、券商、地产与人民币敏感资产 | 美债10Y 4.94%（最近有效值） / 美元指数 104.04 / +0.24%（最新） / USD/CNH 6.6551 / -0.10%（最新） | 失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。 |
-| 通胀与就业（1 条） | 通胀与就业数据 → 降息路径与实际利率 → 估值折现率 | 成长估值、可选消费、资源品与利率敏感板块 | 美债10Y 4.94%（最近有效值） / 美元指数 104.04 / +0.24%（最新） / 纳斯达克 24,129.50 / +2.31%（最新） | 失效条件：若实际利率与美元反向运行，单条数据不应直接外推为持续风格切换。 |
+| 通胀与就业（3 条） | 通胀与就业数据 → 降息路径与实际利率 → 估值折现率 | 成长估值、可选消费、资源品与利率敏感板块 | 美债10Y 4.94%（最近有效值） / 美元指数 104.04 / +0.24%（最新） / 纳斯达克 24,129.50 / +2.31%（最新） | 失效条件：若实际利率与美元反向运行，单条数据不应直接外推为持续风格切换。 |
+| 央行与利率（2 条） | 政策利率预期 → 美债收益率与美元 → 全球流动性 | 高估值成长、券商、地产与人民币敏感资产 | 美债10Y 4.94%（最近有效值） / 美元指数 104.04 / +0.24%（最新） / USD/CNH 6.6551 / -0.10%（最新） | 失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。 |
+| 商品与成本（2 条） | 商品价格 → 输入成本与通胀预期 → 企业利润分配 | 能源、化工、有色、航空运输与中下游成本敏感行业 | 原油 83.25 / -0.52%（最新） / 黄金 3,684.27 / +3.36%（最新） / 美债10Y 4.94%（最近有效值） | 失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。 |
 | 科技与产业（1 条） | 科技盈利与估值 → 全球成长风格 → 风险偏好扩散 | 半导体、算力、通信与其他高估值成长方向 | 纳斯达克 24,129.50 / +2.31%（最新） / 富时A50 13,052.90 / -0.08%（最新） / 美债10Y 4.94%（最近有效值） | 失效条件：若纳指走弱、A50 不确认或长端利率继续上行，主题热度不等于趋势。 |
-| 商品与成本（1 条） | 商品价格 → 输入成本与通胀预期 → 企业利润分配 | 能源、化工、有色、航空运输与中下游成本敏感行业 | 原油 83.25 / -0.52%（最新） / 黄金 3,684.27 / +3.36%（最新） / 美债10Y 4.94%（最近有效值） | 失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。 |
 | 美元与人民币（1 条） | 美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好 | 外资敏感权重、航空造纸、出口链与离岸中国资产 | 美元指数 104.04 / +0.24%（最新） / USD/CNH 6.6551 / -0.10%（最新） / 富时A50 13,052.90 / -0.08%（最新） | 失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。 |
 
 ### 研究观察
@@ -107,9 +107,10 @@
 
 ### 新闻雷达
 
-- [下周全球市场迎来多重考验！非农恐撼动美联储加息预期 黄仁勋国会听证会或再掀抛售潮 黄金、美元、比特币和原油如何走？](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdjhqZUZDVGhhaEtGZmN3MjhWUEJNSTlDUXJKYnc3Z3h6d2V4YjJRV21oRVR3cG1GT1QtOXNCWDZNanlpdTBSdTJpZlJ3aGZfTFJtQmx2Q1FCSVE5WXNkZUlUR3RtVFE2UmJCS2RrOWZyU1NSNW9sQXRlSHlwdkZkSmhNcGlkVk5N?oc=5) · Sohu
+- [下周外盘看点丨非农数据如何影响美联储，黄仁勋将出席美国国会听证会](https://news.google.com/rss/articles/CBMiU0FVX3lxTE13bGpDZExGVThPcmxuX1FxX1d3QkZBLXREZnlmdWEzRXNFWVAzejkwWnhBakJtZHNnWlNWak1IVTVHNTdqQXVsdWNNdzczeDNxa0VZ?oc=5) · 第一财经
 - [【美股盘前】市场关注沃什讲话，光通信与存储股普跌，PayPal暴跌超16%，迈威尔科技跌超8%](https://news.google.com/rss/articles/CBMixgFBVV95cUxPUXd5M1BIM2FnUHBla2RYWmZKVHpIRWpXWUpDZkMzVFJRWkgtb2xyVHFnOGZlQjhtTGQ2TXlwQzFnWF85MnQwZGpBRXZtcWUzM2pDdTA4dG9nWTlvbGVnVl9nVWg2NWFGcHZSWFFza3V5SjNVaGNObEJMQlM5SWRsWGZPdGtxMEZZX0J3TG03bXIxdTdCZjNKbTZxaTh6c1d0UG5kOFlUVnNhYTJId1RULXQ1N29yMzdYWU5NMlRfQ3VGMl81MGc?oc=5) · TradingKey
-- [胡塞武装袭击致沙特主权基金大楼受损 贵金属价格重挫银价跌近5% \| 环球市场](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5OSUdaUFM0Y254VGd1UU9iV0lQbXQ4Y18yQk9xUHFMNndUcjhiaVl1QzM1UjUwS3Rrb2lfZmFFRHFYcXo0OUxXZw?oc=5) · 财联社
+- [下周全球市场迎来多重考验！非农恐撼动美联储加息预期 黄仁勋国会听证会或再掀抛售潮 黄金、美元、比特币和原油如何走？](https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXhaRWZ6bGlRMmtwS2NKeEU1ZWdNVzVybWRhb0o0WFFOUUNHMV9SVlRXOFZjQjFnTVBxYzI0eWN4U19JblJfY1NWRzRiZGJQcHNRc1dVbEhPODY3aWNHTkMzcXUydGRTVkR6OUM1em1Sa01LVkd6QmQ3SVpmLVJlUUNKanJWYkFWU01nV29lZU1meml1ZmM0M0NOOXA0T2JRZi1rYlMyY1BINFByMGxiWTV3TGs?oc=5) · FX168财经
+- [一周展望：非农数据即将炸场！黄金能否“乘风破浪”？](https://news.google.com/rss/articles/CBMinwFBVV95cUxPSXdDeG9lSmdXM0ZIeUVRRlZDMmtBUzVreE1oZmkzMnpQVjhRREF6QXE5YWdGaUI0QzZEYW9RVHhwZ2tUTmRuY2NPVE83RkkwYTdWZzBPLUY1Z0pQb3cxaUFxOEVKSW9UTXNITjc4T1BTaW55ZUw0aklYNS0yanNIZEZtRW13VG55R29VbnI1dDB4MzZ4TzZDanZPQUpPY0k?oc=5) · 富途牛牛
 
 方法：透明规则评分：A股动量、市场宽度、短线情绪、外围股市、A50先行、美元与人民币、VIX、美债10Y和新闻标题低权重语气；黄金与原油只作背景，事件传导链不直接计分。
 
