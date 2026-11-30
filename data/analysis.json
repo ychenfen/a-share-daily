@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30 04:40",
-  "score": 58,
+  "generated_at": "2026-11-30 11:25",
+  "score": 56,
   "stance": "积极但不追高",
   "color": "#c9211e",
   "confidence": "中",
@@ -27,8 +27,8 @@
     },
     {
       "label": "外围股市",
-      "value": "6 个市场均值 +1.62%",
-      "contribution": 11.3,
+      "value": "6 个市场均值 +1.29%",
+      "contribution": 9.0,
       "note": "衡量隔夜风险偏好共振"
     },
     {
@@ -39,8 +39,8 @@
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6551 (-0.10%) / DXY 104.04 (+0.24%)",
-      "contribution": -0.0,
+      "value": "USD/CNH 6.6535 (-0.04%) / DXY 104.19 (+0.22%)",
+      "contribution": -0.7,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -57,8 +57,8 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 0 / 风险词 1",
-      "contribution": -2,
+      "value": "正向词 0 / 风险词 0",
+      "contribution": 0,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
@@ -68,16 +68,10 @@
   ],
   "news_tone": {
     "positive_hits": 0,
-    "negative_hits": 1,
-    "score": -2
+    "negative_hits": 0,
+    "score": 0
   },
   "news": [
-    {
-      "title": "A股，重要调整！证监会发声，央行发布重要报告！美联储加息动态，多个经济数据来袭！",
-      "source": "富途牛牛",
-      "published": "Sun, 29 Nov 2026 12:43:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1nQnY1N3ZyV1hEd1NOZ09lcENyV1AwV1FTUjBuVU5Pa04wc3RZYzRKNTRXRXZDNEtfczlVVTg2SmZwYzVsTkpCVDJFOWJEa1BL?oc=5"
-    },
     {
       "title": "下周外盘看点丨非农数据如何影响美联储，黄仁勋将出席美国国会听证会",
       "source": "第一财经",
@@ -89,7 +83,7 @@
     {
       "key": "central_bank",
       "label": "央行与利率",
-      "headline_count": 2,
+      "headline_count": 1,
       "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
       "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
       "watch": [
@@ -102,23 +96,18 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "104.04 / +0.24%",
+          "value": "104.19 / +0.22%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6551 / -0.10%",
+          "value": "6.6535 / -0.04%",
           "state": "fresh"
         }
       ],
       "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
       "headlines": [
-        {
-          "title": "A股，重要调整！证监会发声，央行发布重要报告！美联储加息动态，多个经济数据来袭！",
-          "source": "富途牛牛",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1nQnY1N3ZyV1hEd1NOZ09lcENyV1AwV1FTUjBuVU5Pa04wc3RZYzRKNTRXRXZDNEtfczlVVTg2SmZwYzVsTkpCVDJFOWJEa1BL?oc=5"
-        },
         {
           "title": "下周外盘看点丨非农数据如何影响美联储，黄仁勋将出席美国国会听证会",
           "source": "第一财经",
@@ -142,7 +131,7 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "104.04 / +0.24%",
+          "value": "104.19 / +0.22%",
           "state": "fresh"
         },
         {

@@ -1,21 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30 04:40",
+  "generated_at": "2026-11-30 11:25",
   "status": {
     "schema_version": 1,
-    "checked_at": "2026-11-30 04:40",
-    "slot": "night",
-    "slot_label": "夜间校验",
+    "checked_at": "2026-11-30 11:25",
+    "slot": "overnight",
+    "slot_label": "外围收盘",
     "target_date": "2026-11-30",
-    "market_data_date": "2026-11-27",
-    "market_state": "non_trading",
-    "pulse_updated": false,
+    "market_data_date": "2026-11-30",
+    "market_state": "live",
+    "pulse_updated": true,
     "daily_updated": false,
-    "message": "目标日未开市或尚未产生行情，最近交易日 2026-11-27"
+    "pulse_file": "data/pulses/2026-11.csv",
+    "message": "外围收盘已更新"
   },
   "global": {
     "schema_version": 1,
-    "generated_at": "2026-11-30 04:40",
+    "generated_at": "2026-11-30 11:25",
     "markets": [
       {
         "code": "SPX",
@@ -58,11 +59,11 @@
         "name": "恒生指数",
         "region": "中国香港",
         "kind": "index",
-        "close": 22694.77,
-        "pct": 2.11,
-        "change": 467.89,
-        "previous_close": 22226.88,
-        "quote_time": "2026/11/27 18:30:57",
+        "close": 22725.2,
+        "pct": 0.13,
+        "change": 30.43,
+        "previous_close": 22694.77,
+        "quote_time": "2026/11/30 11:10:24",
         "stale": false
       },
       {
@@ -97,11 +98,11 @@
         "region": "中国离岸",
         "kind": "future",
         "role": "scored",
-        "close": 13052.9,
-        "pct": -0.07731761463676268,
-        "change": -10.100000000000364,
+        "close": 13052.4,
+        "pct": -0.08114521932175434,
+        "change": -10.600000000000364,
         "previous_close": 13063.0,
-        "quote_time": "2026-11-28 05:14:28",
+        "quote_time": "2026-11-30 11:25:50",
         "stale": false
       },
       {
@@ -110,11 +111,11 @@
         "region": "中国离岸",
         "kind": "fx",
         "role": "scored",
-        "close": 6.6551,
-        "pct": -0.09607445770472012,
-        "change": -0.006400000000000183,
-        "previous_close": 6.6615,
-        "quote_time": "2026-11-28 05:59:47",
+        "close": 6.6535,
+        "pct": -0.03605823404798647,
+        "change": -0.0023999999999997357,
+        "previous_close": 6.6559,
+        "quote_time": "2026-11-30 11:25:36",
         "stale": false
       },
       {
@@ -123,11 +124,11 @@
         "region": "全球",
         "kind": "index",
         "role": "scored",
-        "close": 104.0401,
-        "pct": 0.2378768551311694,
-        "change": 0.24689999999999657,
-        "previous_close": 103.7932,
-        "quote_time": "2026-11-28 05:59:00",
+        "close": 104.1942,
+        "pct": 0.223543647762936,
+        "change": 0.23239999999999839,
+        "previous_close": 103.9618,
+        "quote_time": "2026-11-30 11:25:45",
         "stale": false
       },
       {
@@ -136,11 +137,11 @@
         "region": "全球商品",
         "kind": "future",
         "role": "context",
-        "close": 3684.27,
-        "pct": 3.3571789261067186,
-        "change": 119.67000000000007,
-        "previous_close": 3564.6,
-        "quote_time": "2026-11-28 03:44:58",
+        "close": 3699.344,
+        "pct": 0.8407796101949083,
+        "change": 30.84400000000005,
+        "previous_close": 3668.5,
+        "quote_time": "2026-11-30 11:25:49",
         "stale": false
       },
       {
@@ -149,11 +150,11 @@
         "region": "全球商品",
         "kind": "future",
         "role": "context",
-        "close": 83.246,
-        "pct": -0.518642447418749,
-        "change": -0.4340000000000117,
-        "previous_close": 83.68,
-        "quote_time": "2026-11-28 03:44:59",
+        "close": 83.827,
+        "pct": 0.8991333654309042,
+        "change": 0.7469999999999999,
+        "previous_close": 83.08,
+        "quote_time": "2026-11-30 11:25:47",
         "stale": false
       }
     ],
@@ -195,8 +196,8 @@
   },
   "analysis": {
     "schema_version": 1,
-    "generated_at": "2026-11-30 04:40",
-    "score": 58,
+    "generated_at": "2026-11-30 11:25",
+    "score": 56,
     "stance": "积极但不追高",
     "color": "#c9211e",
     "confidence": "中",
@@ -222,8 +223,8 @@
       },
       {
         "label": "外围股市",
-        "value": "6 个市场均值 +1.62%",
-        "contribution": 11.3,
+        "value": "6 个市场均值 +1.29%",
+        "contribution": 9.0,
         "note": "衡量隔夜风险偏好共振"
       },
       {
@@ -234,8 +235,8 @@
       },
       {
         "label": "美元与人民币",
-        "value": "USD/CNH 6.6551 (-0.10%) / DXY 104.04 (+0.24%)",
-        "contribution": -0.0,
+        "value": "USD/CNH 6.6535 (-0.04%) / DXY 104.19 (+0.22%)",
+        "contribution": -0.7,
         "note": "美元走弱与人民币走强通常缓解外部流动性压力"
       },
       {
@@ -252,8 +253,8 @@
       },
       {
         "label": "新闻语气",
-        "value": "正向词 0 / 风险词 1",
-        "contribution": -2,
+        "value": "正向词 0 / 风险词 0",
+        "contribution": 0,
         "note": "标题关键词只做低权重提示，不代替事实核验"
       }
     ],
@@ -263,16 +264,10 @@
     ],
     "news_tone": {
       "positive_hits": 0,
-      "negative_hits": 1,
-      "score": -2
+      "negative_hits": 0,
+      "score": 0
     },
     "news": [
-      {
-        "title": "A股，重要调整！证监会发声，央行发布重要报告！美联储加息动态，多个经济数据来袭！",
-        "source": "富途牛牛",
-        "published": "Sun, 29 Nov 2026 12:43:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1nQnY1N3ZyV1hEd1NOZ09lcENyV1AwV1FTUjBuVU5Pa04wc3RZYzRKNTRXRXZDNEtfczlVVTg2SmZwYzVsTkpCVDJFOWJEa1BL?oc=5"
-      },
       {
         "title": "下周外盘看点丨非农数据如何影响美联储，黄仁勋将出席美国国会听证会",
         "source": "第一财经",
@@ -284,7 +279,7 @@
       {
         "key": "central_bank",
         "label": "央行与利率",
-        "headline_count": 2,
+        "headline_count": 1,
         "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
         "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
         "watch": [
@@ -297,23 +292,18 @@
           {
             "code": "DXY",
             "label": "美元指数",
-            "value": "104.04 / +0.24%",
+            "value": "104.19 / +0.22%",
             "state": "fresh"
           },
           {
             "code": "USDCNH",
             "label": "USD/CNH",
-            "value": "6.6551 / -0.10%",
+            "value": "6.6535 / -0.04%",
             "state": "fresh"
           }
         ],
         "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
         "headlines": [
-          {
-            "title": "A股，重要调整！证监会发声，央行发布重要报告！美联储加息动态，多个经济数据来袭！",
-            "source": "富途牛牛",
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1nQnY1N3ZyV1hEd1NOZ09lcENyV1AwV1FTUjBuVU5Pa04wc3RZYzRKNTRXRXZDNEtfczlVVTg2SmZwYzVsTkpCVDJFOWJEa1BL?oc=5"
-          },
           {
             "title": "下周外盘看点丨非农数据如何影响美联储，黄仁勋将出席美国国会听证会",
             "source": "第一财经",
@@ -337,7 +327,7 @@
           {
             "code": "DXY",
             "label": "美元指数",
-            "value": "104.04 / +0.24%",
+            "value": "104.19 / +0.22%",
             "state": "fresh"
           },
           {
@@ -362,11 +352,11 @@
   },
   "scorecard": {
     "schema_version": 1,
-    "generated_at": "2026-11-30 04:40",
+    "generated_at": "2026-11-30 11:25",
     "method": "真实运行信号的前向检验；不使用回填的全球与新闻数据伪造历史成绩。",
     "status": "ready",
     "minimum_samples": 20,
-    "signal_count": 357,
+    "signal_count": 358,
     "matured_1d": 343,
     "directional_1d": 300,
     "hit_rate_1d": 44.7,
@@ -403,14 +393,39 @@
       }
     ],
     "current": {
-      "captured_at": "2026-11-30 04:40",
-      "slot": "night",
-      "score": "58",
+      "captured_at": "2026-11-30 11:25",
+      "slot": "overnight",
+      "score": "56",
       "stance": "积极但不追高",
       "confidence": "中",
       "health": "markets,us10y,vix"
     },
     "recent": [
+      {
+        "captured_at": "2026-11-30 11:25",
+        "slot": "overnight",
+        "signal_date": "2026-11-30",
+        "market_asof_date": "2026-11-30",
+        "score": "56",
+        "stance": "积极但不追高",
+        "confidence": "中",
+        "sh_close": "3606.49",
+        "sh_pct": "3.73",
+        "global_avg": "1.2877",
+        "a50_pct": "-0.08114521932175434",
+        "usdcnh": "6.6535",
+        "usdcnh_pct": "-0.03605823404798647",
+        "dxy": "104.1942",
+        "dxy_pct": "0.223543647762936",
+        "vix": "15.44",
+        "us10y": "4.94",
+        "health": "markets,us10y,vix",
+        "return_1d": null,
+        "return_3d": null,
+        "return_5d": null,
+        "direction": 1,
+        "hit_1d": null
+      },
       {
         "captured_at": "2026-11-30 04:40",
         "slot": "night",
@@ -885,31 +900,6 @@
         "return_5d": null,
         "direction": -1,
         "hit_1d": false
-      },
-      {
-        "captured_at": "2026-11-26 12:08",
-        "slot": "overnight",
-        "signal_date": "2026-11-26",
-        "market_asof_date": "2026-11-26",
-        "score": "-23",
-        "stance": "谨慎防守",
-        "confidence": "中",
-        "sh_close": "3634.35",
-        "sh_pct": "-0.59",
-        "global_avg": "0.491",
-        "a50_pct": "0.5933360096346929",
-        "usdcnh": "6.6641",
-        "usdcnh_pct": "-0.06897896141676574",
-        "dxy": "103.8156",
-        "dxy_pct": "0.09323276664137126",
-        "vix": "15.44",
-        "us10y": "4.94",
-        "health": "markets,us10y,vix",
-        "return_1d": 3.73,
-        "return_3d": null,
-        "return_5d": null,
-        "direction": -1,
-        "hit_1d": false
       }
     ],
     "disclaimer": "样本量不足时不展示结论；历史表现不代表未来收益。"
@@ -959,29 +949,29 @@
     }
   },
   "latest_pulse": {
-    "captured_at": "2026-11-29 00:07",
-    "slot": "close",
-    "date": "2026-11-27",
-    "上证指数_close": "3606.49",
-    "深证成指_close": "10814.02",
-    "创业板指_close": "2443.96",
-    "沪深300_close": "4063.06",
-    "科创50_close": "1346.25",
-    "上证指数_pct": "3.73",
-    "深证成指_pct": "7.24",
-    "创业板指_pct": "11.61",
-    "沪深300_pct": "4.17",
-    "科创50_pct": "15.07",
-    "amount_yi": "19997.9",
-    "up": "5456",
-    "down": "182",
-    "flat": "15",
-    "limit_up": "417",
-    "limit_down": "0",
-    "broken": "42",
-    "broken_rate": "9.2",
-    "max_streak": "9",
-    "streak_2plus": "38"
+    "captured_at": "2026-11-30 11:25",
+    "slot": "overnight",
+    "date": "2026-11-30",
+    "上证指数_close": "3649.96",
+    "深证成指_close": "11041.62",
+    "创业板指_close": "2502.48",
+    "沪深300_close": "4091.47",
+    "科创50_close": "1401.68",
+    "上证指数_pct": "1.21",
+    "深证成指_pct": "2.10",
+    "创业板指_pct": "2.39",
+    "沪深300_pct": "0.70",
+    "科创50_pct": "4.12",
+    "amount_yi": "14358.6",
+    "up": "4723",
+    "down": "784",
+    "flat": "148",
+    "limit_up": "",
+    "limit_down": "",
+    "broken": "",
+    "broken_rate": "",
+    "max_streak": "",
+    "streak_2plus": ""
   },
   "sectors": {
     "date": "2026-11-27",
