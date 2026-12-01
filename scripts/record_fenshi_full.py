@@ -43,33 +43,36 @@ CORE_INDICES = [
 ]
 
 _TLS = threading.local()
+_SSL_CTX = ssl.create_default_context()
+MIN_ARCHIVE_START_DATE = "2026-11-23"
 
 
-def http_get(url, decode="utf-8", timeout=12, retries=2):
-    """线程安全的零依赖 HTTP GET，失败带指数退避与 curl 回落。"""
+def http_get(url, decode="utf-8", timeout=12, retries=2, use_curl=True):
+    """线程安全的零依赖 HTTP GET，失败带指数退避与可选 curl 回落。"""
     headers = {"User-Agent": snapshot.UA}
     last_err = None
     for attempt in range(retries + 1):
         try:
             req = urllib.request.Request(url, headers=headers)
-            ctx = ssl.create_default_context()
-            with urllib.request.urlopen(req, timeout=timeout, context=ctx) as resp:
+            with urllib.request.urlopen(req, timeout=timeout, context=_SSL_CTX) as resp:
                 return resp.read().decode(decode, errors="replace")
         except (urllib.error.URLError, OSError, ssl.SSLError) as err:
             last_err = err
             if attempt == retries:
-                try:
-                    out = subprocess.run(
-                        ["curl", "-sS", "--compressed", "--max-time", str(timeout),
-                         "-H", f"User-Agent: {snapshot.UA}", url],
-                        capture_output=True, timeout=timeout + 8, check=True,
-                    ).stdout
-                    if out.strip():
-                        return out.decode(decode, errors="replace")
-                except Exception as curl_err:
-                    last_err = curl_err
+                if use_curl:
+                    curl_timeout = max(4, min(int(timeout), 8))
+                    try:
+                        out = subprocess.run(
+                            ["curl", "-sS", "--compressed", "--max-time", str(curl_timeout),
+                             "-H", f"User-Agent: {snapshot.UA}", url],
+                            capture_output=True, timeout=curl_timeout + 5, check=True,
+                        ).stdout
+                        if out.strip():
+                            return out.decode(decode, errors="replace")
+                    except Exception as curl_err:
+                        last_err = curl_err
             else:
-                time.sleep(0.4 * (attempt + 1))
+                time.sleep(0.35 * (attempt + 1))
     raise RuntimeError(f"GET 失败: {url} ({last_err})")
 
 
@@ -98,11 +101,53 @@ def code_to_qq(code):
     return f"sz{c}"
 
 
-def detect_latest_trading_date():
+def detect_recent_trading_window():
+    """从上证指数 5 日分时提取已收盘交易日列表（含 15:00 收盘柱）与盘面最新交易日。
+
+    防呆目的：
+    1. 若 GitHub Actions 定时任务因排队延迟在次日盘中（09:15-14:59）才唤醒，
+       未出现 15:00 柱的盘中日期不会入选 completed_dates，彻底杜绝半日残缺分时覆盖；
+    2. 同时返回近 5 个已收盘交易日，供工作流自动巡检并补齐前序漏录日期。
+    """
+    url = (
+        "https://push2his.eastmoney.com/api/qt/stock/trends2/get"
+        "?secid=1.000001"
+        "&fields1=f1,f2,f3,f4,f5,f6,f7,f8,f9,f10,f11,f12,f13"
+        "&fields2=f51,f52,f53,f54,f55,f56,f57,f58"
+        "&ndays=5&iscr=1"
+    )
+    try:
+        j = json.loads(http_get(url, timeout=10, retries=2, use_curl=True))
+        trends = (j.get("data") or {}).get("trends") or []
+        by_date = {}
+        for line in trends:
+            head = line.split(",", 1)[0]
+            if " " not in head:
+                continue
+            d, tm = head.split(" ", 1)
+            by_date.setdefault(d, set()).add(tm)
+        if by_date:
+            all_dates = sorted(by_date.keys())
+            raw_latest = all_dates[-1]
+            completed = [d for d in all_dates if "15:00" in by_date[d]]
+            if completed:
+                return completed, raw_latest
+    except Exception as e:
+        print(f"[warn] 上证 5 日分时窗口探测失败，回退至指数快照: {e}", file=sys.stderr)
+
     quotes, quote_date = snapshot.fetch_indexes()
     if not quotes or not quote_date:
         raise RuntimeError("无法获取上证指数行情日期")
-    return quote_date
+    now_bj = datetime.now(snapshot.beijing_tz())
+    today_bj = now_bj.strftime("%Y-%m-%d")
+    if quote_date == today_bj and now_bj.strftime("%H:%M") < "15:02":
+        raise RuntimeError(f"当前北京时间 {now_bj.strftime('%H:%M')} 尚未收盘 ({quote_date})，拒绝录制半日分时")
+    return [quote_date], quote_date
+
+
+def detect_latest_trading_date():
+    completed, _ = detect_recent_trading_window()
+    return completed[-1]
 
 
 def fetch_all_a_share_symbols():
@@ -200,13 +245,22 @@ def fetch_fenshi_eastmoney(secid, code, date_str, is_latest_day=True):
             f"&ndays={ndays}&iscr=1"
         )
         try:
-            j = json.loads(http_get(url, timeout=10, retries=1))
+            j = json.loads(http_get(url, timeout=6, retries=1, use_curl=(not is_latest_day)))
         except Exception:
+            if is_latest_day:
+                # 最新日若东财连接抖动超时，直接跳出改走腾讯独立 CDN 兜底，避免双倍超时卡死分片
+                break
             continue
         trends = (j.get("data") or {}).get("trends") or []
         rows = parse_em_trends_lines(code, trends, date_str)
         if rows:
             return rows
+        if not trends:
+            # 停牌或无分时数据，无需再请求 ndays=5
+            break
+        if ndays == 1 and trends[-1][:10] <= date_str:
+            # ndays=1 未跨入更新的交易日仍无目标日数据（当日停牌），无需再请求 ndays=5
+            break
     return []
 
 
@@ -217,7 +271,7 @@ def fetch_fenshi_tencent(code, date_str):
         return []
     url = f"https://web.ifzq.gtimg.cn/appstock/app/minute/query?code={qq_code}"
     try:
-        j = json.loads(http_get(url, timeout=10, retries=1))
+        j = json.loads(http_get(url, timeout=6, retries=1, use_curl=False))
     except Exception:
         return []
     block = ((j.get("data") or {}).get(qq_code) or {}).get("data") or {}
@@ -274,16 +328,23 @@ def fetch_one_symbol(item, date_str, is_latest_day=True):
 
 
 def cmd_list_symbols(args):
-    latest_date = detect_latest_trading_date()
-    target_date = args.date or latest_date
+    completed_dates, raw_latest_date = detect_recent_trading_window()
+    latest_closed = completed_dates[-1]
+    target_date = args.date or latest_closed
+    candidate_dates = [
+        d for d in reversed(completed_dates)
+        if d >= MIN_ARCHIVE_START_DATE
+    ]
     symbols = fetch_all_a_share_symbols()
     if args.limit and args.limit > 0:
         symbols = symbols[:args.limit]
     payload = {
         "schema_version": 1,
         "date": target_date,
-        "latest_market_date": latest_date,
-        "is_latest_day": (target_date == latest_date),
+        "latest_market_date": raw_latest_date,
+        "latest_closed_date": latest_closed,
+        "candidate_dates": candidate_dates,
+        "is_latest_day": (target_date == raw_latest_date),
         "generated_at": datetime.now(snapshot.beijing_tz()).strftime("%Y-%m-%d %H:%M"),
         "count": len(symbols),
         "symbols": symbols,
@@ -291,7 +352,10 @@ def cmd_list_symbols(args):
     out_path = Path(args.out)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"[list-symbols] date={target_date} (latest={latest_date}), count={len(symbols)} -> {out_path}")
+    print(
+        f"[list-symbols] date={target_date} (closed={latest_closed}, raw_latest={raw_latest_date}), "
+        f"candidates={candidate_dates}, count={len(symbols)} -> {out_path}"
+    )
     return 0
 
 
@@ -462,7 +526,7 @@ def main():
     p_shard.add_argument("--shard-index", type=int, required=True)
     p_shard.add_argument("--shard-total", type=int, required=True)
     p_shard.add_argument("--date", default="")
-    p_shard.add_argument("--workers", type=int, default=3)
+    p_shard.add_argument("--workers", type=int, default=6)
     p_shard.add_argument("--out", required=True)
     p_shard.add_argument("--stats-out", default="")
 

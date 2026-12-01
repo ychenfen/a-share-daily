@@ -2,10 +2,11 @@ name: Full-market 1m fenshi recorder
 
 on:
   schedule:
-    # UTC 07:20 = 北京时间 15:20（周一至周五收盘后录制全市场 5,200+ 只 1 分钟分时图）
-    # 产物传至按月命名的 GitHub Release（fenshi-YYYY-MM），不膨胀 Git 仓库历史；
-    # 积累到一定月数后可用 gh release download 拉下转存 Google Drive 再删旧 Release。
-    - cron: "20 7 * * 1-5"
+    # 避开整 10 分的全局 cron 拥堵峰值：
+    # 1) UTC 07:27 = 北京时间 15:27（收盘后主抓当日 1m 分时 + 秒级异动 + 3s 逐笔）
+    # 2) UTC 11:37 = 北京时间 19:37（兜底巡检：若主槽已录完则 8 秒自动跳过；若延迟/漏录近 5 日则自动回补）
+    - cron: "27 7 * * 1-5"
+    - cron: "37 11 * * 1-5"
   workflow_dispatch:
     inputs:
       date:
@@ -37,7 +38,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: 生成全市场标的名录并检查是否已录制
+      - name: 生成全市场标的名录并检查是否已录制（含近5日缺口自动巡检）
         id: plan
         env:
           GH_TOKEN: ${{ github.token }}
@@ -45,22 +46,54 @@ jobs:
           INPUT_FORCE: ${{ inputs.force }}
         run: |
           python3 scripts/record_fenshi_full.py list-symbols --date "$INPUT_DATE" --out work/symbols.json
-          TARGET_DATE=$(python3 -c "import json; print(json.load(open('work/symbols.json'))['date'])")
-          IS_LATEST=$(python3 -c "import json; print('true' if json.load(open('work/symbols.json'))['is_latest_day'] else 'false')")
-          RELEASE_TAG="fenshi-${TARGET_DATE:0:7}"
-          echo "target_date=$TARGET_DATE" >> "$GITHUB_OUTPUT"
-          echo "release_tag=$RELEASE_TAG" >> "$GITHUB_OUTPUT"
-          echo "is_latest_day=$IS_LATEST" >> "$GITHUB_OUTPUT"
+          python3 - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
 
-          ASSET="fenshi_all_${TARGET_DATE}.csv.gz"
-          if [ "$INPUT_FORCE" != "true" ]; then
-            if gh release view "$RELEASE_TAG" --json assets --jq '.assets[].name' 2>/dev/null | grep -qx "$ASSET"; then
-              echo "Release $RELEASE_TAG 已存在 $ASSET，跳过重复录制"
-              echo "should_run=false" >> "$GITHUB_OUTPUT"
-              exit 0
-            fi
-          fi
-          echo "should_run=true" >> "$GITHUB_OUTPUT"
+          meta_path = Path("work/symbols.json")
+          meta = json.loads(meta_path.read_text(encoding="utf-8"))
+          input_date = os.environ.get("INPUT_DATE", "").strip()
+          force = os.environ.get("INPUT_FORCE", "").strip().lower() == "true"
+          gh_out = Path(os.environ["GITHUB_OUTPUT"])
+
+          release_cache = {}
+          def get_release_assets(tag: str) -> set:
+              if tag not in release_cache:
+                  p = subprocess.run(
+                      ["gh", "release", "view", tag, "--json", "assets", "--jq", ".assets[].name"],
+                      capture_output=True, text=True
+                  )
+                  release_cache[tag] = set(p.stdout.splitlines()) if p.returncode == 0 else set()
+              return release_cache[tag]
+
+          candidates = [input_date] if input_date else (meta.get("candidate_dates") or [meta["date"]])
+          chosen = None
+          for d in candidates:
+              tag = f"fenshi-{d[:7]}"
+              asset = f"fenshi_all_{d}.csv.gz"
+              if force or asset not in get_release_assets(tag):
+                  chosen = d
+                  break
+
+          if not chosen:
+              d0 = candidates[0]
+              print(f"近 {len(candidates)} 个已收盘交易日 {candidates} 在对应 Release 中均已齐备，跳过录制")
+              with gh_out.open("a", encoding="utf-8") as f:
+                  f.write(f"should_run=false\ntarget_date={d0}\nrelease_tag=fenshi-{d0[:7]}\nis_latest_day=false\n")
+          else:
+              is_latest = (chosen == meta.get("latest_market_date"))
+              meta["date"] = chosen
+              meta["is_latest_day"] = is_latest
+              meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
+              print(f"选定录制交易日: {chosen} (is_latest_day={is_latest}, release=fenshi-{chosen[:7]})")
+              with gh_out.open("a", encoding="utf-8") as f:
+                  f.write(
+                      f"should_run=true\n"
+                      f"target_date={chosen}\n"
+                      f"release_tag=fenshi-{chosen[:7]}\n"
+                      f"is_latest_day={'true' if is_latest else 'false'}\n"
+                  )
+          PY
 
       - name: 上传标的名录供分片复用
         if: steps.plan.outputs.should_run == 'true'
@@ -74,7 +107,7 @@ jobs:
     needs: prepare
     if: needs.prepare.outputs.should_run == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 35
     strategy:
       fail-fast: false
       matrix:
@@ -95,7 +128,7 @@ jobs:
             --shard-index ${{ matrix.shard }} \
             --shard-total 8 \
             --date "${{ needs.prepare.outputs.target_date }}" \
-            --workers 3 \
+            --workers 6 \
             --out "work/shard_${{ matrix.shard }}.csv.gz" \
             --stats-out "work/shard_${{ matrix.shard }}.stats.json"
 
@@ -112,7 +145,7 @@ jobs:
     needs: [prepare, fetch]
     if: needs.prepare.outputs.should_run == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 

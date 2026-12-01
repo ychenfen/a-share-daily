@@ -115,6 +115,47 @@ class RecordFenshiFullTests(unittest.TestCase):
             rows = list(csv.DictReader(f))
         self.assertEqual(len(rows), 8)
 
+    def test_detect_recent_trading_window_excludes_unclosed_intraday_date(self):
+        payload = json.dumps({
+            "data": {
+                "trends": [
+                    "2026-11-30 09:30,3600,3610,3615,3600,100,1000,3605",
+                    "2026-11-30 15:00,3670,3674.49,3675,3670,200,2000,3650",
+                    "2026-12-01 09:30,3644,3650,3655,3640,100,1000,3648",
+                    "2026-12-01 10:35,3655,3658,3660,3652,120,1200,3652",
+                ]
+            }
+        })
+        with patch.object(rff, "http_get", return_value=payload):
+            completed, raw_latest = rff.detect_recent_trading_window()
+        self.assertEqual(completed, ["2026-11-30"])
+        self.assertEqual(raw_latest, "2026-12-01")
+
+    def test_fetch_fenshi_eastmoney_fast_exits_on_halted_or_latest_timeout(self):
+        calls = []
+
+        def fake_get_halted(url, **kwargs):
+            calls.append(url)
+            return json.dumps({"data": {"trends": []}})
+
+        with patch.object(rff, "http_get", side_effect=fake_get_halted):
+            rows = rff.fetch_fenshi_eastmoney("0.000001", "000001", "2026-12-01", is_latest_day=True)
+        self.assertEqual(rows, [])
+        self.assertEqual(len(calls), 1)
+
+        calls.clear()
+
+        def fake_get_rollover(url, **kwargs):
+            calls.append(url)
+            if "ndays=1" in url:
+                return json.dumps({"data": {"trends": ["2026-12-02 09:30,10,10,10,10,1,10,10"]}})
+            return json.dumps({"data": {"trends": ["2026-12-01 09:30,9.8,9.9,9.9,9.8,10,9900,9.900"]}})
+
+        with patch.object(rff, "http_get", side_effect=fake_get_rollover):
+            rows = rff.fetch_fenshi_eastmoney("0.000001", "000001", "2026-12-01", is_latest_day=True)
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(len(calls), 2)
+
 
 if __name__ == "__main__":
     unittest.main()
