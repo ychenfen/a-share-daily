@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01 18:53",
+  "generated_at": "2026-12-01 19:14",
   "method": "真实运行信号的前向检验；不使用回填的全球与新闻数据伪造历史成绩。",
   "status": "ready",
   "minimum_samples": 20,
-  "signal_count": 363,
+  "signal_count": 364,
   "matured_1d": 361,
   "directional_1d": 318,
   "hit_rate_1d": 45.0,
   "average_return": {
-    "1d": 0.54,
-    "3d": 0.623,
-    "5d": -1.081
+    "1d": 0.539,
+    "3d": 0.593,
+    "5d": -1.084
   },
   "buckets": [
     {
@@ -22,7 +22,7 @@
     {
       "label": "谨慎防守",
       "count": 68,
-      "avg_1d_pct": 0.035
+      "avg_1d_pct": 0.033
     },
     {
       "label": "中性",
@@ -37,18 +37,43 @@
     {
       "label": "积极",
       "count": 32,
-      "avg_1d_pct": 0.533
+      "avg_1d_pct": 0.525
     }
   ],
   "current": {
-    "captured_at": "2026-12-01 18:53",
-    "slot": "overnight",
-    "score": "-8",
+    "captured_at": "2026-12-01 19:14",
+    "slot": "close",
+    "score": "-19",
     "stance": "谨慎防守",
     "confidence": "中",
     "health": "markets,us10y,vix"
   },
   "recent": [
+    {
+      "captured_at": "2026-12-01 19:14",
+      "slot": "close",
+      "signal_date": "2026-12-01",
+      "market_asof_date": "2026-12-01",
+      "score": "-19",
+      "stance": "谨慎防守",
+      "confidence": "中",
+      "sh_close": "3653.22",
+      "sh_pct": "-0.58",
+      "global_avg": "0.436",
+      "a50_pct": "-0.04754965871616168",
+      "usdcnh": "6.6653",
+      "usdcnh_pct": "0.19692733231111426",
+      "dxy": "104.1867",
+      "dxy_pct": "-0.25255982498887386",
+      "vix": "15.44",
+      "us10y": "4.94",
+      "health": "markets,us10y,vix",
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null,
+      "direction": -1,
+      "hit_1d": null
+    },
     {
       "captured_at": "2026-12-01 18:53",
       "slot": "overnight",
@@ -68,7 +93,7 @@
       "vix": "15.44",
       "us10y": "4.94",
       "health": "markets,us10y,vix",
-      "return_1d": -0.44,
+      "return_1d": -0.58,
       "return_3d": null,
       "return_5d": null,
       "direction": -1,
@@ -218,7 +243,7 @@
       "vix": "15.44",
       "us10y": "4.94",
       "health": "markets,us10y,vix",
-      "return_1d": -0.44,
+      "return_1d": -0.58,
       "return_3d": null,
       "return_5d": null,
       "direction": 1,
@@ -243,7 +268,7 @@
       "vix": "15.44",
       "us10y": "4.94",
       "health": "markets,us10y,vix",
-      "return_1d": -0.44,
+      "return_1d": -0.58,
       "return_3d": null,
       "return_5d": null,
       "direction": 1,
@@ -519,32 +544,7 @@
       "us10y": "4.94",
       "health": "markets,us10y,vix",
       "return_1d": 3.73,
-      "return_3d": 5.225459,
-      "return_5d": null,
-      "direction": -1,
-      "hit_1d": false
-    },
-    {
-      "captured_at": "2026-11-27 18:43",
-      "slot": "open",
-      "signal_date": "2026-11-27",
-      "market_asof_date": "2026-11-27",
-      "score": "-28",
-      "stance": "防守优先",
-      "confidence": "中",
-      "sh_close": "3634.35",
-      "sh_pct": "-0.59",
-      "global_avg": "0.5244",
-      "a50_pct": "-0.37579422797213713",
-      "usdcnh": "6.6546",
-      "usdcnh_pct": "-0.10358027471289999",
-      "dxy": "103.8137",
-      "dxy_pct": "0.01975081219194319",
-      "vix": "15.44",
-      "us10y": "4.94",
-      "health": "markets,us10y,vix",
-      "return_1d": 3.73,
-      "return_3d": 5.225459,
+      "return_3d": 5.077492,
       "return_5d": null,
       "direction": -1,
       "hit_1d": false
