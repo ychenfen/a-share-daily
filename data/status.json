@@ -1,14 +1,13 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-01 10:33",
-  "slot": "night",
-  "slot_label": "夜间校验",
+  "checked_at": "2026-12-01 18:53",
+  "slot": "overnight",
+  "slot_label": "外围收盘",
   "target_date": "2026-12-01",
   "market_data_date": "2026-12-01",
-  "market_state": "closed",
+  "market_state": "live",
   "pulse_updated": true,
-  "daily_updated": true,
+  "daily_updated": false,
   "pulse_file": "data/pulses/2026-12.csv",
-  "daily_file": "data/2026.csv",
-  "message": "夜间校验已更新"
+  "message": "外围收盘已更新"
 }
