@@ -16,6 +16,7 @@ import argparse
 import csv
 import gzip
 import hashlib
+import http.client
 import json
 import ssl
 import subprocess
@@ -23,7 +24,9 @@ import sys
 import threading
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
+import zlib
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 from pathlib import Path
@@ -44,60 +47,101 @@ CORE_INDICES = [
 
 _TLS = threading.local()
 _SSL_CTX = ssl.create_default_context()
-_URLLIB_FAIL_LOCK = threading.Lock()
-_URLLIB_FAIL_COUNT = 0
+_EM_CB_LOCK = threading.Lock()
+_EM_FAIL_STREAK = 0
+_EM_SKIP_UNTIL = 0.0
 MIN_ARCHIVE_START_DATE = "2026-11-23"
 
 
-def _curl_get(url, decode="utf-8", timeout=8, retries=1):
+def _keepalive_get(url, decode="utf-8", timeout=8):
+    """线程本地长连接 HTTP/1.1 Keep-Alive + gzip 压缩传输（将每分片 650 次跨洋 TLS 握手降至 3 次）。"""
+    parsed = urllib.parse.urlsplit(url)
+    host = parsed.netloc
+    path = parsed.path or "/"
+    if parsed.query:
+        path = f"{path}?{parsed.query}"
+
+    conns = getattr(_TLS, "conns", None)
+    if conns is None:
+        conns = {}
+        _TLS.conns = conns
+
+    key = (parsed.scheme, host)
+    conn = conns.get(key)
+    try:
+        if conn is None:
+            if parsed.scheme == "https":
+                conn = http.client.HTTPSConnection(host, timeout=timeout, context=_SSL_CTX)
+            else:
+                conn = http.client.HTTPConnection(host, timeout=timeout)
+            conns[key] = conn
+        conn.timeout = timeout
+        conn.request(
+            "GET",
+            path,
+            headers={
+                "User-Agent": snapshot.UA,
+                "Accept": "*/*",
+                "Accept-Encoding": "gzip, deflate",
+                "Connection": "keep-alive",
+            },
+        )
+        resp = conn.getresponse()
+        raw = resp.read()
+        if resp.status >= 400:
+            raise RuntimeError(f"HTTP {resp.status}")
+        enc = (resp.getheader("Content-Encoding") or "").lower()
+        if "gzip" in enc:
+            raw = gzip.decompress(raw)
+        elif "deflate" in enc:
+            try:
+                raw = zlib.decompress(raw)
+            except zlib.error:
+                raw = zlib.decompress(raw, -zlib.MAX_WBITS)
+        return raw.decode(decode, errors="replace")
+    except Exception:
+        conns.pop(key, None)
+        try:
+            if conn is not None:
+                conn.close()
+        except Exception:
+            pass
+        raise
+
+
+def _curl_get(url, decode="utf-8", timeout=8):
     curl_timeout = max(5, min(int(timeout), 12))
+    out = subprocess.run(
+        [
+            "curl", "-sS", "--compressed",
+            "--connect-timeout", "4",
+            "--max-time", str(curl_timeout),
+            "-H", f"User-Agent: {snapshot.UA}",
+            url,
+        ],
+        capture_output=True, timeout=curl_timeout + 5, check=True,
+    ).stdout
+    if not out.strip():
+        raise RuntimeError("empty curl response")
+    return out.decode(decode, errors="replace")
+
+
+def http_get(url, decode="utf-8", timeout=10, retries=2, use_curl=True):
+    """线程安全的零依赖 HTTP GET：优先复用 TLS Keep-Alive + gzip，失败自动重连并用 curl 兜底。"""
     last_err = None
     for attempt in range(retries + 1):
         try:
-            out = subprocess.run(
-                [
-                    "curl", "-sS", "--compressed",
-                    "--connect-timeout", "4",
-                    "--max-time", str(curl_timeout),
-                    "-H", f"User-Agent: {snapshot.UA}",
-                    url,
-                ],
-                capture_output=True, timeout=curl_timeout + 5, check=True,
-            ).stdout
-            if out.strip():
-                return out.decode(decode, errors="replace")
-            last_err = RuntimeError("empty curl response")
+            return _keepalive_get(url, decode=decode, timeout=timeout)
         except Exception as err:
             last_err = err
-        if attempt < retries:
-            time.sleep(0.45 * (attempt + 1))
-    raise RuntimeError(f"CURL GET 失败: {url} ({last_err})")
-
-
-def http_get(url, decode="utf-8", timeout=10, retries=1, use_curl=True):
-    """线程安全的零依赖 HTTP GET：自适应切换 curl HTTP/2 绕开海外 Runner OpenSSL 重置。"""
-    global _URLLIB_FAIL_COUNT
-    if use_curl and _URLLIB_FAIL_COUNT >= 5:
-        return _curl_get(url, decode=decode, timeout=timeout, retries=retries)
-
-    headers = {"User-Agent": snapshot.UA}
-    last_err = None
-    urllib_timeout = min(int(timeout), 5) if use_curl else int(timeout)
-    urllib_tries = 1 if use_curl else (retries + 1)
-    for attempt in range(urllib_tries):
-        try:
-            req = urllib.request.Request(url, headers=headers)
-            with urllib.request.urlopen(req, timeout=urllib_timeout, context=_SSL_CTX) as resp:
-                return resp.read().decode(decode, errors="replace")
-        except (urllib.error.URLError, OSError, ssl.SSLError) as err:
-            last_err = err
-            with _URLLIB_FAIL_LOCK:
-                _URLLIB_FAIL_COUNT += 1
-            if attempt + 1 < urllib_tries:
+            if attempt < retries:
                 time.sleep(0.35 * (attempt + 1))
 
     if use_curl:
-        return _curl_get(url, decode=decode, timeout=timeout, retries=retries)
+        try:
+            return _curl_get(url, decode=decode, timeout=timeout)
+        except Exception as curl_err:
+            last_err = curl_err
     raise RuntimeError(f"GET 失败: {url} ({last_err})")
 
 
@@ -119,22 +163,20 @@ def code_to_qq(code):
         }
         return mapping.get(c, "")
     c = c.zfill(6)
+    if c.startswith(("8", "4", "92")):
+        return f"bj{c}"
     if c.startswith(("6", "9")):
         return f"sh{c}"
-    if c.startswith(("8", "4")):
-        return f"bj{c}"
     return f"sz{c}"
 
 
 def detect_recent_trading_window():
     """从上证指数 5 日分时提取已收盘交易日列表（含 15:00 收盘柱）与盘面最新交易日。
 
-    防呆目的：
-    1. 若 GitHub Actions 定时任务因排队延迟在次日盘中（09:15-14:59）才唤醒，
-       未出现 15:00 柱的盘中日期不会入选 completed_dates，彻底杜绝半日残缺分时覆盖；
-    2. 同时返回近 5 个已收盘交易日，供工作流自动巡检并补齐前序漏录日期。
+    主源走东财 trends2，当东财 push2his 故障断连时自动切腾讯 5 日分时 day/query，
+    既防盘中半日残缺数据覆盖，又返回完整近 5 个已收盘交易日供自动补漏。
     """
-    url = (
+    em_url = (
         "https://push2his.eastmoney.com/api/qt/stock/trends2/get"
         "?secid=1.000001"
         "&fields1=f1,f2,f3,f4,f5,f6,f7,f8,f9,f10,f11,f12,f13"
@@ -142,7 +184,7 @@ def detect_recent_trading_window():
         "&ndays=5&iscr=1"
     )
     try:
-        j = json.loads(http_get(url, timeout=10, retries=2, use_curl=True))
+        j = json.loads(http_get(em_url, timeout=5, retries=0, use_curl=False))
         trends = (j.get("data") or {}).get("trends") or []
         by_date = {}
         for line in trends:
@@ -157,8 +199,29 @@ def detect_recent_trading_window():
             completed = [d for d in all_dates if "15:00" in by_date[d]]
             if completed:
                 return completed, raw_latest
+    except Exception:
+        pass
+
+    qq_url = "https://web.ifzq.gtimg.cn/appstock/app/day/query?code=sh000001"
+    try:
+        j = json.loads(http_get(qq_url, timeout=8, retries=1, use_curl=True))
+        days = ((j.get("data") or {}).get("sh000001") or {}).get("data") or []
+        by_date = {}
+        for item in days:
+            raw_d = str(item.get("date") or "")
+            if len(raw_d) != 8:
+                continue
+            d = f"{raw_d[:4]}-{raw_d[4:6]}-{raw_d[6:8]}"
+            tms = {ln.split(" ", 1)[0] for ln in (item.get("data") or []) if ln}
+            by_date[d] = tms
+        if by_date:
+            all_dates = sorted(by_date.keys())
+            raw_latest = all_dates[-1]
+            completed = [d for d in all_dates if "1500" in by_date[d]]
+            if completed:
+                return completed, raw_latest
     except Exception as e:
-        print(f"[warn] 上证 5 日分时窗口探测失败，回退至指数快照: {e}", file=sys.stderr)
+        print(f"[warn] 东财与腾讯 5 日分时窗口探测均失败，回退至指数快照: {e}", file=sys.stderr)
 
     quotes, quote_date = snapshot.fetch_indexes()
     if not quotes or not quote_date:
@@ -259,7 +322,11 @@ def parse_em_trends_lines(code, trends, date_str):
 
 
 def fetch_fenshi_eastmoney(secid, code, date_str, is_latest_day=True):
-    """主源：东财 trends2 分时图（最新日含 09:15-09:25 竞价与均价）。"""
+    """主源：东财 trends2 分时图（最新日含 09:15-09:25 竞价与均价；带连续故障熔断器）。"""
+    global _EM_FAIL_STREAK, _EM_SKIP_UNTIL
+    if time.monotonic() < _EM_SKIP_UNTIL:
+        return []
+
     ndays_order = (1, 5) if is_latest_day else (5,)
     for ndays in ndays_order:
         url = (
@@ -270,40 +337,27 @@ def fetch_fenshi_eastmoney(secid, code, date_str, is_latest_day=True):
             f"&ndays={ndays}&iscr=1"
         )
         try:
-            j = json.loads(http_get(url, timeout=8, retries=1, use_curl=True))
+            j = json.loads(http_get(url, timeout=5, retries=0, use_curl=False))
+            with _EM_CB_LOCK:
+                _EM_FAIL_STREAK = 0
         except Exception:
-            if is_latest_day:
-                # 最新日若东财连接抖动超时，直接跳出改走腾讯独立 CDN 兜底，避免双倍超时卡死分片
-                break
-            continue
+            with _EM_CB_LOCK:
+                _EM_FAIL_STREAK += 1
+                if _EM_FAIL_STREAK >= 8:
+                    _EM_SKIP_UNTIL = time.monotonic() + 180.0
+            break
         trends = (j.get("data") or {}).get("trends") or []
         rows = parse_em_trends_lines(code, trends, date_str)
         if rows:
             return rows
         if not trends:
-            # 停牌或无分时数据，无需再请求 ndays=5
             break
         if ndays == 1 and trends[-1][:10] <= date_str:
-            # ndays=1 未跨入更新的交易日仍无目标日数据（当日停牌），无需再请求 ndays=5
             break
     return []
 
 
-def fetch_fenshi_tencent(code, date_str):
-    """兜底源：腾讯分钟分时查询（仅当返回日期严格等于目标交易日时采纳）。"""
-    qq_code = code_to_qq(code)
-    if not qq_code:
-        return []
-    url = f"https://web.ifzq.gtimg.cn/appstock/app/minute/query?code={qq_code}"
-    try:
-        j = json.loads(http_get(url, timeout=8, retries=1, use_curl=True))
-    except Exception:
-        return []
-    block = ((j.get("data") or {}).get(qq_code) or {}).get("data") or {}
-    raw_date = str(block.get("date") or "")
-    if raw_date != date_str.replace("-", ""):
-        return []
-    lines = block.get("data") or []
+def _parse_qq_minute_lines(code, lines):
     rows = []
     prev_vol = 0.0
     prev_amt = 0.0
@@ -339,16 +393,47 @@ def fetch_fenshi_tencent(code, date_str):
     return rows
 
 
+def fetch_fenshi_tencent(code, date_str, is_latest_day=True):
+    """兜底源：腾讯分钟分时（最新日走 minute/query，近 5 日历史回补自动走 day/query）。"""
+    qq_code = code_to_qq(code)
+    if not qq_code:
+        return []
+    target_ymd = date_str.replace("-", "")
+
+    if is_latest_day:
+        url = f"https://web.ifzq.gtimg.cn/appstock/app/minute/query?code={qq_code}"
+        try:
+            j = json.loads(http_get(url, timeout=8, retries=1, use_curl=True))
+            block = ((j.get("data") or {}).get(qq_code) or {}).get("data") or {}
+            raw_date = str(block.get("date") or "")
+            if raw_date == target_ymd:
+                rows = _parse_qq_minute_lines(code, block.get("data") or [])
+                if rows:
+                    return rows
+        except Exception:
+            pass
+
+    url_5d = f"https://web.ifzq.gtimg.cn/appstock/app/day/query?code={qq_code}"
+    try:
+        j = json.loads(http_get(url_5d, timeout=8, retries=1, use_curl=True))
+    except Exception:
+        return []
+    days = ((j.get("data") or {}).get(qq_code) or {}).get("data") or []
+    for entry in days:
+        if isinstance(entry, dict) and str(entry.get("date") or "") == target_ymd:
+            return _parse_qq_minute_lines(code, entry.get("data") or [])
+    return []
+
+
 def fetch_one_symbol(item, date_str, is_latest_day=True):
     code = item["code"]
     secid = item["secid"]
     rows = fetch_fenshi_eastmoney(secid, code, date_str, is_latest_day=is_latest_day)
     if rows:
         return code, "em", rows
-    if is_latest_day:
-        rows = fetch_fenshi_tencent(code, date_str)
-        if rows:
-            return code, "qq", rows
+    rows = fetch_fenshi_tencent(code, date_str, is_latest_day=is_latest_day)
+    if rows:
+        return code, "qq", rows
     return code, "fail", []
 
 
@@ -395,11 +480,11 @@ def cmd_fetch_shard(args):
     all_rows = []
     em_ok = 0
     qq_ok = 0
-    failed = []
+    failed_items = []
 
     with ThreadPoolExecutor(max_workers=args.workers) as ex:
-        futs = [ex.submit(fetch_one_symbol, item, date_str, is_latest_day) for item in shard_items]
-        for fut in as_completed(futs):
+        fut_map = {ex.submit(fetch_one_symbol, item, date_str, is_latest_day): item for item in shard_items}
+        for fut in as_completed(fut_map):
             code, src, rows = fut.result()
             if src == "em":
                 em_ok += 1
@@ -408,7 +493,28 @@ def cmd_fetch_shard(args):
                 qq_ok += 1
                 all_rows.extend(rows)
             else:
-                failed.append(code)
+                failed_items.append(fut_map[fut])
+
+    # 二次补漏：对首轮因瞬时断连失败的标的降速重试一轮
+    if failed_items:
+        time.sleep(1.5)
+        still_failed = []
+        retry_workers = max(1, min(args.workers, 2))
+        with ThreadPoolExecutor(max_workers=retry_workers) as ex:
+            futs = [ex.submit(fetch_one_symbol, item, date_str, is_latest_day) for item in failed_items]
+            for fut in as_completed(futs):
+                code, src, rows = fut.result()
+                if src == "em":
+                    em_ok += 1
+                    all_rows.extend(rows)
+                elif src == "qq":
+                    qq_ok += 1
+                    all_rows.extend(rows)
+                else:
+                    still_failed.append(code)
+        failed = still_failed
+    else:
+        failed = []
 
     all_rows.sort(key=lambda r: (r["code"], r["time"]))
     out_path = Path(args.out)

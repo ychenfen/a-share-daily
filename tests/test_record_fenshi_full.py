@@ -17,6 +17,8 @@ class RecordFenshiFullTests(unittest.TestCase):
     def setUp(self):
         self.tempdir = tempfile.TemporaryDirectory()
         self.root = Path(self.tempdir.name)
+        rff._EM_FAIL_STREAK = 0
+        rff._EM_SKIP_UNTIL = 0.0
 
     def tearDown(self):
         self.tempdir.cleanup()
@@ -155,6 +157,25 @@ class RecordFenshiFullTests(unittest.TestCase):
             rows = rff.fetch_fenshi_eastmoney("0.000001", "000001", "2026-12-01", is_latest_day=True)
         self.assertEqual(len(rows), 1)
         self.assertEqual(len(calls), 2)
+
+
+    def test_bj920_mapping_and_tencent_5d_backfill(self):
+        self.assertEqual(rff.code_to_qq("920001"), "bj920001")
+        qq_5d_payload = json.dumps({
+            "data": {
+                "sz002384": {
+                    "data": [
+                        {"date": "20261201", "data": ["0930 87.67 100 876700.00"]},
+                        {"date": "20261130", "data": ["0930 83.61 100 836100.00", "0931 84.00 200 1676100.00"]},
+                    ]
+                }
+            }
+        })
+        with patch.object(rff, "http_get", return_value=qq_5d_payload):
+            hist_rows = rff.fetch_fenshi_tencent("002384", "2026-11-30", is_latest_day=False)
+        self.assertEqual(len(hist_rows), 2)
+        self.assertEqual(hist_rows[0]["price"], "83.61")
+        self.assertEqual(hist_rows[1]["vol"], "100")
 
 
 if __name__ == "__main__":
