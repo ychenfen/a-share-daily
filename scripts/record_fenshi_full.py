@@ -44,35 +44,60 @@ CORE_INDICES = [
 
 _TLS = threading.local()
 _SSL_CTX = ssl.create_default_context()
+_URLLIB_FAIL_LOCK = threading.Lock()
+_URLLIB_FAIL_COUNT = 0
 MIN_ARCHIVE_START_DATE = "2026-11-23"
 
 
-def http_get(url, decode="utf-8", timeout=12, retries=2, use_curl=True):
-    """线程安全的零依赖 HTTP GET，失败带指数退避与可选 curl 回落。"""
-    headers = {"User-Agent": snapshot.UA}
+def _curl_get(url, decode="utf-8", timeout=8, retries=1):
+    curl_timeout = max(5, min(int(timeout), 12))
     last_err = None
     for attempt in range(retries + 1):
         try:
+            out = subprocess.run(
+                [
+                    "curl", "-sS", "--compressed",
+                    "--connect-timeout", "4",
+                    "--max-time", str(curl_timeout),
+                    "-H", f"User-Agent: {snapshot.UA}",
+                    url,
+                ],
+                capture_output=True, timeout=curl_timeout + 5, check=True,
+            ).stdout
+            if out.strip():
+                return out.decode(decode, errors="replace")
+            last_err = RuntimeError("empty curl response")
+        except Exception as err:
+            last_err = err
+        if attempt < retries:
+            time.sleep(0.45 * (attempt + 1))
+    raise RuntimeError(f"CURL GET 失败: {url} ({last_err})")
+
+
+def http_get(url, decode="utf-8", timeout=10, retries=1, use_curl=True):
+    """线程安全的零依赖 HTTP GET：自适应切换 curl HTTP/2 绕开海外 Runner OpenSSL 重置。"""
+    global _URLLIB_FAIL_COUNT
+    if use_curl and _URLLIB_FAIL_COUNT >= 5:
+        return _curl_get(url, decode=decode, timeout=timeout, retries=retries)
+
+    headers = {"User-Agent": snapshot.UA}
+    last_err = None
+    urllib_timeout = min(int(timeout), 5) if use_curl else int(timeout)
+    urllib_tries = 1 if use_curl else (retries + 1)
+    for attempt in range(urllib_tries):
+        try:
             req = urllib.request.Request(url, headers=headers)
-            with urllib.request.urlopen(req, timeout=timeout, context=_SSL_CTX) as resp:
+            with urllib.request.urlopen(req, timeout=urllib_timeout, context=_SSL_CTX) as resp:
                 return resp.read().decode(decode, errors="replace")
         except (urllib.error.URLError, OSError, ssl.SSLError) as err:
             last_err = err
-            if attempt == retries:
-                if use_curl:
-                    curl_timeout = max(4, min(int(timeout), 8))
-                    try:
-                        out = subprocess.run(
-                            ["curl", "-sS", "--compressed", "--max-time", str(curl_timeout),
-                             "-H", f"User-Agent: {snapshot.UA}", url],
-                            capture_output=True, timeout=curl_timeout + 5, check=True,
-                        ).stdout
-                        if out.strip():
-                            return out.decode(decode, errors="replace")
-                    except Exception as curl_err:
-                        last_err = curl_err
-            else:
+            with _URLLIB_FAIL_LOCK:
+                _URLLIB_FAIL_COUNT += 1
+            if attempt + 1 < urllib_tries:
                 time.sleep(0.35 * (attempt + 1))
+
+    if use_curl:
+        return _curl_get(url, decode=decode, timeout=timeout, retries=retries)
     raise RuntimeError(f"GET 失败: {url} ({last_err})")
 
 
@@ -245,7 +270,7 @@ def fetch_fenshi_eastmoney(secid, code, date_str, is_latest_day=True):
             f"&ndays={ndays}&iscr=1"
         )
         try:
-            j = json.loads(http_get(url, timeout=6, retries=1, use_curl=(not is_latest_day)))
+            j = json.loads(http_get(url, timeout=8, retries=1, use_curl=True))
         except Exception:
             if is_latest_day:
                 # 最新日若东财连接抖动超时，直接跳出改走腾讯独立 CDN 兜底，避免双倍超时卡死分片
@@ -271,7 +296,7 @@ def fetch_fenshi_tencent(code, date_str):
         return []
     url = f"https://web.ifzq.gtimg.cn/appstock/app/minute/query?code={qq_code}"
     try:
-        j = json.loads(http_get(url, timeout=6, retries=1, use_curl=False))
+        j = json.loads(http_get(url, timeout=8, retries=1, use_curl=True))
     except Exception:
         return []
     block = ((j.get("data") or {}).get(qq_code) or {}).get("data") or {}
@@ -526,7 +551,7 @@ def main():
     p_shard.add_argument("--shard-index", type=int, required=True)
     p_shard.add_argument("--shard-total", type=int, required=True)
     p_shard.add_argument("--date", default="")
-    p_shard.add_argument("--workers", type=int, default=6)
+    p_shard.add_argument("--workers", type=int, default=3)
     p_shard.add_argument("--out", required=True)
     p_shard.add_argument("--stats-out", default="")
 

@@ -128,7 +128,7 @@ jobs:
             --shard-index ${{ matrix.shard }} \
             --shard-total 8 \
             --date "${{ needs.prepare.outputs.target_date }}" \
-            --workers 6 \
+            --workers 3 \
             --out "work/shard_${{ matrix.shard }}.csv.gz" \
             --stats-out "work/shard_${{ matrix.shard }}.stats.json"
 
