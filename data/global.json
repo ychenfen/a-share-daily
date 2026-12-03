@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03 08:14",
+  "generated_at": "2026-12-03 10:59",
   "markets": [
     {
       "code": "SPX",
@@ -43,11 +43,11 @@
       "name": "恒生指数",
       "region": "中国香港",
       "kind": "index",
-      "close": 22663.35,
-      "pct": -0.6,
-      "change": -137.54,
-      "previous_close": 22800.89,
-      "quote_time": "2026/12/02 18:31:07",
+      "close": 22514.15,
+      "pct": -0.66,
+      "change": -149.2,
+      "previous_close": 22663.35,
+      "quote_time": "2026/12/03 10:44:24",
       "stale": false
     },
     {
@@ -82,11 +82,11 @@
       "region": "中国离岸",
       "kind": "future",
       "role": "scored",
-      "close": 13009.43,
-      "pct": 0.17271117271118186,
-      "change": 22.43000000000029,
+      "close": 12908.49,
+      "pct": -0.6045276045276049,
+      "change": -78.51000000000022,
       "previous_close": 12987.0,
-      "quote_time": "2026-12-03 05:14:58",
+      "quote_time": "2026-12-03 10:59:47",
       "stale": false
     },
     {
@@ -95,11 +95,11 @@
       "region": "中国离岸",
       "kind": "fx",
       "role": "scored",
-      "close": 6.6618,
-      "pct": -0.02401176576521946,
-      "change": -0.0015999999999998238,
+      "close": 6.6625,
+      "pct": -0.013506618242942192,
+      "change": -0.000900000000000567,
       "previous_close": 6.6634,
-      "quote_time": "2026-12-03 08:14:47",
+      "quote_time": "2026-12-03 10:59:40",
       "stale": false
     },
     {
@@ -108,11 +108,11 @@
       "region": "全球",
       "kind": "index",
       "role": "scored",
-      "close": 104.8285,
-      "pct": -0.019742639905684367,
-      "change": -0.020699999999990837,
+      "close": 104.9485,
+      "pct": 0.09470744650412755,
+      "change": 0.0992999999999995,
       "previous_close": 104.8492,
-      "quote_time": "2026-12-03 08:14:46",
+      "quote_time": "2026-12-03 10:59:40",
       "stale": false
     },
     {
@@ -121,11 +121,11 @@
       "region": "全球商品",
       "kind": "future",
       "role": "context",
-      "close": 3665.936,
-      "pct": -0.3686370430765029,
-      "change": -13.56399999999985,
+      "close": 3699.1,
+      "pct": 0.5326810707976692,
+      "change": 19.59999999999991,
       "previous_close": 3679.5,
-      "quote_time": "2026-12-03 08:14:50",
+      "quote_time": "2026-12-03 10:59:46",
       "stale": false
     },
     {
@@ -134,11 +134,11 @@
       "region": "全球商品",
       "kind": "future",
       "role": "context",
-      "close": 87.155,
-      "pct": 0.18967697436487185,
-      "change": 0.16500000000000625,
+      "close": 86.869,
+      "pct": -0.13909644786757047,
+      "change": -0.12099999999999511,
       "previous_close": 86.99,
-      "quote_time": "2026-12-03 08:14:42",
+      "quote_time": "2026-12-03 10:59:43",
       "stale": false
     }
   ],
