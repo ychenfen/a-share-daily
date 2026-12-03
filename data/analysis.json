@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03 01:27",
-  "score": 16,
+  "generated_at": "2026-12-03 08:14",
+  "score": 17,
   "stance": "谨慎偏多",
   "color": "#e05a47",
   "confidence": "中",
@@ -33,14 +33,14 @@
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 +0.04%",
-      "contribution": 0.3,
+      "value": "富时 A50 +0.17%",
+      "contribution": 1.0,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6632 (-0.02%) / DXY 104.87 (+0.12%)",
-      "contribution": -0.4,
+      "value": "USD/CNH 6.6618 (-0.02%) / DXY 104.83 (-0.02%)",
+      "contribution": 0.4,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -72,16 +72,16 @@
   },
   "news": [
     {
+      "title": "胡塞武装袭击致沙特主权基金大楼受损 贵金属价格重挫银价跌近5% | 环球市场",
+      "source": "财联社",
+      "published": "Wed, 02 Dec 2026 05:23:30 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5OSUdaUFM0Y254VGd1UU9iV0lQbXQ4Y18yQk9xUHFMNndUcjhiaVl1QzM1UjUwS3Rrb2lfZmFFRHFYcXo0OUxXZw?oc=5"
+    },
+    {
       "title": "全球市场突现分化！美联储加息50基点概率攀升 道指大涨逾400点、英伟达重挫 黄金强势反攻、比特币再失6万美元",
       "source": "FX168财经",
       "published": "Wed, 02 Dec 2026 17:09:18 GMT",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcEdDbGh4b295NUpzRElpLXdNakVxc0g4UmRlUThrb1VCYWFYalJ5QUR0YkQzQW1TNHFNY2Vhc3lJaEloeFhwNFF4c0s1QUcycG5ENkwyMDFnQXB0eUZfc1FvRTNMRVNVOWM5akQ2WlBuOVE0OXVlZG1NSHdmdURGR1hvbGc?oc=5"
-    },
-    {
-      "title": "胡塞武装袭击致沙特主权基金大楼受损 贵金属价格重挫银价跌近5% | 环球市场",
-      "source": "财联社",
-      "published": "Tue, 01 Dec 2026 20:21:35 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5OSUdaUFM0Y254VGd1UU9iV0lQbXQ4Y18yQk9xUHFMNndUcjhiaVl1QzM1UjUwS3Rrb2lfZmFFRHFYcXo0OUxXZw?oc=5"
     },
     {
       "title": "高盛2027年贵金属策略：黄金短期谨防大幅回撤，白银难再现逼空行情-市场参考",
@@ -91,9 +91,9 @@
     },
     {
       "title": "高盛研报解读：美股估值持续下修，但 2027 年仍维持股债均衡超配",
-      "source": "深潮TechFlow",
-      "published": "Wed, 02 Dec 2026 07:12:05 GMT",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbXhRN052UERobGZ3RXgzOGdhcEdIa0pzT0U0Zjh3c3BEQjZKbFh1OTBod2RDbG00Yl9wMFlGa1JvYWR5WU53V2F0d3JwUGZuYXRlaFhOVzVTckxaaTIxWmlxTWJQRmJfQ1R4eUNBY2Vua2c3cEoyVlFXa1BOSHRySmp4SlFBVnB0OFpJYXZ6N2xSdkE5TXc?oc=5"
+      "source": "Binance",
+      "published": "Wed, 02 Dec 2026 07:12:04 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZbkNLTE1zOGVrNkwtQkVRTktmWGd3LVlOdzBZRDRQZmlPQ2xLRkhwc3hIY1pGbGk4T1JjUFNZd1JCcU5qa281SDkwY3BrS2hwUWRJV2JDQ3ZiM2FTMVI2cWYtOU11TnFo?oc=5"
     },
     {
       "title": "美联储加息预期席卷全球市场！黄金、比特币、美股及主要货币最新技术分析",
@@ -113,13 +113,13 @@
         {
           "code": "WTI",
           "label": "原油",
-          "value": "86.52 / +0.12%",
+          "value": "87.16 / +0.19%",
           "state": "fresh"
         },
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,674.24 / +1.28%",
+          "value": "3,665.94 / -0.37%",
           "state": "fresh"
         },
         {
@@ -159,13 +159,13 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "104.87 / +0.12%",
+          "value": "104.83 / -0.02%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6632 / -0.02%",
+          "value": "6.6618 / -0.02%",
           "state": "fresh"
         }
       ],
@@ -193,13 +193,13 @@
         {
           "code": "NDX",
           "label": "纳斯达克",
-          "value": "24,687.34 / -0.45%",
+          "value": "24,689.01 / -0.45%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,992.50 / +0.04%",
+          "value": "13,009.43 / +0.17%",
           "state": "fresh"
         },
         {
@@ -228,19 +228,19 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "104.87 / +0.12%",
+          "value": "104.83 / -0.02%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6632 / -0.02%",
+          "value": "6.6618 / -0.02%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,992.50 / +0.04%",
+          "value": "13,009.43 / +0.17%",
           "state": "fresh"
         }
       ],
