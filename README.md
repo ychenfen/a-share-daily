@@ -19,7 +19,7 @@
 <a href="https://ychenfen.github.io/a-share-daily/"><img alt="A-Share Pulse 市场天气台" src="assets/social-preview.png"></a>
 
 > [!NOTE]
-> **⚪ 休市 / 未开盘** · 目标日未开市或尚未产生行情，最近交易日 2026-12-04 · 最后检查 `2026-12-06 18:10`（北京时间）
+> **⚪ 休市 / 未开盘** · 目标日未开市或尚未产生行情，最近交易日 2026-12-04 · 最后检查 `2026-12-06 20:28`（北京时间）
 
 [🌐 在线大屏](https://ychenfen.github.io/a-share-daily/) · [一键生成自己的版本](https://github.com/ychenfen/a-share-daily/generate) · [最新 JSON](data/latest.json) · [运行状态](data/status.json) · [完整历史](data/) · [数据字典](docs/DATA_SCHEMA.md) · [自动任务](https://github.com/ychenfen/a-share-daily/actions) · [讨论区](https://github.com/ychenfen/a-share-daily/discussions) · [路线图](ROADMAP.md) · [参与贡献](CONTRIBUTING.md)
 
@@ -86,7 +86,7 @@
 | 美元与人民币 | USD/CNH 6.6650 (+0.08%) / DXY 104.95 (-0.10%) | -0.5 | 美元走弱与人民币走强通常缓解外部流动性压力 |
 | 波动压力 | VIX 15.44 | +0.0 | VIX 越高，全球避险需求通常越强 |
 | 利率压力 | 美债 10Y 4.94% | -5.0 | 长端利率偏高时压制高估值资产 |
-| 新闻语气 | 正向词 2 / 风险词 2 | +0.0 | 标题关键词只做低权重提示，不代替事实核验 |
+| 新闻语气 | 正向词 1 / 风险词 1 | +0.0 | 标题关键词只做低权重提示，不代替事实核验 |
 
 ### 事件传导链
 
@@ -94,10 +94,8 @@
 
 | 事件线索 | 宏观传导 | A 股映射 | 观察指标 | 失效条件 |
 | --- | --- | --- | --- | --- |
-| 央行与利率（6 条） | 政策利率预期 → 美债收益率与美元 → 全球流动性 | 高估值成长、券商、地产与人民币敏感资产 | 美债10Y 4.94%（最近有效值） / 美元指数 104.95 / -0.10%（最新） / USD/CNH 6.6650 / +0.08%（最新） | 失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。 |
-| 通胀与就业（2 条） | 通胀与就业数据 → 降息路径与实际利率 → 估值折现率 | 成长估值、可选消费、资源品与利率敏感板块 | 美债10Y 4.94%（最近有效值） / 美元指数 104.95 / -0.10%（最新） / 纳斯达克 24,186.78 / -2.37%（最新） | 失效条件：若实际利率与美元反向运行，单条数据不应直接外推为持续风格切换。 |
-| 科技与产业（1 条） | 科技盈利与估值 → 全球成长风格 → 风险偏好扩散 | 半导体、算力、通信与其他高估值成长方向 | 纳斯达克 24,186.78 / -2.37%（最新） / 富时A50 12,780.06 / +0.36%（最新） / 美债10Y 4.94%（最近有效值） | 失效条件：若纳指走弱、A50 不确认或长端利率继续上行，主题热度不等于趋势。 |
-| 商品与成本（1 条） | 商品价格 → 输入成本与通胀预期 → 企业利润分配 | 能源、化工、有色、航空运输与中下游成本敏感行业 | 原油 82.96 / -1.66%（最新） / 黄金 3,820.24 / +1.31%（最新） / 美债10Y 4.94%（最近有效值） | 失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。 |
+| 央行与利率（5 条） | 政策利率预期 → 美债收益率与美元 → 全球流动性 | 高估值成长、券商、地产与人民币敏感资产 | 美债10Y 4.94%（最近有效值） / 美元指数 104.95 / -0.10%（最新） / USD/CNH 6.6650 / +0.08%（最新） | 失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。 |
+| 通胀与就业（1 条） | 通胀与就业数据 → 降息路径与实际利率 → 估值折现率 | 成长估值、可选消费、资源品与利率敏感板块 | 美债10Y 4.94%（最近有效值） / 美元指数 104.95 / -0.10%（最新） / 纳斯达克 24,186.78 / -2.37%（最新） | 失效条件：若实际利率与美元反向运行，单条数据不应直接外推为持续风格切换。 |
 | 美元与人民币（1 条） | 美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好 | 外资敏感权重、航空造纸、出口链与离岸中国资产 | 美元指数 104.95 / -0.10%（最新） / USD/CNH 6.6650 / +0.08%（最新） / 富时A50 12,780.06 / +0.36%（最新） | 失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。 |
 
 ### 研究观察
@@ -106,12 +104,12 @@
 
 ### 新闻雷达
 
+- [美股将正式启动23小时交易，对A股影响有多大？两大巨头，大手笔分红超500亿元丨周末要闻速递-证券之星](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xS0xhRmZxeUFqOHBObmN5dUpqQUE5NTd1Nk54SUpRQnJzSDZTSkZSNnhfZXBpZkVBV2wtNGtIa0xZektKdDR5TGNyVE82d193XzlET0t6NUpncTdVVXc?oc=5) · 证券之星
+- [下周外盘看点丨美联储领衔年内最后一次“超级央行周”，美股迈入23小时交易时代](https://news.google.com/rss/articles/CBMijwFBVV95cUxNd3o5dmN1VFMxcmlHc0hkQjJhM1BTRjJhcGd1aGY3UlpHM2R1NVhfZlpBbDU0VUNJbVpGcm84M2pNZlN2LTNRU29UeTJiN0gwbmFCLWczcHdVb3JfaVB1X0JWOHVIYmx6Y2lXV2FnUjZqemZOOFpRNXExd1BuV2VkN1BmUVJub043cTYyTlp4RQ?oc=5) · 21财经
+- [美银警告：美联储想要重新降息，市场可能得先经历一轮阵痛](https://news.google.com/rss/articles/CBMiXEFVX3lxTE91bHpLYXl4c0lJd2dOU0hJMXhMcGRPNi01YnBzSUl5RVVoa3NMbVJTSDExcktDTVd4RmNoZ19pZzd5eTJTVlh4SUphR1IxcXNYZGZhekZIaUxxa2RF?oc=5) · Moomoo
 - [环球下周看点：美联储年内最后一次决议来袭 AI交易能否迎来转机？](https://news.google.com/rss/articles/CBMiSEFVX3lxTE4ycjFmQWJXSV9oT1ljdEFRRVhzaTNVcWxXZjIzNFFSeUVTNkl2cDBOQk5VUGZmbVZuZzBJVlpFRm5fYWVVQW15dg?oc=5) · 财联社
 - [“一切取决于AI交易”！高盛：股票、债券、汇率以及美联储都是“衍生品”](https://news.google.com/rss/articles/CBMirgFBVV95cUxQVmlMbWJQejJQZHlFTFp5TjNsRmdEWThjVlRqMEEyUmJnMVIxaUE2MHVxOUhKTkpVV3A1LUV1ODB0NzM0Z05pakdzWkVIWTRQTWszUGtGbHdXVFdRdkgxMklSY1NlaWRTTHNXYkxELVRzMFhBRTNIZklNOU5ZWVFzMFRwUm96YTMwOGxlTEY3c1lrVVROeTlZVDJiMXoxMkpRWjhYa19XM21aR2dHd2c?oc=5) · 富途牛牛
-- [一周展望：美联储领衔全球央行年末大考！CPI压轴登场，黄金反弹成色几何？-市场参考](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BV09rd1ZRXzgwMGtna3p2WGJLWncyc0M4bkxpekJockR6dklfMkk1Y1Q3NWhlalVWc2lGTkl6SkVqX0hvUlZ1a3pZN21IaFU?oc=5) · 金十数据
-- [下周宏观展望：美联储领衔全球央行年底“扎堆”议息，CPI或揭露核心通胀压力](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42NWFTRGhKMHJueXBtN0c1cFJuRy05dnVDWkI2bkt4TVFSbW8takRPeEhQNWZFVXBxLW1pZVpKSDhaRzlNWFlNN29NNV9yanNiWTI3RGtaM2J6MkxJOUxFcXp6T19sZw?oc=5) · TradingView
-- [美银警告：美联储想要重新降息，市场可能得先经历一轮阵痛](https://news.google.com/rss/articles/CBMiXEFVX3lxTE91bHpLYXl4c0lJd2dOU0hJMXhMcGRPNi01YnBzSUl5RVVoa3NMbVJTSDExcktDTVd4RmNoZ19pZzd5eTJTVlh4SUphR1IxcXNYZGZhekZIaUxxa2RF?oc=5) · Moomoo
-- [下周外盘看点丨美联储领衔年内最后一次“超级央行周”，美股迈入23小时交易时代](https://news.google.com/rss/articles/CBMieEFVX3lxTFBrQ0daRXN2bzZ0Y2ZNb0pxQ3RFUHZSblBtVVZXVEVfVmN3ZzFRVkJuZDhNbHBwVjhHbl92VTZ1RHFIaHp2ZTFQWWs0UkZfcmZER0lwWDNzWEJEM0t6c3lBMXR0MGdVV2J5cm1tazVuLXpIVEtSbXV3TQ?oc=5) · 新浪财经
+- [胡塞武装袭击致沙特主权基金大楼受损 贵金属价格重挫银价跌近5% \| 环球市场](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5OSUdaUFM0Y254VGd1UU9iV0lQbXQ4Y18yQk9xUHFMNndUcjhiaVl1QzM1UjUwS3Rrb2lfZmFFRHFYcXo0OUxXZw?oc=5) · 财联社
 
 方法：透明规则评分：A股动量、市场宽度、短线情绪、外围股市、A50先行、美元与人民币、VIX、美债10Y和新闻标题低权重语气；黄金与原油只作背景，事件传导链不直接计分。
 
