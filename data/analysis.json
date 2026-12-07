@@ -1,46 +1,46 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07 22:05",
-  "score": -43,
-  "stance": "防守优先",
-  "color": "#08783e",
+  "generated_at": "2026-12-08 04:43",
+  "score": -22,
+  "stance": "谨慎防守",
+  "color": "#3b9b68",
   "confidence": "中",
-  "summary": "内部市场与外围压力形成负向共振，先控制暴露并等待风险指标回落。",
+  "summary": "外部或内部风险信号偏多，短期更适合提高验证门槛。",
   "signals": [
     {
       "label": "A股动量",
-      "value": "上证 -1.24%",
-      "contribution": -9.9,
+      "value": "上证 -0.50%",
+      "contribution": -4.0,
       "note": "反映本地市场价格强弱"
     },
     {
       "label": "市场宽度",
-      "value": "涨 467 / 跌 5158",
-      "contribution": -16.7,
+      "value": "涨 1582 / 跌 3925",
+      "contribution": -8.5,
       "note": "上涨家数占优时提高风险偏好"
     },
     {
       "label": "短线情绪",
-      "value": "涨停 37 / 跌停 57 / 炸板率 42.2%",
-      "contribution": -8.6,
+      "value": "涨停 51 / 跌停 42 / 炸板率 31.1%",
+      "contribution": -2.4,
       "note": "涨停扩散加分，炸板率过高扣分"
     },
     {
       "label": "外围股市",
-      "value": "6 个市场均值 -0.51%",
-      "contribution": -3.6,
+      "value": "6 个市场均值 -0.14%",
+      "contribution": -1.0,
       "note": "衡量隔夜风险偏好共振"
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 -0.01%",
-      "contribution": -0.1,
+      "value": "富时 A50 -0.06%",
+      "contribution": -0.4,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6673 (+0.04%) / DXY 104.69 (-0.27%)",
-      "contribution": 0.9,
+      "value": "USD/CNH 6.6675 (+0.05%) / DXY 104.63 (-0.33%)",
+      "contribution": 1.1,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -57,18 +57,18 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 1 / 风险词 1",
-      "contribution": 0,
+      "value": "正向词 1 / 风险词 2",
+      "contribution": -2,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
   "advice": [
-    "研究上优先压力测试与回撤控制，避免仅凭单条利好逆势下注。"
+    "降低追涨优先级，重点观察 VIX、长端利率和跌停扩散是否继续恶化。"
   ],
   "news_tone": {
     "positive_hits": 1,
-    "negative_hits": 1,
-    "score": 0
+    "negative_hits": 2,
+    "score": -2
   },
   "news": [
     {
@@ -78,10 +78,28 @@
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mRWs1ck14d1FNVVBsYXY4UHpuajBaaFE1RHJVSGNXWE1pRDVRamo3YkZzTldrXy1GOUR1TDRMVFRQRmhaNk5LaERybHM2T2NneGw4ajctWWhXQkZpTTNnQTgyVC1lSVdBOERiQ196aHVyQQ?oc=5"
     },
     {
+      "title": "全球市场惊现剧烈震荡！特斯拉暴跌10%、英伟达再挫6%，黄金跳水、比特币逆势反攻",
+      "source": "FX168财经",
+      "published": "Mon, 07 Dec 2026 19:08:38 GMT",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS2JRUE5BdXBuakRadm5FNHpkX2RNX0gxYnFMY2lHUGpuem9UeW1IMmk4d1hnTVN5cXIzSnB2eE1ITkZMZHl0LUFxMTV0eTlzUEZUSnNCcXNWOWlvN2I4R1BOWHNuRmRuN01ZN1BoV0lrQTUxWVZxaXlFM3RvOGpzRGRFd2s?oc=5"
+    },
+    {
+      "title": "一周展望：美联储领衔全球央行年末大考！CPI压轴登场，黄金反弹成色几何？-市场参考",
+      "source": "金十数据",
+      "published": "Mon, 07 Dec 2026 11:08:38 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BV09rd1ZRXzgwMGtna3p2WGJLWncyc0M4bkxpekJockR6dklfMkk1Y1Q3NWhlalVWc2lGTkl6SkVqX0hvUlZ1a3pZN21IaFU?oc=5"
+    },
+    {
       "title": "环球下周看点：美联储年内最后一次决议来袭 AI交易能否迎来转机？",
       "source": "财联社",
       "published": "Mon, 07 Dec 2026 01:46:01 GMT",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4ycjFmQWJXSV9oT1ljdEFRRVhzaTNVcWxXZjIzNFFSeUVTNkl2cDBOQk5VUGZmbVZuZzBJVlpFRm5fYWVVQW15dg?oc=5"
+    },
+    {
+      "title": "英偉達財報及美聯儲議息在即 全球股市下跌",
+      "source": "大紀元",
+      "published": "Mon, 07 Dec 2026 15:54:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5maW5fenNkM0k1MG90R09zR1VHbUxqTDdCU05UbkpUaDdVcG02V1JWNUJfaW1zOFZMbWtVMnhldlNVSzZlU2FhV01MTlI2d0MyRlZyS3NrbzVsVGZSYjg0UkNVYkRVd9IBZkFVX3lxTE5maW5fenNkM0k1MG90R09zR1VHbUxqTDdCU05UbkpUaDdVcG02V1JWNUJfaW1zOFZMbWtVMnhldlNVSzZlU2FhV01MTlI2d0MyRlZyS3NrbzVsVGZSYjg0UkNVYkRVdw?oc=5"
     },
     {
       "title": "超级央行周来袭：五大央行决议 + 美国CPI，市场静待圣诞老人行情能否兑现",
@@ -90,41 +108,23 @@
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wVUV0OUdSTEVUUkRuVE52YU1fWlRlVlNxREp4LTU0STdJNTZjQWowNWQ4Sm5sYURkeHRCX3cxU1pVMjZ0ZjR5Q1gwTGxQRkdaenNPcDJuTXlDVUU5MDN1VUhELVZFTnRySndocjEyN1N0dWFN?oc=5"
     },
     {
-      "title": "超级周来了！英伟达10-Q报告、美联储决议、美国CPI接踵而至 市场变局正在酝酿",
-      "source": "FX168财经",
-      "published": "Mon, 07 Dec 2026 11:17:46 GMT",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93TldycHFzSGVrZnN0V2dtc0d2NW9HRnF6OFlxdWhnWnF3aWFfSFJiZEI1R2F0Mzkza2hPc1ZHTDJwUlJVRE1XYmZNWkw4dnhxcVlyNWdxT1ZfbWxQY3BESUF3amlYYXgzUzVoV3RITEpibmpPWXAwMw?oc=5"
-    },
-    {
-      "title": "美联储2026年收官决议领衔“超级周”：加息几无悬念，2027点阵图、CPI与AI财报共同检验美股脆弱反弹提供者智通财经",
-      "source": "英为财情 Investing.com",
-      "published": "Mon, 07 Dec 2026 00:27:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DeFd5eWpWU18xbEN3TkNBaFJoYlp1b0V5cjQ1ZEQzSUlNTVJpcFM5dHlRVFBWLXNsWW81Rk9kSHZpZXdUcWJaZ2U0dEFiOWFCYklLR01jS3hXcUtLekRjYjkzelZqVmhBSzZFRHBEdnY?oc=5"
-    },
-    {
-      "title": "12月7日国际晨讯 | 年内最后一个“超级央行周”来袭 美股开启“通宵”模式",
-      "source": "Sohu",
-      "published": "Mon, 07 Dec 2026 01:16:36 GMT",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaGF0ZVZic2ZieUtRNGdGaTY2Z1BZNXJERDVWZERpbTVyTnJVdm5GRk5mMVp2bmZieldRNjNEMFRBNnJUdUl5ZDRvNnpZLV80TVJjQ0k2dGR4VlNBR3piR0k3UmEzVnJaaE1RYUJSTU9UYmp0bTZnT3IzU084a25Wekd1NUF0emx1V1FtMA?oc=5"
-    },
-    {
       "title": "下周展望：央行决议密集来袭，聚焦美联储、澳洲联储、新西兰联储、加拿大央行及瑞士央行",
       "source": "www.tmgm.com",
       "published": "Mon, 07 Dec 2026 09:29:23 GMT",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObVE4WGltb19yZXJYbUZzdjk5UEZyc2R2NF8yME9PM3BkSTQxcjBSMmoyNEZTTTVtWEMtSmM4MHpCdHZJV0lsM3NrbUdsWEdSYVNocFIwUUVYVksxLThUM3MyNDR6X0k4QmdFcldCLVpybm9meWs4aENVOHAxRndBWEZtejdLN25sSGlJNUFUR2ZnMDRqaEdwYWhKaEhXOXRnRjdwTU0zb1RZV2lkRFg1Sm9R?oc=5"
     },
     {
-      "title": "金十数据全球财经早餐| 2026年12月7日-市场参考",
-      "source": "金十数据",
-      "published": "Mon, 07 Dec 2026 03:39:39 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JUFZBRHRKQlVaM01mb2hmdWdQbUZpeXltZGlsY3JiV0pkRnR4ei1NbEdVRF9CTXo3LW84WFJOS3V2OWwwWW4tZHdSMXhKdHc?oc=5"
+      "title": "12月7日国际晨讯 | 年内最后一个“超级央行周”来袭 美股开启“通宵”模式",
+      "source": "Sohu",
+      "published": "Mon, 07 Dec 2026 01:16:36 GMT",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaGF0ZVZic2ZieUtRNGdGaTY2Z1BZNXJERDVWZERpbTVyTnJVdm5GRk5mMVp2bmZieldRNjNEMFRBNnJUdUl5ZDRvNnpZLV80TVJjQ0k2dGR4VlNBR3piR0k3UmEzVnJaaE1RYUJSTU9UYmp0bTZnT3IzU084a25Wekd1NUF0emx1V1FtMA?oc=5"
     }
   ],
   "events": [
     {
       "key": "central_bank",
       "label": "央行与利率",
-      "headline_count": 6,
+      "headline_count": 5,
       "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
       "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
       "watch": [
@@ -137,34 +137,34 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "104.69 / -0.27%",
+          "value": "104.63 / -0.33%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6673 / +0.04%",
+          "value": "6.6675 / +0.05%",
           "state": "fresh"
         }
       ],
       "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
       "headlines": [
         {
+          "title": "一周展望：美联储领衔全球央行年末大考！CPI压轴登场，黄金反弹成色几何？-市场参考",
+          "source": "金十数据",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BV09rd1ZRXzgwMGtna3p2WGJLWncyc0M4bkxpekJockR6dklfMkk1Y1Q3NWhlalVWc2lGTkl6SkVqX0hvUlZ1a3pZN21IaFU?oc=5"
+        },
+        {
           "title": "环球下周看点：美联储年内最后一次决议来袭 AI交易能否迎来转机？",
           "source": "财联社",
           "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4ycjFmQWJXSV9oT1ljdEFRRVhzaTNVcWxXZjIzNFFSeUVTNkl2cDBOQk5VUGZmbVZuZzBJVlpFRm5fYWVVQW15dg?oc=5"
-        },
-        {
-          "title": "超级央行周来袭：五大央行决议 + 美国CPI，市场静待圣诞老人行情能否兑现",
-          "source": "金融界",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wVUV0OUdSTEVUUkRuVE52YU1fWlRlVlNxREp4LTU0STdJNTZjQWowNWQ4Sm5sYURkeHRCX3cxU1pVMjZ0ZjR5Q1gwTGxQRkdaenNPcDJuTXlDVUU5MDN1VUhELVZFTnRySndocjEyN1N0dWFN?oc=5"
         }
       ]
     },
     {
       "key": "inflation",
       "label": "通胀与就业",
-      "headline_count": 3,
+      "headline_count": 2,
       "macro_path": "通胀与就业数据 → 降息路径与实际利率 → 估值折现率",
       "a_share_lens": "成长估值、可选消费、资源品与利率敏感板块",
       "watch": [
@@ -177,27 +177,67 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "104.69 / -0.27%",
+          "value": "104.63 / -0.33%",
           "state": "fresh"
         },
         {
           "code": "NDX",
           "label": "纳斯达克",
-          "value": "24,186.78 / -2.37%",
+          "value": "23,812.34 / -1.55%",
           "state": "fresh"
         }
       ],
       "invalidation": "失效条件：若实际利率与美元反向运行，单条数据不应直接外推为持续风格切换。",
       "headlines": [
         {
+          "title": "一周展望：美联储领衔全球央行年末大考！CPI压轴登场，黄金反弹成色几何？-市场参考",
+          "source": "金十数据",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BV09rd1ZRXzgwMGtna3p2WGJLWncyc0M4bkxpekJockR6dklfMkk1Y1Q3NWhlalVWc2lGTkl6SkVqX0hvUlZ1a3pZN21IaFU?oc=5"
+        },
+        {
           "title": "超级央行周来袭：五大央行决议 + 美国CPI，市场静待圣诞老人行情能否兑现",
           "source": "金融界",
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wVUV0OUdSTEVUUkRuVE52YU1fWlRlVlNxREp4LTU0STdJNTZjQWowNWQ4Sm5sYURkeHRCX3cxU1pVMjZ0ZjR5Q1gwTGxQRkdaenNPcDJuTXlDVUU5MDN1VUhELVZFTnRySndocjEyN1N0dWFN?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "commodities",
+      "label": "商品与成本",
+      "headline_count": 2,
+      "macro_path": "商品价格 → 输入成本与通胀预期 → 企业利润分配",
+      "a_share_lens": "能源、化工、有色、航空运输与中下游成本敏感行业",
+      "watch": [
+        {
+          "code": "WTI",
+          "label": "原油",
+          "value": "81.31 / -2.22%",
+          "state": "fresh"
         },
         {
-          "title": "超级周来了！英伟达10-Q报告、美联储决议、美国CPI接踵而至 市场变局正在酝酿",
+          "code": "GOLD",
+          "label": "黄金",
+          "value": "3,801.30 / +0.48%",
+          "state": "fresh"
+        },
+        {
+          "code": "US10Y",
+          "label": "美债10Y",
+          "value": "4.94%",
+          "state": "stale"
+        }
+      ],
+      "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
+      "headlines": [
+        {
+          "title": "全球市场惊现剧烈震荡！特斯拉暴跌10%、英伟达再挫6%，黄金跳水、比特币逆势反攻",
           "source": "FX168财经",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93TldycHFzSGVrZnN0V2dtc0d2NW9HRnF6OFlxdWhnWnF3aWFfSFJiZEI1R2F0Mzkza2hPc1ZHTDJwUlJVRE1XYmZNWkw4dnhxcVlyNWdxT1ZfbWxQY3BESUF3amlYYXgzUzVoV3RITEpibmpPWXAwMw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS2JRUE5BdXBuakRadm5FNHpkX2RNX0gxYnFMY2lHUGpuem9UeW1IMmk4d1hnTVN5cXIzSnB2eE1ITkZMZHl0LUFxMTV0eTlzUEZUSnNCcXNWOWlvN2I4R1BOWHNuRmRuN01ZN1BoV0lrQTUxWVZxaXlFM3RvOGpzRGRFd2s?oc=5"
+        },
+        {
+          "title": "一周展望：美联储领衔全球央行年末大考！CPI压轴登场，黄金反弹成色几何？-市场参考",
+          "source": "金十数据",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BV09rd1ZRXzgwMGtna3p2WGJLWncyc0M4bkxpekJockR6dklfMkk1Y1Q3NWhlalVWc2lGTkl6SkVqX0hvUlZ1a3pZN21IaFU?oc=5"
         }
       ]
     },
@@ -211,13 +251,13 @@
         {
           "code": "NDX",
           "label": "纳斯达克",
-          "value": "24,186.78 / -2.37%",
+          "value": "23,812.34 / -1.55%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,658.20 / -0.01%",
+          "value": "12,652.40 / -0.06%",
           "state": "fresh"
         },
         {
@@ -230,9 +270,9 @@
       "invalidation": "失效条件：若纳指走弱、A50 不确认或长端利率继续上行，主题热度不等于趋势。",
       "headlines": [
         {
-          "title": "超级周来了！英伟达10-Q报告、美联储决议、美国CPI接踵而至 市场变局正在酝酿",
+          "title": "全球市场惊现剧烈震荡！特斯拉暴跌10%、英伟达再挫6%，黄金跳水、比特币逆势反攻",
           "source": "FX168财经",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93TldycHFzSGVrZnN0V2dtc0d2NW9HRnF6OFlxdWhnWnF3aWFfSFJiZEI1R2F0Mzkza2hPc1ZHTDJwUlJVRE1XYmZNWkw4dnhxcVlyNWdxT1ZfbWxQY3BESUF3amlYYXgzUzVoV3RITEpibmpPWXAwMw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS2JRUE5BdXBuakRadm5FNHpkX2RNX0gxYnFMY2lHUGpuem9UeW1IMmk4d1hnTVN5cXIzSnB2eE1ITkZMZHl0LUFxMTV0eTlzUEZUSnNCcXNWOWlvN2I4R1BOWHNuRmRuN01ZN1BoV0lrQTUxWVZxaXlFM3RvOGpzRGRFd2s?oc=5"
         }
       ]
     }
