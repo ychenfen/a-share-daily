@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07 11:28",
+  "generated_at": "2026-12-07 19:18",
   "status": {
     "schema_version": 1,
-    "checked_at": "2026-12-07 11:28",
-    "slot": "overnight",
-    "slot_label": "外围收盘",
+    "checked_at": "2026-12-07 19:18",
+    "slot": "open",
+    "slot_label": "开盘脉搏",
     "target_date": "2026-12-07",
     "market_data_date": "2026-12-07",
     "market_state": "live",
     "pulse_updated": true,
     "daily_updated": false,
     "pulse_file": "data/pulses/2026-12.csv",
-    "message": "外围收盘已更新"
+    "message": "开盘脉搏已更新"
   },
   "global": {
     "schema_version": 1,
-    "generated_at": "2026-12-07 11:28",
+    "generated_at": "2026-12-07 19:18",
     "markets": [
       {
         "code": "SPX",
@@ -59,11 +59,11 @@
         "name": "恒生指数",
         "region": "中国香港",
         "kind": "index",
-        "close": 22286.63,
-        "pct": 0.06,
-        "change": 14.11,
+        "close": 22351.86,
+        "pct": 0.36,
+        "change": 79.34,
         "previous_close": 22272.52,
-        "quote_time": "2026/12/07 11:13:27",
+        "quote_time": "2026/12/07 18:31:09",
         "stale": false
       },
       {
@@ -98,11 +98,11 @@
         "region": "中国离岸",
         "kind": "future",
         "role": "scored",
-        "close": 12678.6,
-        "pct": -0.4350557562431301,
-        "change": -55.399999999999636,
-        "previous_close": 12734.0,
-        "quote_time": "2026-12-07 11:28:54",
+        "close": 12677.56,
+        "pct": 0.1387045813586063,
+        "change": 17.55999999999949,
+        "previous_close": 12660.0,
+        "quote_time": "2026-12-07 19:18:49",
         "stale": false
       },
       {
@@ -111,11 +111,11 @@
         "region": "中国离岸",
         "kind": "fx",
         "role": "scored",
-        "close": 6.6687,
-        "pct": 0.0630204816565394,
-        "change": 0.0041999999999999815,
+        "close": 6.6652,
+        "pct": 0.010503413609419532,
+        "change": 0.0006999999999992568,
         "previous_close": 6.6645,
-        "quote_time": "2026-12-07 11:28:40",
+        "quote_time": "2026-12-07 19:18:39",
         "stale": false
       },
       {
@@ -124,11 +124,11 @@
         "region": "全球",
         "kind": "index",
         "role": "scored",
-        "close": 104.9946,
-        "pct": 0.01104940799938614,
-        "change": 0.011600000000001387,
+        "close": 104.5909,
+        "pct": -0.37348904108284176,
+        "change": -0.3920999999999992,
         "previous_close": 104.983,
-        "quote_time": "2026-12-07 11:28:45",
+        "quote_time": "2026-12-07 19:18:49",
         "stale": false
       },
       {
@@ -137,11 +137,11 @@
         "region": "全球商品",
         "kind": "future",
         "role": "context",
-        "close": 3793.751,
-        "pct": 0.2762403192979601,
-        "change": 10.451000000000022,
+        "close": 3795.017,
+        "pct": 0.30970316919090024,
+        "change": 11.716999999999643,
         "previous_close": 3783.3,
-        "quote_time": "2026-12-07 11:28:52",
+        "quote_time": "2026-12-07 19:18:51",
         "stale": false
       },
       {
@@ -150,11 +150,11 @@
         "region": "全球商品",
         "kind": "future",
         "role": "context",
-        "close": 84.311,
-        "pct": 1.396271797955495,
-        "change": 1.1610000000000014,
+        "close": 83.541,
+        "pct": 0.47023451593504184,
+        "change": 0.39099999999999113,
         "previous_close": 83.15,
-        "quote_time": "2026-12-07 11:28:44",
+        "quote_time": "2026-12-07 19:18:51",
         "stale": false
       }
     ],
@@ -196,8 +196,8 @@
   },
   "analysis": {
     "schema_version": 1,
-    "generated_at": "2026-12-07 11:28",
-    "score": -52,
+    "generated_at": "2026-12-07 19:18",
+    "score": -43,
     "stance": "防守优先",
     "color": "#08783e",
     "confidence": "中",
@@ -223,20 +223,20 @@
       },
       {
         "label": "外围股市",
-        "value": "6 个市场均值 -0.56%",
-        "contribution": -3.9,
+        "value": "6 个市场均值 -0.51%",
+        "contribution": -3.6,
         "note": "衡量隔夜风险偏好共振"
       },
       {
         "label": "A50 先行",
-        "value": "富时 A50 -0.44%",
-        "contribution": -2.6,
+        "value": "富时 A50 +0.14%",
+        "contribution": 0.8,
         "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
       },
       {
         "label": "美元与人民币",
-        "value": "USD/CNH 6.6687 (+0.06%) / DXY 104.99 (+0.01%)",
-        "contribution": -0.8,
+        "value": "USD/CNH 6.6652 (+0.01%) / DXY 104.59 (-0.37%)",
+        "contribution": 1.7,
         "note": "美元走弱与人民币走强通常缓解外部流动性压力"
       },
       {
@@ -253,8 +253,8 @@
       },
       {
         "label": "新闻语气",
-        "value": "正向词 2 / 风险词 4",
-        "contribution": -4,
+        "value": "正向词 1 / 风险词 2",
+        "contribution": -2,
         "note": "标题关键词只做低权重提示，不代替事实核验"
       }
     ],
@@ -262,16 +262,34 @@
       "研究上优先压力测试与回撤控制，避免仅凭单条利好逆势下注。"
     ],
     "news_tone": {
-      "positive_hits": 2,
-      "negative_hits": 4,
-      "score": -4
+      "positive_hits": 1,
+      "negative_hits": 2,
+      "score": -2
     },
     "news": [
+      {
+        "title": "环球下周看点：美联储年内最后一次决议来袭 AI交易能否迎来转机？",
+        "source": "财联社",
+        "published": "Mon, 07 Dec 2026 01:46:01 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4ycjFmQWJXSV9oT1ljdEFRRVhzaTNVcWxXZjIzNFFSeUVTNkl2cDBOQk5VUGZmbVZuZzBJVlpFRm5fYWVVQW15dg?oc=5"
+      },
+      {
+        "title": "超级央行周来袭：五大央行决议 + 美国CPI，市场静待圣诞老人行情能否兑现",
+        "source": "金融界",
+        "published": "Mon, 07 Dec 2026 02:14:26 GMT",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wVUV0OUdSTEVUUkRuVE52YU1fWlRlVlNxREp4LTU0STdJNTZjQWowNWQ4Sm5sYURkeHRCX3cxU1pVMjZ0ZjR5Q1gwTGxQRkdaenNPcDJuTXlDVUU5MDN1VUhELVZFTnRySndocjEyN1N0dWFN?oc=5"
+      },
       {
         "title": "12月7日国际晨讯 | 年内最后一个“超级央行周”来袭 美股开启“通宵”模式",
         "source": "Sohu",
         "published": "Mon, 07 Dec 2026 01:16:36 GMT",
         "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaGF0ZVZic2ZieUtRNGdGaTY2Z1BZNXJERDVWZERpbTVyTnJVdm5GRk5mMVp2bmZieldRNjNEMFRBNnJUdUl5ZDRvNnpZLV80TVJjQ0k2dGR4VlNBR3piR0k3UmEzVnJaaE1RYUJSTU9UYmp0bTZnT3IzU084a25Wekd1NUF0emx1V1FtMA?oc=5"
+      },
+      {
+        "title": "下周展望：央行决议密集来袭，聚焦美联储、澳洲联储、新西兰联储、加拿大央行及瑞士央行",
+        "source": "www.tmgm.com",
+        "published": "Mon, 07 Dec 2026 09:29:23 GMT",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObVE4WGltb19yZXJYbUZzdjk5UEZyc2R2NF8yME9PM3BkSTQxcjBSMmoyNEZTTTVtWEMtSmM4MHpCdHZJV0lsM3NrbUdsWEdSYVNocFIwUUVYVksxLThUM3MyNDR6X0k4QmdFcldCLVpybm9meWs4aENVOHAxRndBWEZtejdLN25sSGlJNUFUR2ZnMDRqaEdwYWhKaEhXOXRnRjdwTU0zb1RZV2lkRFg1Sm9R?oc=5"
       },
       {
         "title": "美联储2026年收官决议领衔“超级周”：加息几无悬念，2027点阵图、CPI与AI财报共同检验美股脆弱反弹提供者智通财经",
@@ -280,34 +298,16 @@
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DeFd5eWpWU18xbEN3TkNBaFJoYlp1b0V5cjQ1ZEQzSUlNTVJpcFM5dHlRVFBWLXNsWW81Rk9kSHZpZXdUcWJaZ2U0dEFiOWFCYklLR01jS3hXcUtLekRjYjkzelZqVmhBSzZFRHBEdnY?oc=5"
       },
       {
-        "title": "超级央行周将至！美联储12月加息板上钉钉，看点阵图定调2027",
-        "source": "格隆汇",
-        "published": "Sun, 06 Dec 2026 19:25:46 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nWVBETVRYWi1rcHItMUIwdW9pMlJhaUdRSVBXeGF1Nk4xM1FPRUhaQmFRREthcmpfVFgyazBOS2RIcGdzWFBITQ?oc=5"
+        "title": "一周展望：美联储领衔央行决议 美股迈入全天候交易时代",
+        "source": "FOREX.com",
+        "published": "Sun, 06 Dec 2026 18:27:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdlRRZElDSU1jbWx3ZTQ0a3NSN253UVk1VlVUeUFoMnAtV0o4MDRUU0lYQjZSV1hmbG5fWDNwQWxORy01c0hNTm9FZW56d2Q3OXVrNnFlSmJUSkNoaWlDX0gxcmp3cWRqWDFYUl9WZDhOcll6UDN1YU5Cdm13Y2Y3YWx2Rl94NzFyS3BiMlFIZE5DSjdpRWZKUzUwMnZDRGvSAasBQVVfeXFMTkozQlNsT3VqbXBTV1dwU0Y4bU9fLVY2eGhCYjZCY2xDX1kwNHNnam9uOUxuSWtZc3gtLUMxZnB2S1h0VFZrQk9fWDBEekp6TFhpamJXM3BHWG1ENUN1aFVwSGFEQy1GQUpzSlM2eTBNTzUxYzhFQmxXYUdQS3RRWFRUdzNQcEdaRlVHdkRwYXotT18zSDRxQk5SbWpieUhxZzdOQVNaVW04ZHY4?oc=5"
       },
       {
-        "title": "美股将正式启动23小时交易，对A股影响有多大？两大巨头，大手笔分红超500亿元丨周末要闻速递-证券之星",
-        "source": "证券之星",
-        "published": "Sun, 06 Dec 2026 11:11:02 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xS0xhRmZxeUFqOHBObmN5dUpqQUE5NTd1Nk54SUpRQnJzSDZTSkZSNnhfZXBpZkVBV2wtNGtIa0xZektKdDR5TGNyVE82d193XzlET0t6NUpncTdVVXc?oc=5"
-      },
-      {
-        "title": "下周宏观展望：美联储领衔超级央行周，美股市场启动每日23小时交易",
-        "source": "BlockBeats",
-        "published": "Sun, 06 Dec 2026 14:03:23 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yX2lVaC1Qc00xRUFaMmVtS2U0MWFaSFF2NXdkdlI5ME5TUUd1Y2dyYzVTTFBFeGk3ZUdWbXh2UDZLbWhmOWhxUFcxSzR6c2hLYjRwWHJ3?oc=5"
-      },
-      {
-        "title": "下周外盘看点丨美联储领衔年内最后一次“超级央行周”，美股迈入23小时交易时代",
-        "source": "21财经",
-        "published": "Sun, 06 Dec 2026 04:37:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd3o5dmN1VFMxcmlHc0hkQjJhM1BTRjJhcGd1aGY3UlpHM2R1NVhfZlpBbDU0VUNJbVpGcm84M2pNZlN2LTNRU29UeTJiN0gwbmFCLWczcHdVb3JfaVB1X0JWOHVIYmx6Y2lXV2FnUjZqemZOOFpRNXExd1BuV2VkN1BmUVJub043cTYyTlp4RQ?oc=5"
-      },
-      {
-        "title": "美银警告：美联储想要重新降息，市场可能得先经历一轮阵痛",
-        "source": "Moomoo",
-        "published": "Sun, 06 Dec 2026 08:18:56 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91bHpLYXl4c0lJd2dOU0hJMXhMcGRPNi01YnBzSUl5RVVoa3NMbVJTSDExcktDTVd4RmNoZ19pZzd5eTJTVlh4SUphR1IxcXNYZGZhekZIaUxxa2RF?oc=5"
+        "title": "金十数据全球财经早餐| 2026年12月7日-市场参考",
+        "source": "金十数据",
+        "published": "Mon, 07 Dec 2026 03:39:39 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JUFZBRHRKQlVaM01mb2hmdWdQbUZpeXltZGlsY3JiV0pkRnR4ei1NbEdVRF9CTXo3LW84WFJOS3V2OWwwWW4tZHdSMXhKdHc?oc=5"
       },
       {
         "title": "美银警告全球升息潮或引爆美股修正实质殖利率逼近3%_公司新闻",
@@ -333,34 +333,34 @@
           {
             "code": "DXY",
             "label": "美元指数",
-            "value": "104.99 / +0.01%",
+            "value": "104.59 / -0.37%",
             "state": "fresh"
           },
           {
             "code": "USDCNH",
             "label": "USD/CNH",
-            "value": "6.6687 / +0.06%",
+            "value": "6.6652 / +0.01%",
             "state": "fresh"
           }
         ],
         "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
         "headlines": [
           {
-            "title": "12月7日国际晨讯 | 年内最后一个“超级央行周”来袭 美股开启“通宵”模式",
-            "source": "Sohu",
-            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaGF0ZVZic2ZieUtRNGdGaTY2Z1BZNXJERDVWZERpbTVyTnJVdm5GRk5mMVp2bmZieldRNjNEMFRBNnJUdUl5ZDRvNnpZLV80TVJjQ0k2dGR4VlNBR3piR0k3UmEzVnJaaE1RYUJSTU9UYmp0bTZnT3IzU084a25Wekd1NUF0emx1V1FtMA?oc=5"
+            "title": "环球下周看点：美联储年内最后一次决议来袭 AI交易能否迎来转机？",
+            "source": "财联社",
+            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4ycjFmQWJXSV9oT1ljdEFRRVhzaTNVcWxXZjIzNFFSeUVTNkl2cDBOQk5VUGZmbVZuZzBJVlpFRm5fYWVVQW15dg?oc=5"
           },
           {
-            "title": "美联储2026年收官决议领衔“超级周”：加息几无悬念，2027点阵图、CPI与AI财报共同检验美股脆弱反弹提供者智通财经",
-            "source": "英为财情 Investing.com",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DeFd5eWpWU18xbEN3TkNBaFJoYlp1b0V5cjQ1ZEQzSUlNTVJpcFM5dHlRVFBWLXNsWW81Rk9kSHZpZXdUcWJaZ2U0dEFiOWFCYklLR01jS3hXcUtLekRjYjkzelZqVmhBSzZFRHBEdnY?oc=5"
+            "title": "超级央行周来袭：五大央行决议 + 美国CPI，市场静待圣诞老人行情能否兑现",
+            "source": "金融界",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wVUV0OUdSTEVUUkRuVE52YU1fWlRlVlNxREp4LTU0STdJNTZjQWowNWQ4Sm5sYURkeHRCX3cxU1pVMjZ0ZjR5Q1gwTGxQRkdaenNPcDJuTXlDVUU5MDN1VUhELVZFTnRySndocjEyN1N0dWFN?oc=5"
           }
         ]
       },
       {
         "key": "inflation",
         "label": "通胀与就业",
-        "headline_count": 1,
+        "headline_count": 2,
         "macro_path": "通胀与就业数据 → 降息路径与实际利率 → 估值折现率",
         "a_share_lens": "成长估值、可选消费、资源品与利率敏感板块",
         "watch": [
@@ -373,7 +373,7 @@
           {
             "code": "DXY",
             "label": "美元指数",
-            "value": "104.99 / +0.01%",
+            "value": "104.59 / -0.37%",
             "state": "fresh"
           },
           {
@@ -385,6 +385,11 @@
         ],
         "invalidation": "失效条件：若实际利率与美元反向运行，单条数据不应直接外推为持续风格切换。",
         "headlines": [
+          {
+            "title": "超级央行周来袭：五大央行决议 + 美国CPI，市场静待圣诞老人行情能否兑现",
+            "source": "金融界",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wVUV0OUdSTEVUUkRuVE52YU1fWlRlVlNxREp4LTU0STdJNTZjQWowNWQ4Sm5sYURkeHRCX3cxU1pVMjZ0ZjR5Q1gwTGxQRkdaenNPcDJuTXlDVUU5MDN1VUhELVZFTnRySndocjEyN1N0dWFN?oc=5"
+          },
           {
             "title": "美联储2026年收官决议领衔“超级周”：加息几无悬念，2027点阵图、CPI与AI财报共同检验美股脆弱反弹提供者智通财经",
             "source": "英为财情 Investing.com",
@@ -398,11 +403,11 @@
   },
   "scorecard": {
     "schema_version": 1,
-    "generated_at": "2026-12-07 11:28",
+    "generated_at": "2026-12-07 19:18",
     "method": "真实运行信号的前向检验；不使用回填的全球与新闻数据伪造历史成绩。",
     "status": "ready",
     "minimum_samples": 20,
-    "signal_count": 390,
+    "signal_count": 391,
     "matured_1d": 377,
     "directional_1d": 332,
     "hit_rate_1d": 43.4,
@@ -439,14 +444,39 @@
       }
     ],
     "current": {
-      "captured_at": "2026-12-07 11:28",
-      "slot": "overnight",
-      "score": "-52",
+      "captured_at": "2026-12-07 19:18",
+      "slot": "open",
+      "score": "-43",
       "stance": "防守优先",
       "confidence": "中",
       "health": "markets,us10y,vix"
     },
     "recent": [
+      {
+        "captured_at": "2026-12-07 19:18",
+        "slot": "open",
+        "signal_date": "2026-12-07",
+        "market_asof_date": "2026-12-07",
+        "score": "-43",
+        "stance": "防守优先",
+        "confidence": "中",
+        "sh_close": "3618.69",
+        "sh_pct": "-1.24",
+        "global_avg": "-0.514",
+        "a50_pct": "0.1387045813586063",
+        "usdcnh": "6.6652",
+        "usdcnh_pct": "0.010503413609419532",
+        "dxy": "104.5909",
+        "dxy_pct": "-0.37348904108284176",
+        "vix": "15.44",
+        "us10y": "4.94",
+        "health": "markets,us10y,vix",
+        "return_1d": null,
+        "return_3d": null,
+        "return_5d": null,
+        "direction": -1,
+        "hit_1d": null
+      },
       {
         "captured_at": "2026-12-07 11:28",
         "slot": "overnight",
@@ -921,31 +951,6 @@
         "return_5d": null,
         "direction": 1,
         "hit_1d": false
-      },
-      {
-        "captured_at": "2026-12-03 10:59",
-        "slot": "midday",
-        "signal_date": "2026-12-03",
-        "market_asof_date": "2026-12-03",
-        "score": "12",
-        "stance": "谨慎偏多",
-        "confidence": "中",
-        "sh_close": "3667.76",
-        "sh_pct": "0.40",
-        "global_avg": "0.3144",
-        "a50_pct": "-0.6045276045276049",
-        "usdcnh": "6.6625",
-        "usdcnh_pct": "-0.013506618242942192",
-        "dxy": "104.9485",
-        "dxy_pct": "0.09470744650412755",
-        "vix": "15.44",
-        "us10y": "4.94",
-        "health": "markets,us10y,vix",
-        "return_1d": -0.1,
-        "return_3d": null,
-        "return_5d": null,
-        "direction": 1,
-        "hit_1d": false
       }
     ],
     "disclaimer": "样本量不足时不展示结论；历史表现不代表未来收益。"
@@ -995,23 +1000,23 @@
     }
   },
   "latest_pulse": {
-    "captured_at": "2026-12-07 11:28",
-    "slot": "overnight",
+    "captured_at": "2026-12-07 19:18",
+    "slot": "open",
     "date": "2026-12-07",
-    "上证指数_close": "3602.37",
-    "深证成指_close": "10647.08",
-    "创业板指_close": "2318.12",
-    "沪深300_close": "3992.19",
-    "科创50_close": "1351.81",
-    "上证指数_pct": "-0.45",
-    "深证成指_pct": "-0.50",
-    "创业板指_pct": "-1.53",
-    "沪深300_pct": "-0.34",
-    "科创50_pct": "-0.68",
-    "amount_yi": "9555.4",
-    "up": "1842",
-    "down": "3622",
-    "flat": "191",
+    "上证指数_close": "3600.62",
+    "深证成指_close": "10599.24",
+    "创业板指_close": "2301.07",
+    "沪深300_close": "3994.11",
+    "科创50_close": "1328.37",
+    "上证指数_pct": "-0.50",
+    "深证成指_pct": "-0.95",
+    "创业板指_pct": "-2.25",
+    "沪深300_pct": "-0.29",
+    "科创50_pct": "-2.40",
+    "amount_yi": "15743.2",
+    "up": "1582",
+    "down": "3925",
+    "flat": "148",
     "limit_up": "",
     "limit_down": "",
     "broken": "",
