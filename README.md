@@ -19,7 +19,7 @@
 <a href="https://ychenfen.github.io/a-share-daily/"><img alt="A-Share Pulse 市场天气台" src="assets/social-preview.png"></a>
 
 > [!NOTE]
-> **🟢 盘中** · 开盘脉搏已更新 · 最后检查 `2026-12-07 19:18`（北京时间）
+> **🟢 盘中** · 午间脉搏已更新 · 最后检查 `2026-12-07 22:05`（北京时间）
 
 [🌐 在线大屏](https://ychenfen.github.io/a-share-daily/) · [一键生成自己的版本](https://github.com/ychenfen/a-share-daily/generate) · [最新 JSON](data/latest.json) · [运行状态](data/status.json) · [完整历史](data/) · [数据字典](docs/DATA_SCHEMA.md) · [自动任务](https://github.com/ychenfen/a-share-daily/actions) · [讨论区](https://github.com/ychenfen/a-share-daily/discussions) · [路线图](ROADMAP.md) · [参与贡献](CONTRIBUTING.md)
 
@@ -66,11 +66,11 @@
 
 | 资产 | 角色 | 最新值 | 涨跌幅 | 状态 |
 | --- | --- | ---: | ---: | --- |
-| 富时中国 A50 期货 | 低权重计分 | 12,677.56 | +0.14% | 最新 |
-| 美元兑离岸人民币 | 低权重计分 | 6.6652 | +0.01% | 最新 |
-| 美元指数 | 低权重计分 | 104.59 | -0.37% | 最新 |
-| COMEX 黄金 | 背景观察 | 3,795.02 | +0.31% | 最新 |
-| WTI 原油 | 背景观察 | 83.54 | +0.47% | 最新 |
+| 富时中国 A50 期货 | 低权重计分 | 12,658.20 | -0.01% | 最新 |
+| 美元兑离岸人民币 | 低权重计分 | 6.6673 | +0.04% | 最新 |
+| 美元指数 | 低权重计分 | 104.69 | -0.27% | 最新 |
+| COMEX 黄金 | 背景观察 | 3,779.32 | -0.11% | 最新 |
+| WTI 原油 | 背景观察 | 83.24 | +0.11% | 最新 |
 
 > ⚠️ 数据降级：全球指数、VIX、美债10Y本轮未完全刷新，已尽量保留最近有效值。
 
@@ -82,11 +82,11 @@
 | 市场宽度 | 涨 467 / 跌 5158 | -16.7 | 上涨家数占优时提高风险偏好 |
 | 短线情绪 | 涨停 37 / 跌停 57 / 炸板率 42.2% | -8.6 | 涨停扩散加分，炸板率过高扣分 |
 | 外围股市 | 6 个市场均值 -0.51% | -3.6 | 衡量隔夜风险偏好共振 |
-| A50 先行 | 富时 A50 +0.14% | +0.8 | 离岸期货只作低权重先行确认，避免重复计算 A 股现货动量 |
-| 美元与人民币 | USD/CNH 6.6652 (+0.01%) / DXY 104.59 (-0.37%) | +1.7 | 美元走弱与人民币走强通常缓解外部流动性压力 |
+| A50 先行 | 富时 A50 -0.01% | -0.1 | 离岸期货只作低权重先行确认，避免重复计算 A 股现货动量 |
+| 美元与人民币 | USD/CNH 6.6673 (+0.04%) / DXY 104.69 (-0.27%) | +0.9 | 美元走弱与人民币走强通常缓解外部流动性压力 |
 | 波动压力 | VIX 15.44 | +0.0 | VIX 越高，全球避险需求通常越强 |
 | 利率压力 | 美债 10Y 4.94% | -5.0 | 长端利率偏高时压制高估值资产 |
-| 新闻语气 | 正向词 1 / 风险词 2 | -2.0 | 标题关键词只做低权重提示，不代替事实核验 |
+| 新闻语气 | 正向词 1 / 风险词 1 | +0.0 | 标题关键词只做低权重提示，不代替事实核验 |
 
 ### 事件传导链
 
@@ -94,8 +94,9 @@
 
 | 事件线索 | 宏观传导 | A 股映射 | 观察指标 | 失效条件 |
 | --- | --- | --- | --- | --- |
-| 央行与利率（6 条） | 政策利率预期 → 美债收益率与美元 → 全球流动性 | 高估值成长、券商、地产与人民币敏感资产 | 美债10Y 4.94%（最近有效值） / 美元指数 104.59 / -0.37%（最新） / USD/CNH 6.6652 / +0.01%（最新） | 失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。 |
-| 通胀与就业（2 条） | 通胀与就业数据 → 降息路径与实际利率 → 估值折现率 | 成长估值、可选消费、资源品与利率敏感板块 | 美债10Y 4.94%（最近有效值） / 美元指数 104.59 / -0.37%（最新） / 纳斯达克 24,186.78 / -2.37%（最新） | 失效条件：若实际利率与美元反向运行，单条数据不应直接外推为持续风格切换。 |
+| 央行与利率（6 条） | 政策利率预期 → 美债收益率与美元 → 全球流动性 | 高估值成长、券商、地产与人民币敏感资产 | 美债10Y 4.94%（最近有效值） / 美元指数 104.69 / -0.27%（最新） / USD/CNH 6.6673 / +0.04%（最新） | 失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。 |
+| 通胀与就业（3 条） | 通胀与就业数据 → 降息路径与实际利率 → 估值折现率 | 成长估值、可选消费、资源品与利率敏感板块 | 美债10Y 4.94%（最近有效值） / 美元指数 104.69 / -0.27%（最新） / 纳斯达克 24,186.78 / -2.37%（最新） | 失效条件：若实际利率与美元反向运行，单条数据不应直接外推为持续风格切换。 |
+| 科技与产业（1 条） | 科技盈利与估值 → 全球成长风格 → 风险偏好扩散 | 半导体、算力、通信与其他高估值成长方向 | 纳斯达克 24,186.78 / -2.37%（最新） / 富时A50 12,658.20 / -0.01%（最新） / 美债10Y 4.94%（最近有效值） | 失效条件：若纳指走弱、A50 不确认或长端利率继续上行，主题热度不等于趋势。 |
 
 ### 研究观察
 
@@ -103,12 +104,12 @@
 
 ### 新闻雷达
 
+- [推荐几个财经APP？2026年6款主流财经APP评测：全球行情、美股23小时交易怎么看？](https://news.google.com/rss/articles/CBMickFVX3lxTE5mRWs1ck14d1FNVVBsYXY4UHpuajBaaFE1RHJVSGNXWE1pRDVRamo3YkZzTldrXy1GOUR1TDRMVFRQRmhaNk5LaERybHM2T2NneGw4ajctWWhXQkZpTTNnQTgyVC1lSVdBOERiQ196aHVyQQ?oc=5) · 新浪网
 - [环球下周看点：美联储年内最后一次决议来袭 AI交易能否迎来转机？](https://news.google.com/rss/articles/CBMiSEFVX3lxTE4ycjFmQWJXSV9oT1ljdEFRRVhzaTNVcWxXZjIzNFFSeUVTNkl2cDBOQk5VUGZmbVZuZzBJVlpFRm5fYWVVQW15dg?oc=5) · 财联社
 - [超级央行周来袭：五大央行决议 + 美国CPI，市场静待圣诞老人行情能否兑现](https://news.google.com/rss/articles/CBMidEFVX3lxTE1wVUV0OUdSTEVUUkRuVE52YU1fWlRlVlNxREp4LTU0STdJNTZjQWowNWQ4Sm5sYURkeHRCX3cxU1pVMjZ0ZjR5Q1gwTGxQRkdaenNPcDJuTXlDVUU5MDN1VUhELVZFTnRySndocjEyN1N0dWFN?oc=5) · 金融界
-- [12月7日国际晨讯 \| 年内最后一个“超级央行周”来袭 美股开启“通宵”模式](https://news.google.com/rss/articles/CBMijAFBVV95cUxQaGF0ZVZic2ZieUtRNGdGaTY2Z1BZNXJERDVWZERpbTVyTnJVdm5GRk5mMVp2bmZieldRNjNEMFRBNnJUdUl5ZDRvNnpZLV80TVJjQ0k2dGR4VlNBR3piR0k3UmEzVnJaaE1RYUJSTU9UYmp0bTZnT3IzU084a25Wekd1NUF0emx1V1FtMA?oc=5) · Sohu
-- [下周展望：央行决议密集来袭，聚焦美联储、澳洲联储、新西兰联储、加拿大央行及瑞士央行](https://news.google.com/rss/articles/CBMisgFBVV95cUxObVE4WGltb19yZXJYbUZzdjk5UEZyc2R2NF8yME9PM3BkSTQxcjBSMmoyNEZTTTVtWEMtSmM4MHpCdHZJV0lsM3NrbUdsWEdSYVNocFIwUUVYVksxLThUM3MyNDR6X0k4QmdFcldCLVpybm9meWs4aENVOHAxRndBWEZtejdLN25sSGlJNUFUR2ZnMDRqaEdwYWhKaEhXOXRnRjdwTU0zb1RZV2lkRFg1Sm9R?oc=5) · www.tmgm.com
+- [超级周来了！英伟达10-Q报告、美联储决议、美国CPI接踵而至 市场变局正在酝酿](https://news.google.com/rss/articles/CBMieEFVX3lxTE93TldycHFzSGVrZnN0V2dtc0d2NW9HRnF6OFlxdWhnWnF3aWFfSFJiZEI1R2F0Mzkza2hPc1ZHTDJwUlJVRE1XYmZNWkw4dnhxcVlyNWdxT1ZfbWxQY3BESUF3amlYYXgzUzVoV3RITEpibmpPWXAwMw?oc=5) · FX168财经
 - [美联储2026年收官决议领衔“超级周”：加息几无悬念，2027点阵图、CPI与AI财报共同检验美股脆弱反弹提供者智通财经](https://news.google.com/rss/articles/CBMicEFVX3lxTE1DeFd5eWpWU18xbEN3TkNBaFJoYlp1b0V5cjQ1ZEQzSUlNTVJpcFM5dHlRVFBWLXNsWW81Rk9kSHZpZXdUcWJaZ2U0dEFiOWFCYklLR01jS3hXcUtLekRjYjkzelZqVmhBSzZFRHBEdnY?oc=5) · 英为财情 Investing.com
-- [一周展望：美联储领衔央行决议 美股迈入全天候交易时代](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdlRRZElDSU1jbWx3ZTQ0a3NSN253UVk1VlVUeUFoMnAtV0o4MDRUU0lYQjZSV1hmbG5fWDNwQWxORy01c0hNTm9FZW56d2Q3OXVrNnFlSmJUSkNoaWlDX0gxcmp3cWRqWDFYUl9WZDhOcll6UDN1YU5Cdm13Y2Y3YWx2Rl94NzFyS3BiMlFIZE5DSjdpRWZKUzUwMnZDRGvSAasBQVVfeXFMTkozQlNsT3VqbXBTV1dwU0Y4bU9fLVY2eGhCYjZCY2xDX1kwNHNnam9uOUxuSWtZc3gtLUMxZnB2S1h0VFZrQk9fWDBEekp6TFhpamJXM3BHWG1ENUN1aFVwSGFEQy1GQUpzSlM2eTBNTzUxYzhFQmxXYUdQS3RRWFRUdzNQcEdaRlVHdkRwYXotT18zSDRxQk5SbWpieUhxZzdOQVNaVW04ZHY4?oc=5) · FOREX.com
+- [12月7日国际晨讯 \| 年内最后一个“超级央行周”来袭 美股开启“通宵”模式](https://news.google.com/rss/articles/CBMijAFBVV95cUxQaGF0ZVZic2ZieUtRNGdGaTY2Z1BZNXJERDVWZERpbTVyTnJVdm5GRk5mMVp2bmZieldRNjNEMFRBNnJUdUl5ZDRvNnpZLV80TVJjQ0k2dGR4VlNBR3piR0k3UmEzVnJaaE1RYUJSTU9UYmp0bTZnT3IzU084a25Wekd1NUF0emx1V1FtMA?oc=5) · Sohu
 
 方法：透明规则评分：A股动量、市场宽度、短线情绪、外围股市、A50先行、美元与人民币、VIX、美债10Y和新闻标题低权重语气；黄金与原油只作背景，事件传导链不直接计分。
 
