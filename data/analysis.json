@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07 04:42",
-  "score": -48,
+  "generated_at": "2026-12-07 11:28",
+  "score": -52,
   "stance": "防守优先",
   "color": "#08783e",
   "confidence": "中",
@@ -27,20 +27,20 @@
     },
     {
       "label": "外围股市",
-      "value": "6 个市场均值 -0.77%",
-      "contribution": -5.4,
+      "value": "6 个市场均值 -0.56%",
+      "contribution": -3.9,
       "note": "衡量隔夜风险偏好共振"
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 +0.36%",
-      "contribution": 2.2,
+      "value": "富时 A50 -0.44%",
+      "contribution": -2.6,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6650 (+0.08%) / DXY 104.95 (-0.10%)",
-      "contribution": -0.5,
+      "value": "USD/CNH 6.6687 (+0.06%) / DXY 104.99 (+0.01%)",
+      "contribution": -0.8,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -57,7 +57,7 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 1 / 风险词 3",
+      "value": "正向词 2 / 风险词 4",
       "contribution": -4,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
@@ -66,11 +66,29 @@
     "研究上优先压力测试与回撤控制，避免仅凭单条利好逆势下注。"
   ],
   "news_tone": {
-    "positive_hits": 1,
-    "negative_hits": 3,
+    "positive_hits": 2,
+    "negative_hits": 4,
     "score": -4
   },
   "news": [
+    {
+      "title": "12月7日国际晨讯 | 年内最后一个“超级央行周”来袭 美股开启“通宵”模式",
+      "source": "Sohu",
+      "published": "Mon, 07 Dec 2026 01:16:36 GMT",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaGF0ZVZic2ZieUtRNGdGaTY2Z1BZNXJERDVWZERpbTVyTnJVdm5GRk5mMVp2bmZieldRNjNEMFRBNnJUdUl5ZDRvNnpZLV80TVJjQ0k2dGR4VlNBR3piR0k3UmEzVnJaaE1RYUJSTU9UYmp0bTZnT3IzU084a25Wekd1NUF0emx1V1FtMA?oc=5"
+    },
+    {
+      "title": "美联储2026年收官决议领衔“超级周”：加息几无悬念，2027点阵图、CPI与AI财报共同检验美股脆弱反弹提供者智通财经",
+      "source": "英为财情 Investing.com",
+      "published": "Mon, 07 Dec 2026 00:27:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DeFd5eWpWU18xbEN3TkNBaFJoYlp1b0V5cjQ1ZEQzSUlNTVJpcFM5dHlRVFBWLXNsWW81Rk9kSHZpZXdUcWJaZ2U0dEFiOWFCYklLR01jS3hXcUtLekRjYjkzelZqVmhBSzZFRHBEdnY?oc=5"
+    },
+    {
+      "title": "超级央行周将至！美联储12月加息板上钉钉，看点阵图定调2027",
+      "source": "格隆汇",
+      "published": "Sun, 06 Dec 2026 19:25:46 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nWVBETVRYWi1rcHItMUIwdW9pMlJhaUdRSVBXeGF1Nk4xM1FPRUhaQmFRREthcmpfVFgyazBOS2RIcGdzWFBITQ?oc=5"
+    },
     {
       "title": "美股将正式启动23小时交易，对A股影响有多大？两大巨头，大手笔分红超500亿元丨周末要闻速递-证券之星",
       "source": "证券之星",
@@ -86,7 +104,7 @@
     {
       "title": "下周外盘看点丨美联储领衔年内最后一次“超级央行周”，美股迈入23小时交易时代",
       "source": "21财经",
-      "published": "Sun, 06 Dec 2026 04:37:02 GMT",
+      "published": "Sun, 06 Dec 2026 04:37:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd3o5dmN1VFMxcmlHc0hkQjJhM1BTRjJhcGd1aGY3UlpHM2R1NVhfZlpBbDU0VUNJbVpGcm84M2pNZlN2LTNRU29UeTJiN0gwbmFCLWczcHdVb3JfaVB1X0JWOHVIYmx6Y2lXV2FnUjZqemZOOFpRNXExd1BuV2VkN1BmUVJub043cTYyTlp4RQ?oc=5"
     },
     {
@@ -96,35 +114,17 @@
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91bHpLYXl4c0lJd2dOU0hJMXhMcGRPNi01YnBzSUl5RVVoa3NMbVJTSDExcktDTVd4RmNoZ19pZzd5eTJTVlh4SUphR1IxcXNYZGZhekZIaUxxa2RF?oc=5"
     },
     {
-      "title": "“一切取决于AI交易”！高盛：股票、债券、汇率以及美联储都是“衍生品”",
-      "source": "富途牛牛",
-      "published": "Sun, 06 Dec 2026 03:24:24 GMT",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVmlMbWJQejJQZHlFTFp5TjNsRmdEWThjVlRqMEEyUmJnMVIxaUE2MHVxOUhKTkpVV3A1LUV1ODB0NzM0Z05pakdzWkVIWTRQTWszUGtGbHdXVFdRdkgxMklSY1NlaWRTTHNXYkxELVRzMFhBRTNIZklNOU5ZWVFzMFRwUm96YTMwOGxlTEY3c1lrVVROeTlZVDJiMXoxMkpRWjhYa19XM21aR2dHd2c?oc=5"
-    },
-    {
       "title": "美银警告全球升息潮或引爆美股修正实质殖利率逼近3%_公司新闻",
       "source": "证券之星",
       "published": "Sun, 06 Dec 2026 13:08:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91c0RTVXpTR09tZ2Nwd294aXkwR0s3YktfbHJoS1JLZFZEVUEtYXNNbVVVc3dLeElmTUJRNnk3cThDblBUdGJCbGNYeGJJVEtFT1dHeU9JZ3l1cEx0VUNSVEhmMzQ?oc=5"
-    },
-    {
-      "title": "一周前瞻| 联储利率决议叠加美国11月CPI！点阵图或成最大看点；美股即将迈入“23小时交易”时代；博通财报周四凌晨来袭",
-      "source": "富途牛牛",
-      "published": "Sun, 06 Dec 2026 08:37:04 GMT",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaGtTSHVkVXFoazdUTDR6VE9KTi1NZVJWbjFMYnZiLTNtLTM2T2VHTzZDQ2FuVVMwcGkzZ1RkMnJRcHFEd2pTOWxVeFpvS2hVSDlrVnZCZVI5YlVzZ1FObEFaMnZqdGlGRFYwSm9HNWl0cnV6bDBuYl9iUVg0OWZuOUt6YnBybkxKLUkzemtYTi1BSU01eEtCQWZjLUs4dw?oc=5"
-    },
-    {
-      "title": "【美股盘前】市场关注沃什讲话，光通信与存储股普跌，PayPal暴跌超16%，迈威尔科技跌超8%",
-      "source": "TradingKey",
-      "published": "Sun, 06 Dec 2026 06:34:56 GMT",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUXd5M1BIM2FnUHBla2RYWmZKVHpIRWpXWUpDZkMzVFJRWkgtb2xyVHFnOGZlQjhtTGQ2TXlwQzFnWF85MnQwZGpBRXZtcWUzM2pDdTA4dG9nWTlvbGVnVl9nVWg2NWFGcHZSWFFza3V5SjNVaGNObEJMQlM5SWRsWGZPdGtxMEZZX0J3TG03bXIxdTdCZjNKbTZxaTh6c1d0UG5kOFlUVnNhYTJId1RULXQ1N29yMzdYWU5NMlRfQ3VGMl81MGc?oc=5"
     }
   ],
   "events": [
     {
       "key": "central_bank",
       "label": "央行与利率",
-      "headline_count": 5,
+      "headline_count": 6,
       "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
       "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
       "watch": [
@@ -137,27 +137,27 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "104.95 / -0.10%",
+          "value": "104.99 / +0.01%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6650 / +0.08%",
+          "value": "6.6687 / +0.06%",
           "state": "fresh"
         }
       ],
       "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
       "headlines": [
         {
-          "title": "下周宏观展望：美联储领衔超级央行周，美股市场启动每日23小时交易",
-          "source": "BlockBeats",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yX2lVaC1Qc00xRUFaMmVtS2U0MWFaSFF2NXdkdlI5ME5TUUd1Y2dyYzVTTFBFeGk3ZUdWbXh2UDZLbWhmOWhxUFcxSzR6c2hLYjRwWHJ3?oc=5"
+          "title": "12月7日国际晨讯 | 年内最后一个“超级央行周”来袭 美股开启“通宵”模式",
+          "source": "Sohu",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaGF0ZVZic2ZieUtRNGdGaTY2Z1BZNXJERDVWZERpbTVyTnJVdm5GRk5mMVp2bmZieldRNjNEMFRBNnJUdUl5ZDRvNnpZLV80TVJjQ0k2dGR4VlNBR3piR0k3UmEzVnJaaE1RYUJSTU9UYmp0bTZnT3IzU084a25Wekd1NUF0emx1V1FtMA?oc=5"
         },
         {
-          "title": "下周外盘看点丨美联储领衔年内最后一次“超级央行周”，美股迈入23小时交易时代",
-          "source": "21财经",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd3o5dmN1VFMxcmlHc0hkQjJhM1BTRjJhcGd1aGY3UlpHM2R1NVhfZlpBbDU0VUNJbVpGcm84M2pNZlN2LTNRU29UeTJiN0gwbmFCLWczcHdVb3JfaVB1X0JWOHVIYmx6Y2lXV2FnUjZqemZOOFpRNXExd1BuV2VkN1BmUVJub043cTYyTlp4RQ?oc=5"
+          "title": "美联储2026年收官决议领衔“超级周”：加息几无悬念，2027点阵图、CPI与AI财报共同检验美股脆弱反弹提供者智通财经",
+          "source": "英为财情 Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DeFd5eWpWU18xbEN3TkNBaFJoYlp1b0V5cjQ1ZEQzSUlNTVJpcFM5dHlRVFBWLXNsWW81Rk9kSHZpZXdUcWJaZ2U0dEFiOWFCYklLR01jS3hXcUtLekRjYjkzelZqVmhBSzZFRHBEdnY?oc=5"
         }
       ]
     },
@@ -177,7 +177,7 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "104.95 / -0.10%",
+          "value": "104.99 / +0.01%",
           "state": "fresh"
         },
         {
@@ -190,79 +190,9 @@
       "invalidation": "失效条件：若实际利率与美元反向运行，单条数据不应直接外推为持续风格切换。",
       "headlines": [
         {
-          "title": "一周前瞻| 联储利率决议叠加美国11月CPI！点阵图或成最大看点；美股即将迈入“23小时交易”时代；博通财报周四凌晨来袭",
-          "source": "富途牛牛",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaGtTSHVkVXFoazdUTDR6VE9KTi1NZVJWbjFMYnZiLTNtLTM2T2VHTzZDQ2FuVVMwcGkzZ1RkMnJRcHFEd2pTOWxVeFpvS2hVSDlrVnZCZVI5YlVzZ1FObEFaMnZqdGlGRFYwSm9HNWl0cnV6bDBuYl9iUVg0OWZuOUt6YnBybkxKLUkzemtYTi1BSU01eEtCQWZjLUs4dw?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "technology",
-      "label": "科技与产业",
-      "headline_count": 1,
-      "macro_path": "科技盈利与估值 → 全球成长风格 → 风险偏好扩散",
-      "a_share_lens": "半导体、算力、通信与其他高估值成长方向",
-      "watch": [
-        {
-          "code": "NDX",
-          "label": "纳斯达克",
-          "value": "24,186.78 / -2.37%",
-          "state": "fresh"
-        },
-        {
-          "code": "A50",
-          "label": "富时A50",
-          "value": "12,780.06 / +0.36%",
-          "state": "fresh"
-        },
-        {
-          "code": "US10Y",
-          "label": "美债10Y",
-          "value": "4.94%",
-          "state": "stale"
-        }
-      ],
-      "invalidation": "失效条件：若纳指走弱、A50 不确认或长端利率继续上行，主题热度不等于趋势。",
-      "headlines": [
-        {
-          "title": "【美股盘前】市场关注沃什讲话，光通信与存储股普跌，PayPal暴跌超16%，迈威尔科技跌超8%",
-          "source": "TradingKey",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUXd5M1BIM2FnUHBla2RYWmZKVHpIRWpXWUpDZkMzVFJRWkgtb2xyVHFnOGZlQjhtTGQ2TXlwQzFnWF85MnQwZGpBRXZtcWUzM2pDdTA4dG9nWTlvbGVnVl9nVWg2NWFGcHZSWFFza3V5SjNVaGNObEJMQlM5SWRsWGZPdGtxMEZZX0J3TG03bXIxdTdCZjNKbTZxaTh6c1d0UG5kOFlUVnNhYTJId1RULXQ1N29yMzdYWU5NMlRfQ3VGMl81MGc?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "currency",
-      "label": "美元与人民币",
-      "headline_count": 1,
-      "macro_path": "美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好",
-      "a_share_lens": "外资敏感权重、航空造纸、出口链与离岸中国资产",
-      "watch": [
-        {
-          "code": "DXY",
-          "label": "美元指数",
-          "value": "104.95 / -0.10%",
-          "state": "fresh"
-        },
-        {
-          "code": "USDCNH",
-          "label": "USD/CNH",
-          "value": "6.6650 / +0.08%",
-          "state": "fresh"
-        },
-        {
-          "code": "A50",
-          "label": "富时A50",
-          "value": "12,780.06 / +0.36%",
-          "state": "fresh"
-        }
-      ],
-      "invalidation": "失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。",
-      "headlines": [
-        {
-          "title": "“一切取决于AI交易”！高盛：股票、债券、汇率以及美联储都是“衍生品”",
-          "source": "富途牛牛",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVmlMbWJQejJQZHlFTFp5TjNsRmdEWThjVlRqMEEyUmJnMVIxaUE2MHVxOUhKTkpVV3A1LUV1ODB0NzM0Z05pakdzWkVIWTRQTWszUGtGbHdXVFdRdkgxMklSY1NlaWRTTHNXYkxELVRzMFhBRTNIZklNOU5ZWVFzMFRwUm96YTMwOGxlTEY3c1lrVVROeTlZVDJiMXoxMkpRWjhYa19XM21aR2dHd2c?oc=5"
+          "title": "美联储2026年收官决议领衔“超级周”：加息几无悬念，2027点阵图、CPI与AI财报共同检验美股脆弱反弹提供者智通财经",
+          "source": "英为财情 Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DeFd5eWpWU18xbEN3TkNBaFJoYlp1b0V5cjQ1ZEQzSUlNTVJpcFM5dHlRVFBWLXNsWW81Rk9kSHZpZXdUcWJaZ2U0dEFiOWFCYklLR01jS3hXcUtLekRjYjkzelZqVmhBSzZFRHBEdnY?oc=5"
         }
       ]
     }
