@@ -1,46 +1,46 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08 04:43",
-  "score": -22,
-  "stance": "谨慎防守",
-  "color": "#3b9b68",
+  "generated_at": "2026-12-08 10:18",
+  "score": 7,
+  "stance": "谨慎偏多",
+  "color": "#e05a47",
   "confidence": "中",
-  "summary": "外部或内部风险信号偏多，短期更适合提高验证门槛。",
+  "summary": "风险偏好略占优，但信号并未形成全面共振。",
   "signals": [
     {
       "label": "A股动量",
-      "value": "上证 -0.50%",
-      "contribution": -4.0,
+      "value": "上证 +0.16%",
+      "contribution": 1.3,
       "note": "反映本地市场价格强弱"
     },
     {
       "label": "市场宽度",
-      "value": "涨 1582 / 跌 3925",
-      "contribution": -8.5,
+      "value": "涨 4728 / 跌 800",
+      "contribution": 14.2,
       "note": "上涨家数占优时提高风险偏好"
     },
     {
       "label": "短线情绪",
-      "value": "涨停 51 / 跌停 42 / 炸板率 31.1%",
-      "contribution": -2.4,
+      "value": "涨停 43 / 跌停 8 / 炸板率 20.4%",
+      "contribution": 3.3,
       "note": "涨停扩散加分，炸板率过高扣分"
     },
     {
       "label": "外围股市",
-      "value": "6 个市场均值 -0.14%",
-      "contribution": -1.0,
+      "value": "6 个市场均值 -0.07%",
+      "contribution": -0.5,
       "note": "衡量隔夜风险偏好共振"
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 -0.06%",
-      "contribution": -0.4,
+      "value": "富时 A50 -0.14%",
+      "contribution": -0.8,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6675 (+0.05%) / DXY 104.63 (-0.33%)",
-      "contribution": 1.1,
+      "value": "USD/CNH 6.6736 (+0.09%) / DXY 104.72 (+0.07%)",
+      "contribution": -1.4,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -57,25 +57,31 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 1 / 风险词 2",
-      "contribution": -2,
+      "value": "正向词 2 / 风险词 4",
+      "contribution": -4,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
   "advice": [
-    "降低追涨优先级，重点观察 VIX、长端利率和跌停扩散是否继续恶化。"
+    "保留进攻观察清单，同时以市场宽度和外围指数是否续强作为确认条件。"
   ],
   "news_tone": {
-    "positive_hits": 1,
-    "negative_hits": 2,
-    "score": -2
+    "positive_hits": 2,
+    "negative_hits": 4,
+    "score": -4
   },
   "news": [
     {
-      "title": "推荐几个财经APP？2026年6款主流财经APP评测：全球行情、美股23小时交易怎么看？",
-      "source": "新浪网",
-      "published": "Mon, 07 Dec 2026 13:35:35 GMT",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mRWs1ck14d1FNVVBsYXY4UHpuajBaaFE1RHJVSGNXWE1pRDVRamo3YkZzTldrXy1GOUR1TDRMVFRQRmhaNk5LaERybHM2T2NneGw4ajctWWhXQkZpTTNnQTgyVC1lSVdBOERiQ196aHVyQQ?oc=5"
+      "title": "黄金交易提醒：金价冲高回落！美联储加息倒计时遇上央行购金潮，机构仍看向5000",
+      "source": "Moomoo",
+      "published": "Mon, 07 Dec 2026 23:48:39 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWQ4UHNNNlRWTUgtUlBRR1ptS2JEMk45azJjaV9PVlZxSEJGQWJZODkxcERTVWN6T29WYUZIWVAtV0NranZqS1c1NEhpaHh4eHBwVlo3ZTdXbVBUd3pPWkdGS21qbmo2NmJvRlRmSDBwWTVZeXRsazN3NTV6ZVRIbUVrM19hYVJpd0hsbXJlcXE1dDVwMk4tenc3VEJOSlJtUGh3WThWWW0?oc=5"
+    },
+    {
+      "title": "英伟达危机叠加美联储决议将近，全球股市两连跌，纳指期货跌0.7%，黄金跌油价涨",
+      "source": "上海有色金属网",
+      "published": "Mon, 07 Dec 2026 08:57:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TcHl0aFVRQ3pNeklZdzE1MnBNVDRkQUlNZGdaV01Ka19JQnNSU1JNcVlway1xYzRwOVUzQzhYQThPY2tqbDRHZDl1dy1ZX0hTWjhIdUFzd1dxQzVuTVZfaFgzZVVQMVN4X1dWRDNsWXRRdw?oc=5"
     },
     {
       "title": "全球市场惊现剧烈震荡！特斯拉暴跌10%、英伟达再挫6%，黄金跳水、比特币逆势反攻",
@@ -90,34 +96,28 @@
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BV09rd1ZRXzgwMGtna3p2WGJLWncyc0M4bkxpekJockR6dklfMkk1Y1Q3NWhlalVWc2lGTkl6SkVqX0hvUlZ1a3pZN21IaFU?oc=5"
     },
     {
-      "title": "环球下周看点：美联储年内最后一次决议来袭 AI交易能否迎来转机？",
-      "source": "财联社",
-      "published": "Mon, 07 Dec 2026 01:46:01 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4ycjFmQWJXSV9oT1ljdEFRRVhzaTNVcWxXZjIzNFFSeUVTNkl2cDBOQk5VUGZmbVZuZzBJVlpFRm5fYWVVQW15dg?oc=5"
-    },
-    {
       "title": "英偉達財報及美聯儲議息在即 全球股市下跌",
       "source": "大紀元",
       "published": "Mon, 07 Dec 2026 15:54:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5maW5fenNkM0k1MG90R09zR1VHbUxqTDdCU05UbkpUaDdVcG02V1JWNUJfaW1zOFZMbWtVMnhldlNVSzZlU2FhV01MTlI2d0MyRlZyS3NrbzVsVGZSYjg0UkNVYkRVd9IBZkFVX3lxTE5maW5fenNkM0k1MG90R09zR1VHbUxqTDdCU05UbkpUaDdVcG02V1JWNUJfaW1zOFZMbWtVMnhldlNVSzZlU2FhV01MTlI2d0MyRlZyS3NrbzVsVGZSYjg0UkNVYkRVdw?oc=5"
     },
     {
-      "title": "超级央行周来袭：五大央行决议 + 美国CPI，市场静待圣诞老人行情能否兑现",
-      "source": "金融界",
-      "published": "Mon, 07 Dec 2026 02:14:26 GMT",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wVUV0OUdSTEVUUkRuVE52YU1fWlRlVlNxREp4LTU0STdJNTZjQWowNWQ4Sm5sYURkeHRCX3cxU1pVMjZ0ZjR5Q1gwTGxQRkdaenNPcDJuTXlDVUU5MDN1VUhELVZFTnRySndocjEyN1N0dWFN?oc=5"
+      "title": "美联储2026年收官决议领衔“超级周”：加息几无悬念，2027点阵图、CPI与AI财报共同检验美股脆弱反弹",
+      "source": "富途牛牛",
+      "published": "Mon, 07 Dec 2026 10:03:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTlJLekVydm5lQ3ZmUktOWWRpcDVUYWgyUnloVmhVQ2lqc0Q5Q0pFSzJWYkhsRHp6ajF4RWNtRThLOVMtT21XVllISzI0MHA1cFB1MU80Q2ZMM1RjMnozV1BQMG1hRVRVUmUyR0xnTmUzVVdscnZLazJVaXZiT2ZZREtFN1N6T1k4eUVVaENyYjJUT2ZNR29fT250VEFVWFNVMjlz?oc=5"
+    },
+    {
+      "title": "推荐几个财经APP？2026年6款主流财经APP评测：全球行情、美股23小时交易怎么看？",
+      "source": "新浪网",
+      "published": "Mon, 07 Dec 2026 13:35:35 GMT",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mRWs1ck14d1FNVVBsYXY4UHpuajBaaFE1RHJVSGNXWE1pRDVRamo3YkZzTldrXy1GOUR1TDRMVFRQRmhaNk5LaERybHM2T2NneGw4ajctWWhXQkZpTTNnQTgyVC1lSVdBOERiQ196aHVyQQ?oc=5"
     },
     {
       "title": "下周展望：央行决议密集来袭，聚焦美联储、澳洲联储、新西兰联储、加拿大央行及瑞士央行",
       "source": "www.tmgm.com",
       "published": "Mon, 07 Dec 2026 09:29:23 GMT",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObVE4WGltb19yZXJYbUZzdjk5UEZyc2R2NF8yME9PM3BkSTQxcjBSMmoyNEZTTTVtWEMtSmM4MHpCdHZJV0lsM3NrbUdsWEdSYVNocFIwUUVYVksxLThUM3MyNDR6X0k4QmdFcldCLVpybm9meWs4aENVOHAxRndBWEZtejdLN25sSGlJNUFUR2ZnMDRqaEdwYWhKaEhXOXRnRjdwTU0zb1RZV2lkRFg1Sm9R?oc=5"
-    },
-    {
-      "title": "12月7日国际晨讯 | 年内最后一个“超级央行周”来袭 美股开启“通宵”模式",
-      "source": "Sohu",
-      "published": "Mon, 07 Dec 2026 01:16:36 GMT",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaGF0ZVZic2ZieUtRNGdGaTY2Z1BZNXJERDVWZERpbTVyTnJVdm5GRk5mMVp2bmZieldRNjNEMFRBNnJUdUl5ZDRvNnpZLV80TVJjQ0k2dGR4VlNBR3piR0k3UmEzVnJaaE1RYUJSTU9UYmp0bTZnT3IzU084a25Wekd1NUF0emx1V1FtMA?oc=5"
     }
   ],
   "events": [
@@ -137,27 +137,67 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "104.63 / -0.33%",
+          "value": "104.72 / +0.07%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6675 / +0.05%",
+          "value": "6.6736 / +0.09%",
           "state": "fresh"
         }
       ],
       "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
       "headlines": [
         {
-          "title": "一周展望：美联储领衔全球央行年末大考！CPI压轴登场，黄金反弹成色几何？-市场参考",
-          "source": "金十数据",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BV09rd1ZRXzgwMGtna3p2WGJLWncyc0M4bkxpekJockR6dklfMkk1Y1Q3NWhlalVWc2lGTkl6SkVqX0hvUlZ1a3pZN21IaFU?oc=5"
+          "title": "黄金交易提醒：金价冲高回落！美联储加息倒计时遇上央行购金潮，机构仍看向5000",
+          "source": "Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWQ4UHNNNlRWTUgtUlBRR1ptS2JEMk45azJjaV9PVlZxSEJGQWJZODkxcERTVWN6T29WYUZIWVAtV0NranZqS1c1NEhpaHh4eHBwVlo3ZTdXbVBUd3pPWkdGS21qbmo2NmJvRlRmSDBwWTVZeXRsazN3NTV6ZVRIbUVrM19hYVJpd0hsbXJlcXE1dDVwMk4tenc3VEJOSlJtUGh3WThWWW0?oc=5"
         },
         {
-          "title": "环球下周看点：美联储年内最后一次决议来袭 AI交易能否迎来转机？",
-          "source": "财联社",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4ycjFmQWJXSV9oT1ljdEFRRVhzaTNVcWxXZjIzNFFSeUVTNkl2cDBOQk5VUGZmbVZuZzBJVlpFRm5fYWVVQW15dg?oc=5"
+          "title": "英伟达危机叠加美联储决议将近，全球股市两连跌，纳指期货跌0.7%，黄金跌油价涨",
+          "source": "上海有色金属网",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TcHl0aFVRQ3pNeklZdzE1MnBNVDRkQUlNZGdaV01Ka19JQnNSU1JNcVlway1xYzRwOVUzQzhYQThPY2tqbDRHZDl1dy1ZX0hTWjhIdUFzd1dxQzVuTVZfaFgzZVVQMVN4X1dWRDNsWXRRdw?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "commodities",
+      "label": "商品与成本",
+      "headline_count": 4,
+      "macro_path": "商品价格 → 输入成本与通胀预期 → 企业利润分配",
+      "a_share_lens": "能源、化工、有色、航空运输与中下游成本敏感行业",
+      "watch": [
+        {
+          "code": "WTI",
+          "label": "原油",
+          "value": "81.23 / -0.44%",
+          "state": "fresh"
+        },
+        {
+          "code": "GOLD",
+          "label": "黄金",
+          "value": "3,808.61 / +0.63%",
+          "state": "fresh"
+        },
+        {
+          "code": "US10Y",
+          "label": "美债10Y",
+          "value": "4.94%",
+          "state": "stale"
+        }
+      ],
+      "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
+      "headlines": [
+        {
+          "title": "黄金交易提醒：金价冲高回落！美联储加息倒计时遇上央行购金潮，机构仍看向5000",
+          "source": "Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWQ4UHNNNlRWTUgtUlBRR1ptS2JEMk45azJjaV9PVlZxSEJGQWJZODkxcERTVWN6T29WYUZIWVAtV0NranZqS1c1NEhpaHh4eHBwVlo3ZTdXbVBUd3pPWkdGS21qbmo2NmJvRlRmSDBwWTVZeXRsazN3NTV6ZVRIbUVrM19hYVJpd0hsbXJlcXE1dDVwMk4tenc3VEJOSlJtUGh3WThWWW0?oc=5"
+        },
+        {
+          "title": "英伟达危机叠加美联储决议将近，全球股市两连跌，纳指期货跌0.7%，黄金跌油价涨",
+          "source": "上海有色金属网",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TcHl0aFVRQ3pNeklZdzE1MnBNVDRkQUlNZGdaV01Ka19JQnNSU1JNcVlway1xYzRwOVUzQzhYQThPY2tqbDRHZDl1dy1ZX0hTWjhIdUFzd1dxQzVuTVZfaFgzZVVQMVN4X1dWRDNsWXRRdw?oc=5"
         }
       ]
     },
@@ -177,13 +217,13 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "104.63 / -0.33%",
+          "value": "104.72 / +0.07%",
           "state": "fresh"
         },
         {
           "code": "NDX",
           "label": "纳斯达克",
-          "value": "23,812.34 / -1.55%",
+          "value": "23,826.04 / -1.49%",
           "state": "fresh"
         }
       ],
@@ -195,69 +235,29 @@
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BV09rd1ZRXzgwMGtna3p2WGJLWncyc0M4bkxpekJockR6dklfMkk1Y1Q3NWhlalVWc2lGTkl6SkVqX0hvUlZ1a3pZN21IaFU?oc=5"
         },
         {
-          "title": "超级央行周来袭：五大央行决议 + 美国CPI，市场静待圣诞老人行情能否兑现",
-          "source": "金融界",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wVUV0OUdSTEVUUkRuVE52YU1fWlRlVlNxREp4LTU0STdJNTZjQWowNWQ4Sm5sYURkeHRCX3cxU1pVMjZ0ZjR5Q1gwTGxQRkdaenNPcDJuTXlDVUU5MDN1VUhELVZFTnRySndocjEyN1N0dWFN?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "commodities",
-      "label": "商品与成本",
-      "headline_count": 2,
-      "macro_path": "商品价格 → 输入成本与通胀预期 → 企业利润分配",
-      "a_share_lens": "能源、化工、有色、航空运输与中下游成本敏感行业",
-      "watch": [
-        {
-          "code": "WTI",
-          "label": "原油",
-          "value": "81.31 / -2.22%",
-          "state": "fresh"
-        },
-        {
-          "code": "GOLD",
-          "label": "黄金",
-          "value": "3,801.30 / +0.48%",
-          "state": "fresh"
-        },
-        {
-          "code": "US10Y",
-          "label": "美债10Y",
-          "value": "4.94%",
-          "state": "stale"
-        }
-      ],
-      "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
-      "headlines": [
-        {
-          "title": "全球市场惊现剧烈震荡！特斯拉暴跌10%、英伟达再挫6%，黄金跳水、比特币逆势反攻",
-          "source": "FX168财经",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS2JRUE5BdXBuakRadm5FNHpkX2RNX0gxYnFMY2lHUGpuem9UeW1IMmk4d1hnTVN5cXIzSnB2eE1ITkZMZHl0LUFxMTV0eTlzUEZUSnNCcXNWOWlvN2I4R1BOWHNuRmRuN01ZN1BoV0lrQTUxWVZxaXlFM3RvOGpzRGRFd2s?oc=5"
-        },
-        {
-          "title": "一周展望：美联储领衔全球央行年末大考！CPI压轴登场，黄金反弹成色几何？-市场参考",
-          "source": "金十数据",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BV09rd1ZRXzgwMGtna3p2WGJLWncyc0M4bkxpekJockR6dklfMkk1Y1Q3NWhlalVWc2lGTkl6SkVqX0hvUlZ1a3pZN21IaFU?oc=5"
+          "title": "美联储2026年收官决议领衔“超级周”：加息几无悬念，2027点阵图、CPI与AI财报共同检验美股脆弱反弹",
+          "source": "富途牛牛",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTlJLekVydm5lQ3ZmUktOWWRpcDVUYWgyUnloVmhVQ2lqc0Q5Q0pFSzJWYkhsRHp6ajF4RWNtRThLOVMtT21XVllISzI0MHA1cFB1MU80Q2ZMM1RjMnozV1BQMG1hRVRVUmUyR0xnTmUzVVdscnZLazJVaXZiT2ZZREtFN1N6T1k4eUVVaENyYjJUT2ZNR29fT250VEFVWFNVMjlz?oc=5"
         }
       ]
     },
     {
       "key": "technology",
       "label": "科技与产业",
-      "headline_count": 1,
+      "headline_count": 2,
       "macro_path": "科技盈利与估值 → 全球成长风格 → 风险偏好扩散",
       "a_share_lens": "半导体、算力、通信与其他高估值成长方向",
       "watch": [
         {
           "code": "NDX",
           "label": "纳斯达克",
-          "value": "23,812.34 / -1.55%",
+          "value": "23,826.04 / -1.49%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,652.40 / -0.06%",
+          "value": "12,642.83 / -0.14%",
           "state": "fresh"
         },
         {
@@ -269,6 +269,11 @@
       ],
       "invalidation": "失效条件：若纳指走弱、A50 不确认或长端利率继续上行，主题热度不等于趋势。",
       "headlines": [
+        {
+          "title": "英伟达危机叠加美联储决议将近，全球股市两连跌，纳指期货跌0.7%，黄金跌油价涨",
+          "source": "上海有色金属网",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TcHl0aFVRQ3pNeklZdzE1MnBNVDRkQUlNZGdaV01Ka19JQnNSU1JNcVlway1xYzRwOVUzQzhYQThPY2tqbDRHZDl1dy1ZX0hTWjhIdUFzd1dxQzVuTVZfaFgzZVVQMVN4X1dWRDNsWXRRdw?oc=5"
+        },
         {
           "title": "全球市场惊现剧烈震荡！特斯拉暴跌10%、英伟达再挫6%，黄金跳水、比特币逆势反攻",
           "source": "FX168财经",
