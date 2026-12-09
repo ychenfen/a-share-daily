@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09 22:36",
-  "score": 19,
+  "generated_at": "2026-12-10 01:14",
+  "score": 17,
   "stance": "谨慎偏多",
   "color": "#e05a47",
   "confidence": "中",
@@ -27,20 +27,20 @@
     },
     {
       "label": "外围股市",
-      "value": "6 个市场均值 +0.14%",
-      "contribution": 1.0,
+      "value": "6 个市场均值 +0.02%",
+      "contribution": 0.2,
       "note": "衡量隔夜风险偏好共振"
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 +0.26%",
-      "contribution": 1.6,
+      "value": "富时 A50 +0.24%",
+      "contribution": 1.4,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6751 (+0.01%) / DXY 104.61 (-0.13%)",
-      "contribution": 0.6,
+      "value": "USD/CNH 6.6764 (+0.03%) / DXY 104.70 (-0.04%)",
+      "contribution": -0.1,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -102,16 +102,16 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNamFfUGlVS0FVekR5aFF3VTFTTldMamRlbVJYdXJtamFVTjRDLXZ1S0RfNmltXzU0aHFPbkxjYnp3OHR6R1J5WGZHZzRaOWpUWWp0bm1XOFQ0M0FuTmZaM2ctZlJSSVA3N25IRnl1cXNidk5FS0p5QWZmSTJJRHd5eDhTMmVGZUlkN2QtdWFweDk3UHA3UlJTYmVKVUp4SlBHR3c?oc=5"
     },
     {
-      "title": "全球市场迎来关键48小时！黄金企稳、美元与美股携手走强，比特币较峰值暴跌近七成",
-      "source": "FX168财经",
-      "published": "Tue, 08 Dec 2026 17:33:24 GMT",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWGJpVmRyblRsVG1JY05WZS1FTnpoRndYbWVxVEYxRmpOc1M4RFVSNDZNV1hPN2FLaWstZlBoR3hwOEEtTjNXLU9fQjBtVnNTYTRiTTFvMkNXNDlWbGJybWpBR1lUZklqUHFPMTZGNjhpa2toNlJLNWZ4R2pOTVBkNnhockc?oc=5"
-    },
-    {
       "title": "12月9日财经早餐：金价3800关口遇阻，静待美联储决议指引，油价受胡塞武装威胁与伊朗新制裁提振",
       "source": "汇通财经",
       "published": "Tue, 08 Dec 2026 23:31:56 GMT",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzR000N3UzZTJERGp3dHZTY2ZKNlpZeDZHMUhJSG1velYxMFlfZlZZeHNGNHBkWm1RM0dkTlBYdmx0SzVtb2hyLVRCUGd6YkJrY1VjV3kxYk1CQQ?oc=5"
+    },
+    {
+      "title": "全球市场迎来关键48小时！黄金企稳、美元与美股携手走强，比特币较峰值暴跌近七成",
+      "source": "FX168财经",
+      "published": "Tue, 08 Dec 2026 17:33:24 GMT",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWGJpVmRyblRsVG1JY05WZS1FTnpoRndYbWVxVEYxRmpOc1M4RFVSNDZNV1hPN2FLaWstZlBoR3hwOEEtTjNXLU9fQjBtVnNTYTRiTTFvMkNXNDlWbGJybWpBR1lUZklqUHFPMTZGNjhpa2toNlJLNWZ4R2pOTVBkNnhockc?oc=5"
     },
     {
       "title": "政策利好来了，但市场更看好结构：震荡磨底，别赌指数单边|美联储|美股|半导体|服务业_新浪新闻",
@@ -137,13 +137,13 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "104.61 / -0.13%",
+          "value": "104.70 / -0.04%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6751 / +0.01%",
+          "value": "6.6764 / +0.03%",
           "state": "fresh"
         }
       ],
@@ -171,13 +171,13 @@
         {
           "code": "WTI",
           "label": "原油",
-          "value": "83.19 / +1.09%",
+          "value": "82.34 / +0.06%",
           "state": "fresh"
         },
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,808.64 / +0.30%",
+          "value": "3,811.34 / +0.38%",
           "state": "fresh"
         },
         {
@@ -190,14 +190,14 @@
       "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
       "headlines": [
         {
-          "title": "全球市场迎来关键48小时！黄金企稳、美元与美股携手走强，比特币较峰值暴跌近七成",
-          "source": "FX168财经",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWGJpVmRyblRsVG1JY05WZS1FTnpoRndYbWVxVEYxRmpOc1M4RFVSNDZNV1hPN2FLaWstZlBoR3hwOEEtTjNXLU9fQjBtVnNTYTRiTTFvMkNXNDlWbGJybWpBR1lUZklqUHFPMTZGNjhpa2toNlJLNWZ4R2pOTVBkNnhockc?oc=5"
-        },
-        {
           "title": "12月9日财经早餐：金价3800关口遇阻，静待美联储决议指引，油价受胡塞武装威胁与伊朗新制裁提振",
           "source": "汇通财经",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzR000N3UzZTJERGp3dHZTY2ZKNlpZeDZHMUhJSG1velYxMFlfZlZZeHNGNHBkWm1RM0dkTlBYdmx0SzVtb2hyLVRCUGd6YkJrY1VjV3kxYk1CQQ?oc=5"
+        },
+        {
+          "title": "全球市场迎来关键48小时！黄金企稳、美元与美股携手走强，比特币较峰值暴跌近七成",
+          "source": "FX168财经",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWGJpVmRyblRsVG1JY05WZS1FTnpoRndYbWVxVEYxRmpOc1M4RFVSNDZNV1hPN2FLaWstZlBoR3hwOEEtTjNXLU9fQjBtVnNTYTRiTTFvMkNXNDlWbGJybWpBR1lUZklqUHFPMTZGNjhpa2toNlJLNWZ4R2pOTVBkNnhockc?oc=5"
         }
       ]
     },
@@ -217,13 +217,13 @@
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,808.64 / +0.30%",
+          "value": "3,811.34 / +0.38%",
           "state": "fresh"
         },
         {
           "code": "WTI",
           "label": "原油",
-          "value": "83.19 / +1.09%",
+          "value": "82.34 / +0.06%",
           "state": "fresh"
         }
       ],
@@ -246,13 +246,13 @@
         {
           "code": "NDX",
           "label": "纳斯达克",
-          "value": "24,042.91 / +0.07%",
+          "value": "23,974.52 / -0.21%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,630.72 / +0.26%",
+          "value": "12,628.15 / +0.24%",
           "state": "fresh"
         },
         {
@@ -281,19 +281,19 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "104.61 / -0.13%",
+          "value": "104.70 / -0.04%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6751 / +0.01%",
+          "value": "6.6764 / +0.03%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,630.72 / +0.26%",
+          "value": "12,628.15 / +0.24%",
           "state": "fresh"
         }
       ],
@@ -316,7 +316,7 @@
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,630.72 / +0.26%",
+          "value": "12,628.15 / +0.24%",
           "state": "fresh"
         },
         {
@@ -328,7 +328,7 @@
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6751 / +0.01%",
+          "value": "6.6764 / +0.03%",
           "state": "fresh"
         }
       ],
