@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10 18:22",
+  "generated_at": "2026-12-11 00:42",
   "markets": [
     {
       "code": "SPX",
       "name": "标普 500",
       "region": "美国",
       "kind": "index",
-      "close": 7258.07,
-      "pct": 0.01,
-      "change": 0.99,
-      "previous_close": 7257.08,
-      "quote_time": "2026-12-09 16:52:42",
+      "close": 7121.12,
+      "pct": -1.89,
+      "change": -136.95,
+      "previous_close": 7258.07,
+      "quote_time": "2026-12-10 11:42:20",
       "stale": false
     },
     {
@@ -19,11 +19,11 @@
       "name": "纳斯达克",
       "region": "美国",
       "kind": "index",
-      "close": 24063.38,
-      "pct": 0.16,
-      "change": 37.28,
-      "previous_close": 24026.1,
-      "quote_time": "2026-12-09 17:15:59",
+      "close": 23629.91,
+      "pct": -1.8,
+      "change": -433.47,
+      "previous_close": 24063.38,
+      "quote_time": "2026-12-10 11:42:20",
       "stale": false
     },
     {
@@ -31,11 +31,11 @@
       "name": "道琼斯",
       "region": "美国",
       "kind": "index",
-      "close": 50735.17,
-      "pct": -0.01,
-      "change": -3.63,
-      "previous_close": 50738.8,
-      "quote_time": "2026-12-09 16:52:59",
+      "close": 49588.61,
+      "pct": -2.26,
+      "change": -1146.56,
+      "previous_close": 50735.17,
+      "quote_time": "2026-12-10 11:42:20",
       "stale": false
     },
     {
@@ -47,7 +47,7 @@
       "pct": -0.08,
       "change": -18.86,
       "previous_close": 22443.29,
-      "quote_time": "2026/12/10 18:06:33",
+      "quote_time": "2026/12/10 18:31:33",
       "stale": false
     },
     {
@@ -55,11 +55,11 @@
       "name": "欧洲股票 ETF",
       "region": "欧洲（美股代理）",
       "kind": "ETF proxy",
-      "close": 86.93,
-      "pct": 0.18,
-      "change": 0.16,
-      "previous_close": 86.77,
-      "quote_time": "2026-12-09 16:00:01",
+      "close": 85.09,
+      "pct": -2.12,
+      "change": -1.84,
+      "previous_close": 86.93,
+      "quote_time": "2026-12-10 11:42:16",
       "stale": false
     },
     {
@@ -82,11 +82,11 @@
       "region": "中国离岸",
       "kind": "future",
       "role": "scored",
-      "close": 12664.3,
-      "pct": -0.021315228546625598,
-      "change": -2.7000000000007276,
+      "close": 12615.2,
+      "pct": -0.4089366069313871,
+      "change": -51.79999999999927,
       "previous_close": 12667.0,
-      "quote_time": "2026-12-10 18:22:02",
+      "quote_time": "2026-12-11 00:42:45",
       "stale": false
     },
     {
@@ -95,11 +95,11 @@
       "region": "中国离岸",
       "kind": "fx",
       "role": "scored",
-      "close": 6.6733,
-      "pct": -0.014982844642874582,
-      "change": -0.0009999999999994458,
+      "close": 6.6777,
+      "pct": 0.050941671785809106,
+      "change": 0.0034000000000000696,
       "previous_close": 6.6743,
-      "quote_time": "2026-12-10 18:22:26",
+      "quote_time": "2026-12-11 00:42:38",
       "stale": false
     },
     {
@@ -108,11 +108,11 @@
       "region": "全球",
       "kind": "index",
       "role": "scored",
-      "close": 104.7696,
-      "pct": 0.1805302694184885,
-      "change": 0.18880000000000052,
+      "close": 105.3516,
+      "pct": 0.7370377736640066,
+      "change": 0.7708000000000084,
       "previous_close": 104.5808,
-      "quote_time": "2026-12-10 18:22:29",
+      "quote_time": "2026-12-11 00:42:44",
       "stale": false
     },
     {
@@ -121,11 +121,11 @@
       "region": "全球商品",
       "kind": "future",
       "role": "context",
-      "close": 3794.172,
-      "pct": -0.2006418012520439,
-      "change": -7.628000000000156,
+      "close": 3760.449,
+      "pct": -1.0876689988952637,
+      "change": -41.35100000000011,
       "previous_close": 3801.8,
-      "quote_time": "2026-12-10 18:22:25",
+      "quote_time": "2026-12-11 00:42:47",
       "stale": false
     },
     {
@@ -134,11 +134,11 @@
       "region": "全球商品",
       "kind": "future",
       "role": "context",
-      "close": 82.556,
-      "pct": 0.6657724667723297,
-      "change": 0.5459999999999923,
+      "close": 81.538,
+      "pct": -0.575539568345329,
+      "change": -0.4720000000000084,
       "previous_close": 82.01,
-      "quote_time": "2026-12-10 18:22:30",
+      "quote_time": "2026-12-11 00:42:47",
       "stale": false
     }
   ],
