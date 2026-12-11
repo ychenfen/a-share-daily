@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11 19:33",
-  "score": -25,
-  "stance": "防守优先",
-  "color": "#08783e",
+  "generated_at": "2026-12-12 01:56",
+  "score": -9,
+  "stance": "谨慎防守",
+  "color": "#3b9b68",
   "confidence": "中",
-  "summary": "内部市场与外围压力形成负向共振，先控制暴露并等待风险指标回落。",
+  "summary": "外部或内部风险信号偏多，短期更适合提高验证门槛。",
   "signals": [
     {
       "label": "A股动量",
@@ -27,20 +27,20 @@
     },
     {
       "label": "外围股市",
-      "value": "6 个市场均值 -1.96%",
-      "contribution": -13.7,
+      "value": "6 个市场均值 +0.56%",
+      "contribution": 3.9,
       "note": "衡量隔夜风险偏好共振"
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 +0.30%",
-      "contribution": 1.8,
+      "value": "富时 A50 +0.56%",
+      "contribution": 3.3,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6823 (-0.01%) / DXY 105.15 (-0.51%)",
-      "contribution": 2.7,
+      "value": "USD/CNH 6.6854 (+0.03%) / DXY 105.56 (-0.12%)",
+      "contribution": 0.2,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -57,17 +57,17 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 1 / 风险词 11",
+      "value": "正向词 2 / 风险词 10",
       "contribution": -8,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
   "advice": [
-    "研究上优先压力测试与回撤控制，避免仅凭单条利好逆势下注。"
+    "降低追涨优先级，重点观察 VIX、长端利率和跌停扩散是否继续恶化。"
   ],
   "news_tone": {
-    "positive_hits": 1,
-    "negative_hits": 11,
+    "positive_hits": 2,
+    "negative_hits": 10,
     "score": -8
   },
   "news": [
@@ -78,20 +78,26 @@
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB0dDB5U2JJQTNsbktSU3NOZzU1a2lPcW9NUTJ5eXpfLV9mWHBKMEhYOGRTenN1bEZTWEN5d1RIRTFwYzJ1U014MQ?oc=5"
     },
     {
+      "title": "全球股票基金再度“失血”！美股基金单周净流出逾200亿美元，AI担忧与加息预期施压_滚动新闻",
+      "source": "证券之星",
+      "published": "Fri, 11 Dec 2026 11:50:51 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xNVoxYnlpZlNHN2R3d0pCTHBzS3Y0TzlfbDg3RUoyNWlHNGtReXBMMFphQnd1WUR5bkpXOU1sSlFhRnJPNldZYkhvRTRqS3BaOWdHNG51UVVzYXZsNWIyNm8zUDQ?oc=5"
+    },
+    {
+      "title": "全球市场惊现大反转！美股反攻、黄金自低位反弹近100美元，国际油价暴跌逾7%，发生了什么？",
+      "source": "FX168财经",
+      "published": "Fri, 11 Dec 2026 17:05:44 GMT",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTkc3UDRnbWZFWldOV3pzRFF4M0xCTVoxVXo1WEFuVWdxelZPZ2x3aVlQb1R4a1dDMzBvY1dvU3FkUGRWdjd5MlRjS2tVZmpEV0gzTVhsZHBldWdsbDVQSWRUeVJOOXdhMFRhQUlJdGVmZ2RacHgzYzRXd2d1aFVxTmxPbUI?oc=5"
+    },
+    {
       "title": "全球股市为何全线下跌？背后三大利空",
       "source": "凤凰网",
       "published": "Fri, 11 Dec 2026 03:45:53 GMT",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tNmcxNGZhUHhycWMtNkZxVUhCeXR6cVlzcTNwZFlGODhQQWQxd0pmcXZSVFJWaVJYZE1tZldoR0tTaFVGYkU0RjM0S3U1M1NZ?oc=5"
     },
     {
-      "title": "美联储鹰派加息遇上AI抛售恐慌，美元剑指七周连涨! 奔向特朗普2024年胜选以来最长周线涨势_滚动新闻_财经",
-      "source": "证券之星",
-      "published": "Fri, 11 Dec 2026 04:02:51 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IRHdET1BtS0pFMGxfbkVvSGVXSGRtTjA0b0Q3OUVZem4wX3NFUE9ac2NpWGxfME12M0JfdWQzTDNmbkVKRVViX0FVckRteWVidTZSZXpUb0VWeGF3NDN6VQ?oc=5"
-    },
-    {
       "title": "特朗普把美股暴跌归咎美联储 沃什拒绝低头",
-      "source": "同花顺",
+      "source": "同花顺财经",
       "published": "Fri, 11 Dec 2026 01:39:07 GMT",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KLUd6VzY1MnNZTVBlUDdlX1BYSDFaQkhIR0pwM0hra3cxbk4xdGh0amFzMmxjdDd6QnJPT21NS29CSXNVU1NoQnVMVXRBMl9ma3ZHZmI0aDBKNlBZWTRyZg?oc=5"
     },
@@ -108,23 +114,17 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CdEpUeHlGMDJZNmxKMlliX2I0M0Z5RDFEQ3RuSjByZEF6TXY1U3M5bEszbVJHRk9YTWx0Y0xKei1OenAtM09KS1ExcWI5SWlJcnBLNnBwVEs2N3c?oc=5"
     },
     {
-      "title": "市场引发科技股抛售潮 亚股全日大幅下挫",
-      "source": "Newswav",
-      "published": "Fri, 11 Dec 2026 09:56:46 GMT",
-      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQQzI0YnNHZVFmekFkQldmbk5RbGZiRmF2MzY2N0lvVHVFX1E2cGtVdXVENkNLcG45empGaHhETFJ5U3J4N3ZaX0F1QmZBaTNqZ1lGZDhBUDJLTWhJakJTWWJ6MDhaNG9JZjRlNm54TExWbEk5WmtpM0VNVnUzVWxmTGZ3Nlh2c2lfazQ3Mmh4Rnk5Q2hseUZ4QXFhSHlpdk1UU1JqTW51VlV4aGhkbjY1RHYtclk5QU9nMmlIcVNZcTR0SlpCa2xSVmhHMm1FYU1LOWY2MDVXY2lhR0xOOGhLSHZ6R1R1YkJEbFhrcEZtbmI5ME8wdDRaOTY3N1dxSnhxMHlDcmh2NjRHSW5UMjNucGd2Y3IyeUktLVFUZXhYV0lTcGdEVlAtbkZMUHk?oc=5"
-    },
-    {
-      "title": "两大利空引爆全球抛售潮！450亿美元AI项目突传坏消息 道指暴跌超1100点、黄金狂泻超110美元、白银重挫超6%、比特币跌破4.8万美元",
-      "source": "FX168财经",
-      "published": "Thu, 10 Dec 2026 16:35:17 GMT",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zM3FKNFg0YmFmNXlVZDN6OEJ4OHU5R2N4X2locGhkcFh3NVBXYkxqLXc5ZVFMcGwwYUEzalQzb1pNR1d5RDdTRm41QldxN081cF9nelg1NXUzOC1lUVpJdzRLMU5hamVfUlhrSjI3SGs?oc=5"
+      "title": "美联储鹰派加息遇上AI抛售恐慌，美元剑指七周连涨! 奔向特朗普2024年胜选以来最长周线涨势_滚动新闻_财经",
+      "source": "证券之星",
+      "published": "Fri, 11 Dec 2026 04:02:51 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IRHdET1BtS0pFMGxfbkVvSGVXSGRtTjA0b0Q3OUVZem4wX3NFUE9ac2NpWGxfME12M0JfdWQzTDNmbkVKRVViX0FVckRteWVidTZSZXpUb0VWeGF3NDN6VQ?oc=5"
     }
   ],
   "events": [
     {
       "key": "central_bank",
       "label": "央行与利率",
-      "headline_count": 5,
+      "headline_count": 6,
       "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
       "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
       "watch": [
@@ -137,13 +137,13 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "105.15 / -0.51%",
+          "value": "105.56 / -0.12%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6823 / -0.01%",
+          "value": "6.6854 / +0.03%",
           "state": "fresh"
         }
       ],
@@ -155,49 +155,49 @@
           "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB0dDB5U2JJQTNsbktSU3NOZzU1a2lPcW9NUTJ5eXpfLV9mWHBKMEhYOGRTenN1bEZTWEN5d1RIRTFwYzJ1U014MQ?oc=5"
         },
         {
-          "title": "美联储鹰派加息遇上AI抛售恐慌，美元剑指七周连涨! 奔向特朗普2024年胜选以来最长周线涨势_滚动新闻_财经",
+          "title": "全球股票基金再度“失血”！美股基金单周净流出逾200亿美元，AI担忧与加息预期施压_滚动新闻",
           "source": "证券之星",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IRHdET1BtS0pFMGxfbkVvSGVXSGRtTjA0b0Q3OUVZem4wX3NFUE9ac2NpWGxfME12M0JfdWQzTDNmbkVKRVViX0FVckRteWVidTZSZXpUb0VWeGF3NDN6VQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xNVoxYnlpZlNHN2R3d0pCTHBzS3Y0TzlfbDg3RUoyNWlHNGtReXBMMFphQnd1WUR5bkpXOU1sSlFhRnJPNldZYkhvRTRqS3BaOWdHNG51UVVzYXZsNWIyNm8zUDQ?oc=5"
         }
       ]
     },
     {
       "key": "currency",
       "label": "美元与人民币",
-      "headline_count": 3,
+      "headline_count": 4,
       "macro_path": "美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好",
       "a_share_lens": "外资敏感权重、航空造纸、出口链与离岸中国资产",
       "watch": [
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "105.15 / -0.51%",
+          "value": "105.56 / -0.12%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6823 / -0.01%",
+          "value": "6.6854 / +0.03%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,694.44 / +0.30%",
+          "value": "12,727.44 / +0.56%",
           "state": "fresh"
         }
       ],
       "invalidation": "失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。",
       "headlines": [
         {
-          "title": "美联储鹰派加息遇上AI抛售恐慌，美元剑指七周连涨! 奔向特朗普2024年胜选以来最长周线涨势_滚动新闻_财经",
+          "title": "全球股票基金再度“失血”！美股基金单周净流出逾200亿美元，AI担忧与加息预期施压_滚动新闻",
           "source": "证券之星",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IRHdET1BtS0pFMGxfbkVvSGVXSGRtTjA0b0Q3OUVZem4wX3NFUE9ac2NpWGxfME12M0JfdWQzTDNmbkVKRVViX0FVckRteWVidTZSZXpUb0VWeGF3NDN6VQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xNVoxYnlpZlNHN2R3d0pCTHBzS3Y0TzlfbDg3RUoyNWlHNGtReXBMMFphQnd1WUR5bkpXOU1sSlFhRnJPNldZYkhvRTRqS3BaOWdHNG51UVVzYXZsNWIyNm8zUDQ?oc=5"
         },
         {
-          "title": "12月11日财经早餐：美通胀降温难解加息忧虑，金价重挫近4%，油价承压回落，美元走强主导大宗商品",
-          "source": "汇通财经",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CdEpUeHlGMDJZNmxKMlliX2I0M0Z5RDFEQ3RuSjByZEF6TXY1U3M5bEszbVJHRk9YTWx0Y0xKei1OenAtM09KS1ExcWI5SWlJcnBLNnBwVEs2N3c?oc=5"
+          "title": "全球市场惊现大反转！美股反攻、黄金自低位反弹近100美元，国际油价暴跌逾7%，发生了什么？",
+          "source": "FX168财经",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTkc3UDRnbWZFWldOV3pzRFF4M0xCTVoxVXo1WEFuVWdxelZPZ2x3aVlQb1R4a1dDMzBvY1dvU3FkUGRWdjd5MlRjS2tVZmpEV0gzTVhsZHBldWdsbDVQSWRUeVJOOXdhMFRhQUlJdGVmZ2RacHgzYzRXd2d1aFVxTmxPbUI?oc=5"
         }
       ]
     },
@@ -217,13 +217,13 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "105.15 / -0.51%",
+          "value": "105.56 / -0.12%",
           "state": "fresh"
         },
         {
           "code": "NDX",
           "label": "纳斯达克",
-          "value": "23,334.34 / -3.03%",
+          "value": "23,659.68 / +1.39%",
           "state": "fresh"
         }
       ],
@@ -251,13 +251,13 @@
         {
           "code": "WTI",
           "label": "原油",
-          "value": "77.41 / -5.49%",
+          "value": "77.22 / -5.73%",
           "state": "fresh"
         },
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,754.99 / +0.25%",
+          "value": "3,742.13 / -0.10%",
           "state": "fresh"
         },
         {
@@ -270,49 +270,14 @@
       "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
       "headlines": [
         {
+          "title": "全球市场惊现大反转！美股反攻、黄金自低位反弹近100美元，国际油价暴跌逾7%，发生了什么？",
+          "source": "FX168财经",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTkc3UDRnbWZFWldOV3pzRFF4M0xCTVoxVXo1WEFuVWdxelZPZ2x3aVlQb1R4a1dDMzBvY1dvU3FkUGRWdjd5MlRjS2tVZmpEV0gzTVhsZHBldWdsbDVQSWRUeVJOOXdhMFRhQUlJdGVmZ2RacHgzYzRXd2d1aFVxTmxPbUI?oc=5"
+        },
+        {
           "title": "12月11日财经早餐：美通胀降温难解加息忧虑，金价重挫近4%，油价承压回落，美元走强主导大宗商品",
           "source": "汇通财经",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CdEpUeHlGMDJZNmxKMlliX2I0M0Z5RDFEQ3RuSjByZEF6TXY1U3M5bEszbVJHRk9YTWx0Y0xKei1OenAtM09KS1ExcWI5SWlJcnBLNnBwVEs2N3c?oc=5"
-        },
-        {
-          "title": "两大利空引爆全球抛售潮！450亿美元AI项目突传坏消息 道指暴跌超1100点、黄金狂泻超110美元、白银重挫超6%、比特币跌破4.8万美元",
-          "source": "FX168财经",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zM3FKNFg0YmFmNXlVZDN6OEJ4OHU5R2N4X2locGhkcFh3NVBXYkxqLXc5ZVFMcGwwYUEzalQzb1pNR1d5RDdTRm41QldxN081cF9nelg1NXUzOC1lUVpJdzRLMU5hamVfUlhrSjI3SGs?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "technology",
-      "label": "科技与产业",
-      "headline_count": 1,
-      "macro_path": "科技盈利与估值 → 全球成长风格 → 风险偏好扩散",
-      "a_share_lens": "半导体、算力、通信与其他高估值成长方向",
-      "watch": [
-        {
-          "code": "NDX",
-          "label": "纳斯达克",
-          "value": "23,334.34 / -3.03%",
-          "state": "fresh"
-        },
-        {
-          "code": "A50",
-          "label": "富时A50",
-          "value": "12,694.44 / +0.30%",
-          "state": "fresh"
-        },
-        {
-          "code": "US10Y",
-          "label": "美债10Y",
-          "value": "4.94%",
-          "state": "stale"
-        }
-      ],
-      "invalidation": "失效条件：若纳指走弱、A50 不确认或长端利率继续上行，主题热度不等于趋势。",
-      "headlines": [
-        {
-          "title": "市场引发科技股抛售潮 亚股全日大幅下挫",
-          "source": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQQzI0YnNHZVFmekFkQldmbk5RbGZiRmF2MzY2N0lvVHVFX1E2cGtVdXVENkNLcG45empGaHhETFJ5U3J4N3ZaX0F1QmZBaTNqZ1lGZDhBUDJLTWhJakJTWWJ6MDhaNG9JZjRlNm54TExWbEk5WmtpM0VNVnUzVWxmTGZ3Nlh2c2lfazQ3Mmh4Rnk5Q2hseUZ4QXFhSHlpdk1UU1JqTW51VlV4aGhkbjY1RHYtclk5QU9nMmlIcVNZcTR0SlpCa2xSVmhHMm1FYU1LOWY2MDVXY2lhR0xOOGhLSHZ6R1R1YkJEbFhrcEZtbmI5ME8wdDRaOTY3N1dxSnhxMHlDcmh2NjRHSW5UMjNucGd2Y3IyeUktLVFUZXhYV0lTcGdEVlAtbkZMUHk?oc=5"
         }
       ]
     }
