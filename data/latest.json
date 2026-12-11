@@ -1,21 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11 08:00",
+  "generated_at": "2026-12-11 13:59",
   "status": {
     "schema_version": 1,
-    "checked_at": "2026-12-11 07:59",
-    "slot": "close",
-    "slot_label": "收盘快照",
+    "checked_at": "2026-12-11 13:57",
+    "slot": "night",
+    "slot_label": "夜间校验",
     "target_date": "2026-12-11",
-    "market_data_date": "2026-12-10",
-    "market_state": "non_trading",
-    "pulse_updated": false,
-    "daily_updated": false,
-    "message": "目标日未开市或尚未产生行情，最近交易日 2026-12-10"
+    "market_data_date": "2026-12-11",
+    "market_state": "closed",
+    "pulse_updated": true,
+    "daily_updated": true,
+    "pulse_file": "data/pulses/2026-12.csv",
+    "daily_file": "data/2026.csv",
+    "message": "夜间校验已更新"
   },
   "global": {
     "schema_version": 1,
-    "generated_at": "2026-12-11 08:00",
+    "generated_at": "2026-12-11 13:59",
     "markets": [
       {
         "code": "SPX",
@@ -58,11 +60,11 @@
         "name": "恒生指数",
         "region": "中国香港",
         "kind": "index",
-        "close": 22424.43,
-        "pct": -0.08,
-        "change": -18.86,
-        "previous_close": 22443.29,
-        "quote_time": "2026/12/10 18:31:33",
+        "close": 22202.89,
+        "pct": -0.99,
+        "change": -221.54,
+        "previous_close": 22424.43,
+        "quote_time": "2026/12/11 13:44:02",
         "stale": false
       },
       {
@@ -97,11 +99,11 @@
         "region": "中国离岸",
         "kind": "future",
         "role": "scored",
-        "close": 12564.89,
-        "pct": -0.806110365516699,
-        "change": -102.11000000000058,
+        "close": 12695.42,
+        "pct": 0.22436251677586672,
+        "change": 28.420000000000073,
         "previous_close": 12667.0,
-        "quote_time": "2026-12-11 05:14:59",
+        "quote_time": "2026-12-11 13:59:26",
         "stale": false
       },
       {
@@ -110,11 +112,11 @@
         "region": "中国离岸",
         "kind": "fx",
         "role": "scored",
-        "close": 6.6818,
-        "pct": -0.01945205069503464,
-        "change": -0.0012999999999996348,
+        "close": 6.6826,
+        "pct": -0.007481557959621021,
+        "change": -0.0004999999999997229,
         "previous_close": 6.6831,
-        "quote_time": "2026-12-11 08:00:16",
+        "quote_time": "2026-12-11 13:59:18",
         "stale": false
       },
       {
@@ -123,11 +125,11 @@
         "region": "全球",
         "kind": "index",
         "role": "scored",
-        "close": 105.667,
-        "pct": -0.01646411390895386,
-        "change": -0.017399999999994975,
+        "close": 105.598,
+        "pct": -0.08175284147896589,
+        "change": -0.08639999999999759,
         "previous_close": 105.6844,
-        "quote_time": "2026-12-11 08:00:18",
+        "quote_time": "2026-12-11 13:59:21",
         "stale": false
       },
       {
@@ -136,11 +138,11 @@
         "region": "全球商品",
         "kind": "future",
         "role": "context",
-        "close": 3687.002,
-        "pct": -1.569704735970956,
-        "change": -58.79800000000023,
+        "close": 3673.73,
+        "pct": -1.9240215708259956,
+        "change": -72.07000000000016,
         "previous_close": 3745.8,
-        "quote_time": "2026-12-11 08:00:20",
+        "quote_time": "2026-12-11 13:59:24",
         "stale": false
       },
       {
@@ -149,11 +151,11 @@
         "region": "全球商品",
         "kind": "future",
         "role": "context",
-        "close": 81.02,
-        "pct": -1.0865584177756071,
-        "change": -0.8900000000000006,
+        "close": 79.138,
+        "pct": -3.3842021731168237,
+        "change": -2.7719999999999914,
         "previous_close": 81.91,
-        "quote_time": "2026-12-11 08:00:12",
+        "quote_time": "2026-12-11 13:59:25",
         "stale": false
       }
     ],
@@ -195,47 +197,47 @@
   },
   "analysis": {
     "schema_version": 1,
-    "generated_at": "2026-12-11 08:00",
-    "score": -1,
-    "stance": "中性等待",
-    "color": "#8c959f",
+    "generated_at": "2026-12-11 13:59",
+    "score": -28,
+    "stance": "防守优先",
+    "color": "#08783e",
     "confidence": "中",
-    "summary": "多空线索接近平衡，等待价格、宽度或宏观压力出现更清晰方向。",
+    "summary": "内部市场与外围压力形成负向共振，先控制暴露并等待风险指标回落。",
     "signals": [
       {
         "label": "A股动量",
-        "value": "上证 +0.92%",
-        "contribution": 7.4,
+        "value": "上证 -0.74%",
+        "contribution": -5.9,
         "note": "反映本地市场价格强弱"
       },
       {
         "label": "市场宽度",
-        "value": "涨 5070 / 跌 476",
-        "contribution": 16.6,
+        "value": "涨 2512 / 跌 2967",
+        "contribution": -1.7,
         "note": "上涨家数占优时提高风险偏好"
       },
       {
         "label": "短线情绪",
-        "value": "涨停 56 / 跌停 1 / 炸板率 28.2%",
-        "contribution": 5.6,
+        "value": "涨停 50 / 跌停 6 / 炸板率 23.1%",
+        "contribution": 4.4,
         "note": "涨停扩散加分，炸板率过高扣分"
       },
       {
         "label": "外围股市",
-        "value": "6 个市场均值 -1.82%",
-        "contribution": -12.8,
+        "value": "6 个市场均值 -1.98%",
+        "contribution": -13.8,
         "note": "衡量隔夜风险偏好共振"
       },
       {
         "label": "A50 先行",
-        "value": "富时 A50 -0.81%",
-        "contribution": -4.8,
+        "value": "富时 A50 +0.22%",
+        "contribution": 1.3,
         "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
       },
       {
         "label": "美元与人民币",
-        "value": "USD/CNH 6.6818 (-0.02%) / DXY 105.67 (-0.02%)",
-        "contribution": 0.3,
+        "value": "USD/CNH 6.6826 (-0.01%) / DXY 105.60 (-0.08%)",
+        "contribution": 0.5,
         "note": "美元走弱与人民币走强通常缓解外部流动性压力"
       },
       {
@@ -252,25 +254,37 @@
       },
       {
         "label": "新闻语气",
-        "value": "正向词 1 / 风险词 8",
+        "value": "正向词 0 / 风险词 10",
         "contribution": -8,
         "note": "标题关键词只做低权重提示，不代替事实核验"
       }
     ],
     "advice": [
-      "减少方向性预判，优先记录关键阈值被突破后的跟随信号。"
+      "研究上优先压力测试与回撤控制，避免仅凭单条利好逆势下注。"
     ],
     "news_tone": {
-      "positive_hits": 1,
-      "negative_hits": 8,
+      "positive_hits": 0,
+      "negative_hits": 10,
       "score": -8
     },
     "news": [
       {
-        "title": "美联储加息靴子落地！超级央行周开启紧缩周期？丨20261210从华尔街到陆家嘴",
-        "source": "第一财经",
-        "published": "Thu, 10 Dec 2026 04:58:18 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96c1BPS2lkYnpnYmZOdDVqamRvbEh5Y0hUSGF5dHBDNVNoR1V5YjctWVhEM2hKMkx3Qm1WU1ZPbHJVVkxxa0Y1ckN1WXpyVHJ0aGc?oc=5"
+        "title": "美联储鹰派加息遇上AI抛售恐慌，美元剑指七周连涨! 奔向特朗普2024年胜选以来最长周线涨势_滚动新闻_财经",
+        "source": "证券之星",
+        "published": "Fri, 11 Dec 2026 04:02:51 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IRHdET1BtS0pFMGxfbkVvSGVXSGRtTjA0b0Q3OUVZem4wX3NFUE9ac2NpWGxfME12M0JfdWQzTDNmbkVKRVViX0FVckRteWVidTZSZXpUb0VWeGF3NDN6VQ?oc=5"
+      },
+      {
+        "title": "特朗普把美股暴跌归咎美联储 沃什拒绝低头",
+        "source": "同花顺",
+        "published": "Fri, 11 Dec 2026 00:48:29 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KLUd6VzY1MnNZTVBlUDdlX1BYSDFaQkhIR0pwM0hra3cxbk4xdGh0amFzMmxjdDd6QnJPT21NS29CSXNVU1NoQnVMVXRBMl9ma3ZHZmI0aDBKNlBZWTRyZg?oc=5"
+      },
+      {
+        "title": "美联储加息路径博弈与全球资产再定价",
+        "source": "富途牛牛",
+        "published": "Fri, 11 Dec 2026 04:05:58 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4ZXBIM044T04wTXByY3Bna2RtTHhsNVd5SnNZOHZJV3ptWjBRdndwMjN2Q09wS2tnMmtGTXFEQXhXQ1BWNlpDbTV3QXdTc1lV?oc=5"
       },
       {
         "title": "12月11日财经早餐：美通胀降温难解加息忧虑，金价重挫近4%，油价承压回落，美元走强主导大宗商品",
@@ -279,10 +293,10 @@
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CdEpUeHlGMDJZNmxKMlliX2I0M0Z5RDFEQ3RuSjByZEF6TXY1U3M5bEszbVJHRk9YTWx0Y0xKei1OenAtM09KS1ExcWI5SWlJcnBLNnBwVEs2N3c?oc=5"
       },
       {
-        "title": "世界黄金协会展望2027年黄金市场：货币政策走向成关键变量 金价仍具上行空间",
-        "source": "Moomoo",
-        "published": "Thu, 10 Dec 2026 08:46:24 GMT",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY0FBN0FkNV9QQVpVVTJoc0Z0bkxNLVB2aUphVzFfVk5SYmp3YXlWOWZZWGF5c3lUd3RaSXE1M2NsWmhmT3o0aFRvSlBvbThURnpiV0tFRnd4dHJoRHoyTmpGeWljX0VlaXZMaFNmNHBxOXVzd2Z1Z3ozbXpLd3ZQV2t0TXpabllpbFhwb1hDamtXY1FBY3dpRGs4Znc5cEVtS2JXMA?oc=5"
+        "title": "凯文·沃什表示，美联储正在为人工智能热潮失败、股市下跌以及美国经济放缓的情景做准备。 ​",
+        "source": "新浪网",
+        "published": "Fri, 11 Dec 2026 03:00:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ORm9ORUtNVkQxQXN6cWJNZEZRZUZfUVBza2pRVHVCTU5SdzY5UFVONmM4elFLSkZkQ2VTeXhXc3VQY2xUaE9uVG9RYVh3QzNXVnpibXlPaE5BSXhOTGJaVGhPRQ?oc=5"
       },
       {
         "title": "两大利空引爆全球抛售潮！450亿美元AI项目突传坏消息 道指暴跌超1100点、黄金狂泻超110美元、白银重挫超6%、比特币跌破4.8万美元",
@@ -291,28 +305,16 @@
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zM3FKNFg0YmFmNXlVZDN6OEJ4OHU5R2N4X2locGhkcFh3NVBXYkxqLXc5ZVFMcGwwYUEzalQzb1pNR1d5RDdTRm41QldxN081cF9nelg1NXUzOC1lUVpJdzRLMU5hamVfUlhrSjI3SGs?oc=5"
       },
       {
-        "title": "美股“V”形反弹，芯片股大涨！美联储加息，后续动作揭晓",
-        "source": "新浪财经",
-        "published": "Thu, 10 Dec 2026 00:01:04 GMT",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9INVV4NkNCS3RXUmFDTTA4Z3VXTXhOZlI5ZXJNSU1NU1ZoVFpvTGRkRUdGMjVHa01tSHdhUlIza3VmM2NTTmhudk5adE5ORFdXTGw1MWFVbzlvT2tnVkg3bUZnX0N5Ui1YcTRCNnZ0RklmRFBvYnc?oc=5"
-      },
-      {
-        "title": "财闻早知道丨美联储靴子落地美股剧烈震荡后平收 黄仁勋年薪降至1美元",
-        "source": "QQ News",
-        "published": "Thu, 10 Dec 2026 00:38:47 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QYkZFa3o4eTlJUVlWSERLZ0Q2bHpQdGNmbXd3amdRU2M1TVNTWWVFU1Z0S2tMUE9lMEFkMVhPUnBZamJmQzdIcXkwYk83a0l2YVpFWmNB?oc=5"
+        "title": "世界黄金协会展望2027年黄金市场：货币政策走向成关键变量 金价仍具上行空间",
+        "source": "Moomoo",
+        "published": "Thu, 10 Dec 2026 08:46:24 GMT",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY0FBN0FkNV9QQVpVVTJoc0Z0bkxNLVB2aUphVzFfVk5SYmp3YXlWOWZZWGF5c3lUd3RaSXE1M2NsWmhmT3o0aFRvSlBvbThURnpiV0tFRnd4dHJoRHoyTmpGeWljX0VlaXZMaFNmNHBxOXVzd2Z1Z3ozbXpLd3ZQV2t0TXpabllpbFhwb1hDamtXY1FBY3dpRGs4Znc5cEVtS2JXMA?oc=5"
       },
       {
         "title": "海外研选日报1210 | 高盛：美联储点阵图鹰派程度超预期 明年指向两次加息",
         "source": "富途牛牛",
-        "published": "Thu, 10 Dec 2026 09:53:41 GMT",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQzVQV0dhdmlDQW81X2dnN2Z2d1BZd2xmSGNhcGlVUllJaUNmaFJ6QTBMZURtX0YzaVNiZi1GWTNDSXAxRlFZS0pLdkZrRmhyaE1FLW5GRVZ1dEc0Ym9MS001NjI0WFkyN0w5WXJBRVJWLTRRTDlYel9mZlhST3UzRUxlVC1nQkF2WFVaNGtFd2xHY1l0VnQ0bW5GaHdCNGFMOGNmVmdKNUdMV29yN1g4aWY4VVlpWHBtZVVOZS1fVWhKcGlLMnI5SDRYZm9zUFUxb3RQeG5Hdl9RZw?oc=5"
-      },
-      {
-        "title": "美联储加息，普通人生活成本会变吗？专家：基本稳定|美联储|田利辉|王红英|薛洪言|白雪|黄金|加息|A 股_新浪新闻",
-        "source": "新浪网",
-        "published": "Thu, 10 Dec 2026 02:06:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82NVJ1VmdpeVFsWG9qUzc5ZDZxYnBJWk9fQUlHZ1p2ZzFmOU9oRFdjaWE5UzZ6N01fejZ2SEFieGZzUXVrRkZma0w1MmxOMGZaTGNYb3dkNFktUDFCaWVIRHdDdw?oc=5"
+        "published": "Thu, 10 Dec 2026 12:33:02 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdlRqeTlBT19BQjVrZ2t3TTJCNXZWOWZORHcwMFRXRUdlNVJXb0ZpdEVyb1JGWHZWMkxKbDVLZUNSM3Z4Y01OTlFBNU9aalM1V0lwMjl2MkF5R0JsYWJEaTgwWmhuMUM2UWVxTkd1cUhsblFqcFNJTjA5cHAyMk80X1VmeTZVdVF1OUtRMmJlSzhqSk9IQ29NYWJ1dXlyMnQ2M0w3UVVha0xLbDA?oc=5"
       }
     ],
     "events": [
@@ -332,47 +334,47 @@
           {
             "code": "DXY",
             "label": "美元指数",
-            "value": "105.67 / -0.02%",
+            "value": "105.60 / -0.08%",
             "state": "fresh"
           },
           {
             "code": "USDCNH",
             "label": "USD/CNH",
-            "value": "6.6818 / -0.02%",
+            "value": "6.6826 / -0.01%",
             "state": "fresh"
           }
         ],
         "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
         "headlines": [
           {
-            "title": "美联储加息靴子落地！超级央行周开启紧缩周期？丨20261210从华尔街到陆家嘴",
-            "source": "第一财经",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96c1BPS2lkYnpnYmZOdDVqamRvbEh5Y0hUSGF5dHBDNVNoR1V5YjctWVhEM2hKMkx3Qm1WU1ZPbHJVVkxxa0Y1ckN1WXpyVHJ0aGc?oc=5"
+            "title": "美联储鹰派加息遇上AI抛售恐慌，美元剑指七周连涨! 奔向特朗普2024年胜选以来最长周线涨势_滚动新闻_财经",
+            "source": "证券之星",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IRHdET1BtS0pFMGxfbkVvSGVXSGRtTjA0b0Q3OUVZem4wX3NFUE9ac2NpWGxfME12M0JfdWQzTDNmbkVKRVViX0FVckRteWVidTZSZXpUb0VWeGF3NDN6VQ?oc=5"
           },
           {
-            "title": "12月11日财经早餐：美通胀降温难解加息忧虑，金价重挫近4%，油价承压回落，美元走强主导大宗商品",
-            "source": "汇通财经",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CdEpUeHlGMDJZNmxKMlliX2I0M0Z5RDFEQ3RuSjByZEF6TXY1U3M5bEszbVJHRk9YTWx0Y0xKei1OenAtM09KS1ExcWI5SWlJcnBLNnBwVEs2N3c?oc=5"
+            "title": "特朗普把美股暴跌归咎美联储 沃什拒绝低头",
+            "source": "同花顺",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KLUd6VzY1MnNZTVBlUDdlX1BYSDFaQkhIR0pwM0hra3cxbk4xdGh0amFzMmxjdDd6QnJPT21NS29CSXNVU1NoQnVMVXRBMl9ma3ZHZmI0aDBKNlBZWTRyZg?oc=5"
           }
         ]
       },
       {
         "key": "commodities",
         "label": "商品与成本",
-        "headline_count": 4,
+        "headline_count": 3,
         "macro_path": "商品价格 → 输入成本与通胀预期 → 企业利润分配",
         "a_share_lens": "能源、化工、有色、航空运输与中下游成本敏感行业",
         "watch": [
           {
             "code": "WTI",
             "label": "原油",
-            "value": "81.02 / -1.09%",
+            "value": "79.14 / -3.38%",
             "state": "fresh"
           },
           {
             "code": "GOLD",
             "label": "黄金",
-            "value": "3,687.00 / -1.57%",
+            "value": "3,673.73 / -1.92%",
             "state": "fresh"
           },
           {
@@ -390,9 +392,9 @@
             "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CdEpUeHlGMDJZNmxKMlliX2I0M0Z5RDFEQ3RuSjByZEF6TXY1U3M5bEszbVJHRk9YTWx0Y0xKei1OenAtM09KS1ExcWI5SWlJcnBLNnBwVEs2N3c?oc=5"
           },
           {
-            "title": "世界黄金协会展望2027年黄金市场：货币政策走向成关键变量 金价仍具上行空间",
-            "source": "Moomoo",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY0FBN0FkNV9QQVpVVTJoc0Z0bkxNLVB2aUphVzFfVk5SYmp3YXlWOWZZWGF5c3lUd3RaSXE1M2NsWmhmT3o0aFRvSlBvbThURnpiV0tFRnd4dHJoRHoyTmpGeWljX0VlaXZMaFNmNHBxOXVzd2Z1Z3ozbXpLd3ZQV2t0TXpabllpbFhwb1hDamtXY1FBY3dpRGs4Znc5cEVtS2JXMA?oc=5"
+            "title": "两大利空引爆全球抛售潮！450亿美元AI项目突传坏消息 道指暴跌超1100点、黄金狂泻超110美元、白银重挫超6%、比特币跌破4.8万美元",
+            "source": "FX168财经",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zM3FKNFg0YmFmNXlVZDN6OEJ4OHU5R2N4X2locGhkcFh3NVBXYkxqLXc5ZVFMcGwwYUEzalQzb1pNR1d5RDdTRm41QldxN081cF9nelg1NXUzOC1lUVpJdzRLMU5hamVfUlhrSjI3SGs?oc=5"
           }
         ]
       },
@@ -406,33 +408,33 @@
           {
             "code": "DXY",
             "label": "美元指数",
-            "value": "105.67 / -0.02%",
+            "value": "105.60 / -0.08%",
             "state": "fresh"
           },
           {
             "code": "USDCNH",
             "label": "USD/CNH",
-            "value": "6.6818 / -0.02%",
+            "value": "6.6826 / -0.01%",
             "state": "fresh"
           },
           {
             "code": "A50",
             "label": "富时A50",
-            "value": "12,564.89 / -0.81%",
+            "value": "12,695.42 / +0.22%",
             "state": "fresh"
           }
         ],
         "invalidation": "失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。",
         "headlines": [
           {
+            "title": "美联储鹰派加息遇上AI抛售恐慌，美元剑指七周连涨! 奔向特朗普2024年胜选以来最长周线涨势_滚动新闻_财经",
+            "source": "证券之星",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IRHdET1BtS0pFMGxfbkVvSGVXSGRtTjA0b0Q3OUVZem4wX3NFUE9ac2NpWGxfME12M0JfdWQzTDNmbkVKRVViX0FVckRteWVidTZSZXpUb0VWeGF3NDN6VQ?oc=5"
+          },
+          {
             "title": "12月11日财经早餐：美通胀降温难解加息忧虑，金价重挫近4%，油价承压回落，美元走强主导大宗商品",
             "source": "汇通财经",
             "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CdEpUeHlGMDJZNmxKMlliX2I0M0Z5RDFEQ3RuSjByZEF6TXY1U3M5bEszbVJHRk9YTWx0Y0xKei1OenAtM09KS1ExcWI5SWlJcnBLNnBwVEs2N3c?oc=5"
-          },
-          {
-            "title": "两大利空引爆全球抛售潮！450亿美元AI项目突传坏消息 道指暴跌超1100点、黄金狂泻超110美元、白银重挫超6%、比特币跌破4.8万美元",
-            "source": "FX168财经",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zM3FKNFg0YmFmNXlVZDN6OEJ4OHU5R2N4X2locGhkcFh3NVBXYkxqLXc5ZVFMcGwwYUEzalQzb1pNR1d5RDdTRm41QldxN081cF9nelg1NXUzOC1lUVpJdzRLMU5hamVfUlhrSjI3SGs?oc=5"
           }
         ]
       },
@@ -452,7 +454,7 @@
           {
             "code": "DXY",
             "label": "美元指数",
-            "value": "105.67 / -0.02%",
+            "value": "105.60 / -0.08%",
             "state": "fresh"
           },
           {
@@ -487,7 +489,7 @@
           {
             "code": "A50",
             "label": "富时A50",
-            "value": "12,564.89 / -0.81%",
+            "value": "12,695.42 / +0.22%",
             "state": "fresh"
           },
           {
@@ -500,9 +502,9 @@
         "invalidation": "失效条件：若纳指走弱、A50 不确认或长端利率继续上行，主题热度不等于趋势。",
         "headlines": [
           {
-            "title": "美股“V”形反弹，芯片股大涨！美联储加息，后续动作揭晓",
-            "source": "新浪财经",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9INVV4NkNCS3RXUmFDTTA4Z3VXTXhOZlI5ZXJNSU1NU1ZoVFpvTGRkRUdGMjVHa01tSHdhUlIza3VmM2NTTmhudk5adE5ORFdXTGw1MWFVbzlvT2tnVkg3bUZnX0N5Ui1YcTRCNnZ0RklmRFBvYnc?oc=5"
+            "title": "凯文·沃什表示，美联储正在为人工智能热潮失败、股市下跌以及美国经济放缓的情景做准备。 ​",
+            "source": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ORm9ORUtNVkQxQXN6cWJNZEZRZUZfUVBza2pRVHVCTU5SdzY5UFVONmM4elFLSkZkQ2VTeXhXc3VQY2xUaE9uVG9RYVh3QzNXVnpibXlPaE5BSXhOTGJaVGhPRQ?oc=5"
           }
         ]
       },
@@ -516,19 +518,19 @@
           {
             "code": "A50",
             "label": "富时A50",
-            "value": "12,564.89 / -0.81%",
+            "value": "12,695.42 / +0.22%",
             "state": "fresh"
           },
           {
             "code": "HSI",
             "label": "恒生指数",
-            "value": "22,424.43 / -0.08%",
+            "value": "22,202.89 / -0.99%",
             "state": "fresh"
           },
           {
             "code": "USDCNH",
             "label": "USD/CNH",
-            "value": "6.6818 / -0.02%",
+            "value": "6.6826 / -0.01%",
             "state": "fresh"
           }
         ],
@@ -547,18 +549,18 @@
   },
   "scorecard": {
     "schema_version": 1,
-    "generated_at": "2026-12-11 08:00",
+    "generated_at": "2026-12-11 13:59",
     "method": "真实运行信号的前向检验；不使用回填的全球与新闻数据伪造历史成绩。",
     "status": "ready",
     "minimum_samples": 20,
-    "signal_count": 408,
-    "matured_1d": 403,
-    "directional_1d": 356,
+    "signal_count": 409,
+    "matured_1d": 407,
+    "directional_1d": 358,
     "hit_rate_1d": 45.8,
     "average_return": {
-      "1d": 0.462,
-      "3d": 0.516,
-      "5d": 0.207
+      "1d": 0.45,
+      "3d": 0.511,
+      "5d": 0.19
     },
     "buckets": [
       {
@@ -568,13 +570,13 @@
       },
       {
         "label": "谨慎防守",
-        "count": 73,
-        "avg_1d_pct": 0.051
+        "count": 74,
+        "avg_1d_pct": 0.041
       },
       {
         "label": "中性",
-        "count": 53,
-        "avg_1d_pct": -0.084
+        "count": 55,
+        "avg_1d_pct": -0.107
       },
       {
         "label": "谨慎偏多",
@@ -583,19 +585,44 @@
       },
       {
         "label": "积极",
-        "count": 33,
-        "avg_1d_pct": 0.521
+        "count": 34,
+        "avg_1d_pct": 0.484
       }
     ],
     "current": {
-      "captured_at": "2026-12-11 08:00",
-      "slot": "close",
-      "score": "-1",
-      "stance": "中性等待",
+      "captured_at": "2026-12-11 13:59",
+      "slot": "night",
+      "score": "-28",
+      "stance": "防守优先",
       "confidence": "中",
       "health": "markets,us10y,vix"
     },
     "recent": [
+      {
+        "captured_at": "2026-12-11 13:59",
+        "slot": "night",
+        "signal_date": "2026-12-11",
+        "market_asof_date": "2026-12-11",
+        "score": "-28",
+        "stance": "防守优先",
+        "confidence": "中",
+        "sh_close": "3625.59",
+        "sh_pct": "-0.74",
+        "global_avg": "-1.9756",
+        "a50_pct": "0.22436251677586672",
+        "usdcnh": "6.6826",
+        "usdcnh_pct": "-0.007481557959621021",
+        "dxy": "105.598",
+        "dxy_pct": "-0.08175284147896589",
+        "vix": "15.44",
+        "us10y": "4.94",
+        "health": "markets,us10y,vix",
+        "return_1d": null,
+        "return_3d": null,
+        "return_5d": null,
+        "direction": -1,
+        "hit_1d": null
+      },
       {
         "captured_at": "2026-12-11 08:00",
         "slot": "close",
@@ -640,7 +667,7 @@
         "vix": "15.44",
         "us10y": "4.94",
         "health": "markets,us10y,vix",
-        "return_1d": null,
+        "return_1d": -0.74,
         "return_3d": null,
         "return_5d": null,
         "direction": 0,
@@ -665,7 +692,7 @@
         "vix": "15.44",
         "us10y": "4.94",
         "health": "markets,us10y,vix",
-        "return_1d": null,
+        "return_1d": -0.74,
         "return_3d": null,
         "return_5d": null,
         "direction": 0,
@@ -715,11 +742,11 @@
         "vix": "15.44",
         "us10y": "4.94",
         "health": "markets,us10y,vix",
-        "return_1d": null,
+        "return_1d": -0.74,
         "return_3d": null,
         "return_5d": null,
         "direction": 1,
-        "hit_1d": null
+        "hit_1d": false
       },
       {
         "captured_at": "2026-12-10 06:21",
@@ -740,11 +767,11 @@
         "vix": "15.44",
         "us10y": "4.94",
         "health": "markets,us10y,vix",
-        "return_1d": null,
+        "return_1d": -0.74,
         "return_3d": null,
         "return_5d": null,
         "direction": -1,
-        "hit_1d": null
+        "hit_1d": true
       },
       {
         "captured_at": "2026-12-10 01:14",
@@ -791,7 +818,7 @@
         "us10y": "4.94",
         "health": "markets,us10y,vix",
         "return_1d": -0.12,
-        "return_3d": null,
+        "return_3d": 0.052984,
         "return_5d": null,
         "direction": 1,
         "hit_1d": false
@@ -816,7 +843,7 @@
         "us10y": "4.94",
         "health": "markets,us10y,vix",
         "return_1d": -0.12,
-        "return_3d": null,
+        "return_3d": 0.052984,
         "return_5d": null,
         "direction": 1,
         "hit_1d": false
@@ -966,7 +993,7 @@
         "us10y": "4.94",
         "health": "markets,us10y,vix",
         "return_1d": -0.12,
-        "return_3d": null,
+        "return_3d": 0.052984,
         "return_5d": null,
         "direction": 1,
         "hit_1d": false
@@ -991,7 +1018,7 @@
         "us10y": "4.94",
         "health": "markets,us10y,vix",
         "return_1d": -0.12,
-        "return_3d": null,
+        "return_3d": 0.052984,
         "return_5d": null,
         "direction": -1,
         "hit_1d": true
@@ -1017,7 +1044,7 @@
         "health": "markets,us10y,vix",
         "return_1d": -0.5,
         "return_3d": -0.460391,
-        "return_5d": null,
+        "return_5d": -0.287996,
         "direction": -1,
         "hit_1d": true
       },
@@ -1042,7 +1069,7 @@
         "health": "markets,us10y,vix",
         "return_1d": -0.5,
         "return_3d": -0.460391,
-        "return_5d": null,
+        "return_5d": -0.287996,
         "direction": -1,
         "hit_1d": true
       },
@@ -1067,201 +1094,176 @@
         "health": "markets,us10y,vix",
         "return_1d": -0.5,
         "return_3d": -0.460391,
-        "return_5d": null,
+        "return_5d": -0.287996,
         "direction": -1,
         "hit_1d": true
-      },
-      {
-        "captured_at": "2026-12-07 04:42",
-        "slot": "night",
-        "signal_date": "2026-12-07",
-        "market_asof_date": "2026-12-04",
-        "score": "-48",
-        "stance": "防守优先",
-        "confidence": "中",
-        "sh_close": "3618.69",
-        "sh_pct": "-1.24",
-        "global_avg": "-0.769",
-        "a50_pct": "0.36170881105701547",
-        "usdcnh": "6.665",
-        "usdcnh_pct": "0.08258878294165051",
-        "dxy": "104.9478",
-        "dxy_pct": "-0.09738210625216404",
-        "vix": "15.44",
-        "us10y": "4.94",
-        "health": "markets,us10y,vix",
-        "return_1d": 0.16,
-        "return_3d": 0.960174,
-        "return_5d": null,
-        "direction": -1,
-        "hit_1d": false
       }
     ],
     "disclaimer": "样本量不足时不展示结论；历史表现不代表未来收益。"
   },
   "latest_daily": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "indices": {
       "sh000001": {
         "name": "上证指数",
-        "close": 3668.63,
-        "pct": 0.92
+        "close": 3625.59,
+        "pct": -0.74
       },
       "sz399001": {
         "name": "深证成指",
-        "close": 10895.85,
-        "pct": 2.14
+        "close": 10669.33,
+        "pct": -1.17
       },
       "sz399006": {
         "name": "创业板指",
-        "close": 2375.94,
-        "pct": 3.11
+        "close": 2310.97,
+        "pct": -1.21
       },
       "sh000300": {
         "name": "沪深300",
-        "close": 4043.23,
-        "pct": 1.19
+        "close": 3990.78,
+        "pct": -0.65
       },
       "sh000688": {
         "name": "科创50",
-        "close": 1435.27,
-        "pct": 3.93
+        "close": 1348.58,
+        "pct": -2.78
       }
     },
-    "amount_yi": 10395.7,
+    "amount_yi": 12996.8,
     "breadth": {
-      "up": 5070,
-      "down": 476,
-      "flat": 111
+      "up": 2512,
+      "down": 2967,
+      "flat": 177
     },
     "sentiment": {
-      "limit_up": 56,
-      "limit_down": 1,
-      "broken": 22,
-      "broken_rate": 28.2,
-      "max_streak": 8,
+      "limit_up": 50,
+      "limit_down": 6,
+      "broken": 15,
+      "broken_rate": 23.1,
+      "max_streak": 22,
       "streak_2plus": 19
     }
   },
   "latest_pulse": {
-    "captured_at": "2026-12-10 18:22",
-    "slot": "overnight",
-    "date": "2026-12-10",
-    "上证指数_close": "3652.71",
-    "深证成指_close": "10795.10",
-    "创业板指_close": "2339.31",
-    "沪深300_close": "4016.95",
-    "科创50_close": "1387.14",
-    "上证指数_pct": "0.49",
-    "深证成指_pct": "1.20",
-    "创业板指_pct": "1.52",
-    "沪深300_pct": "0.53",
-    "科创50_pct": "0.44",
-    "amount_yi": "16672.8",
-    "up": "4719",
-    "down": "799",
-    "flat": "139",
-    "limit_up": "",
-    "limit_down": "",
-    "broken": "",
-    "broken_rate": "",
-    "max_streak": "",
-    "streak_2plus": ""
+    "captured_at": "2026-12-11 13:57",
+    "slot": "night",
+    "date": "2026-12-11",
+    "上证指数_close": "3625.59",
+    "深证成指_close": "10669.33",
+    "创业板指_close": "2310.97",
+    "沪深300_close": "3990.78",
+    "科创50_close": "1348.58",
+    "上证指数_pct": "-0.74",
+    "深证成指_pct": "-1.17",
+    "创业板指_pct": "-1.21",
+    "沪深300_pct": "-0.65",
+    "科创50_pct": "-2.78",
+    "amount_yi": "12996.8",
+    "up": "2512",
+    "down": "2967",
+    "flat": "177",
+    "limit_up": "50",
+    "limit_down": "6",
+    "broken": "15",
+    "broken_rate": "23.1",
+    "max_streak": "22",
+    "streak_2plus": "19"
   },
   "sectors": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "gainers": [
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "rank_type": "up",
         "rank": "1",
-        "name": "其他医疗服务",
-        "pct": "7.51",
-        "net_inflow_yi": "0.82",
-        "leader": "数字人"
+        "name": "其他养殖",
+        "pct": "8.63",
+        "net_inflow_yi": "0.93",
+        "leader": "天山生物"
       },
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "rank_type": "up",
         "rank": "2",
-        "name": "半导体设备",
-        "pct": "7.46",
-        "net_inflow_yi": "41.47",
-        "leader": "北方华创"
+        "name": "清洁小家电",
+        "pct": "4.48",
+        "net_inflow_yi": "-3.75",
+        "leader": "欧圣电气"
       },
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "rank_type": "up",
         "rank": "3",
-        "name": "半导体材料",
-        "pct": "7.30",
-        "net_inflow_yi": "15.68",
-        "leader": "臻宝科技"
+        "name": "院线",
+        "pct": "4.20",
+        "net_inflow_yi": "0.81",
+        "leader": "横店影视"
       },
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "rank_type": "up",
         "rank": "4",
-        "name": "自然景区",
-        "pct": "6.27",
-        "net_inflow_yi": "2.69",
-        "leader": "峨眉山Ａ"
+        "name": "冰洗",
+        "pct": "4.17",
+        "net_inflow_yi": "0.90",
+        "leader": "长虹美菱"
       },
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "rank_type": "up",
         "rank": "5",
-        "name": "人工景区",
-        "pct": "5.53",
-        "net_inflow_yi": "1.18",
-        "leader": "云南旅游"
+        "name": "百货",
+        "pct": "4.16",
+        "net_inflow_yi": "2.57",
+        "leader": "南宁百货"
       }
     ],
     "losers": [
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "rank_type": "down",
         "rank": "1",
-        "name": "核力发电",
-        "pct": "-2.88",
-        "net_inflow_yi": "-1.01",
-        "leader": "中国核电"
+        "name": "白银",
+        "pct": "-5.83",
+        "net_inflow_yi": "-1.35",
+        "leader": "湖南白银"
       },
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "rank_type": "down",
         "rank": "2",
-        "name": "电信运营商",
-        "pct": "-1.24",
-        "net_inflow_yi": "-0.02",
-        "leader": "中国电信"
+        "name": "贵金属",
+        "pct": "-4.87",
+        "net_inflow_yi": "-6.60",
+        "leader": "山金国际"
       },
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "rank_type": "down",
         "rank": "3",
-        "name": "城商行Ⅲ",
-        "pct": "-0.49",
-        "net_inflow_yi": "-2.09",
-        "leader": "上海银行"
+        "name": "集成电路封测",
+        "pct": "-4.67",
+        "net_inflow_yi": "-10.43",
+        "leader": "华天科技"
       },
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "rank_type": "down",
         "rank": "4",
-        "name": "油气开采Ⅱ",
-        "pct": "-0.47",
-        "net_inflow_yi": "-1.31",
-        "leader": "海南矿业"
+        "name": "半导体设备",
+        "pct": "-4.59",
+        "net_inflow_yi": "4.76",
+        "leader": "屹唐股份"
       },
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "rank_type": "down",
         "rank": "5",
-        "name": "油气开采Ⅲ",
-        "pct": "-0.47",
-        "net_inflow_yi": "-1.31",
-        "leader": "海南矿业"
+        "name": "黄金",
+        "pct": "-4.58",
+        "net_inflow_yi": "-5.25",
+        "leader": "山金国际"
       }
     ]
   }
