@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12 04:00",
+  "generated_at": "2026-12-12 08:24",
   "markets": [
     {
       "code": "SPX",
       "name": "标普 500",
       "region": "美国",
       "kind": "index",
-      "close": 7083.46,
-      "pct": 0.52,
-      "change": 36.89,
+      "close": 7066.17,
+      "pct": 0.28,
+      "change": 19.6,
       "previous_close": 7046.57,
-      "quote_time": "2026-12-11 14:59:59",
+      "quote_time": "2026-12-11 16:39:52",
       "stale": false
     },
     {
@@ -19,11 +19,11 @@
       "name": "纳斯达克",
       "region": "美国",
       "kind": "index",
-      "close": 23601.48,
-      "pct": 1.14,
-      "change": 267.14,
+      "close": 23587.96,
+      "pct": 1.09,
+      "change": 253.62,
       "previous_close": 23334.34,
-      "quote_time": "2026-12-11 14:59:59",
+      "quote_time": "2026-12-11 17:15:59",
       "stale": false
     },
     {
@@ -31,11 +31,11 @@
       "name": "道琼斯",
       "region": "美国",
       "kind": "index",
-      "close": 49158.6,
-      "pct": 0.02,
-      "change": 10.01,
+      "close": 48993.88,
+      "pct": -0.31,
+      "change": -154.71,
       "previous_close": 49148.59,
-      "quote_time": "2026-12-11 14:59:59",
+      "quote_time": "2026-12-11 16:40:01",
       "stale": false
     },
     {
@@ -55,11 +55,11 @@
       "name": "欧洲股票 ETF",
       "region": "欧洲（美股代理）",
       "kind": "ETF proxy",
-      "close": 84.23,
-      "pct": 0.07,
-      "change": 0.06,
+      "close": 84.14,
+      "pct": -0.04,
+      "change": -0.03,
       "previous_close": 84.17,
-      "quote_time": "2026-12-11 14:59:53",
+      "quote_time": "2026-12-11 16:08:00",
       "stale": false
     },
     {
@@ -82,11 +82,11 @@
       "region": "中国离岸",
       "kind": "future",
       "role": "scored",
-      "close": 12717.7,
-      "pct": 0.4795765189223422,
-      "change": 60.70000000000073,
+      "close": 12709.8,
+      "pct": 0.4171604645650584,
+      "change": 52.79999999999927,
       "previous_close": 12657.0,
-      "quote_time": "2026-12-12 04:00:24",
+      "quote_time": "2026-12-12 05:14:32",
       "stale": false
     },
     {
@@ -95,11 +95,11 @@
       "region": "中国离岸",
       "kind": "fx",
       "role": "scored",
-      "close": 6.6854,
-      "pct": 0.034415166614287784,
-      "change": 0.0022999999999999687,
+      "close": 6.684,
+      "pct": 0.013466804327344484,
+      "change": 0.000900000000000567,
       "previous_close": 6.6831,
-      "quote_time": "2026-12-12 04:00:23",
+      "quote_time": "2026-12-12 05:59:59",
       "stale": false
     },
     {
@@ -108,11 +108,11 @@
       "region": "全球",
       "kind": "index",
       "role": "scored",
-      "close": 105.5038,
-      "pct": -0.17088614781367584,
-      "change": -0.18059999999999832,
+      "close": 105.4948,
+      "pct": -0.17940206880107112,
+      "change": -0.18959999999999866,
       "previous_close": 105.6844,
-      "quote_time": "2026-12-12 04:00:20",
+      "quote_time": "2026-12-12 06:20:40",
       "stale": false
     },
     {
@@ -121,11 +121,11 @@
       "region": "全球商品",
       "kind": "future",
       "role": "context",
-      "close": 3744.608,
-      "pct": -0.03182230765124139,
-      "change": -1.1920000000000073,
+      "close": 3754.467,
+      "pct": 0.2313791446419966,
+      "change": 8.666999999999916,
       "previous_close": 3745.8,
-      "quote_time": "2026-12-12 04:00:16",
+      "quote_time": "2026-12-12 05:59:55",
       "stale": false
     },
     {
@@ -134,11 +134,11 @@
       "region": "全球商品",
       "kind": "future",
       "role": "context",
-      "close": 76.945,
-      "pct": -6.061530948602134,
-      "change": -4.965000000000003,
+      "close": 76.823,
+      "pct": -6.2104749114882285,
+      "change": -5.087000000000003,
       "previous_close": 81.91,
-      "quote_time": "2026-12-12 04:00:28",
+      "quote_time": "2026-12-12 05:59:58",
       "stale": false
     }
   ],
