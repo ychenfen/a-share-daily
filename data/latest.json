@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13 00:46",
+  "generated_at": "2026-12-13 02:49",
   "status": {
     "schema_version": 1,
-    "checked_at": "2026-12-13 00:46",
-    "slot": "open",
-    "slot_label": "开盘脉搏",
+    "checked_at": "2026-12-13 02:49",
+    "slot": "midday",
+    "slot_label": "午间脉搏",
     "target_date": "2026-12-13",
     "market_data_date": "2026-12-11",
     "market_state": "non_trading",
@@ -15,7 +15,7 @@
   },
   "global": {
     "schema_version": 1,
-    "generated_at": "2026-12-13 00:46",
+    "generated_at": "2026-12-13 02:49",
     "markets": [
       {
         "code": "SPX",
@@ -195,7 +195,7 @@
   },
   "analysis": {
     "schema_version": 1,
-    "generated_at": "2026-12-13 00:46",
+    "generated_at": "2026-12-13 02:49",
     "score": -5,
     "stance": "谨慎防守",
     "color": "#3b9b68",
@@ -252,7 +252,7 @@
       },
       {
         "label": "新闻语气",
-        "value": "正向词 1 / 风险词 2",
+        "value": "正向词 0 / 风险词 1",
         "contribution": -2,
         "note": "标题关键词只做低权重提示，不代替事实核验"
       }
@@ -261,8 +261,8 @@
       "降低追涨优先级，重点观察 VIX、长端利率和跌停扩散是否继续恶化。"
     ],
     "news_tone": {
-      "positive_hits": 1,
-      "negative_hits": 2,
+      "positive_hits": 0,
+      "negative_hits": 1,
       "score": -2
     },
     "news": [
@@ -271,12 +271,6 @@
         "source": "TradingView",
         "published": "Sat, 12 Dec 2026 00:52:25 GMT",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45ZHkxVW55N3Fld2I2TzhQX3VmRldtWWppTWR0R3JtUlBzY2I1RV9INW5TTHFSTWVrblVfUVIxRnJiNEZjaHVYaGFTMExqLWpEcTNLdW1DRGRtZEdTMlJMSG1qcU9lclJ2NlVV?oc=5"
-      },
-      {
-        "title": "全球市场惊现大反转！美股反攻、黄金自低位反弹近100美元，国际油价暴跌逾7%，发生了什么？",
-        "source": "FX168财经",
-        "published": "Fri, 11 Dec 2026 17:05:44 GMT",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTkc3UDRnbWZFWldOV3pzRFF4M0xCTVoxVXo1WEFuVWdxelZPZ2x3aVlQb1R4a1dDMzBvY1dvU3FkUGRWdjd5MlRjS2tVZmpEV0gzTVhsZHBldWdsbDVQSWRUeVJOOXdhMFRhQUlJdGVmZ2RacHgzYzRXd2d1aFVxTmxPbUI?oc=5"
       },
       {
         "title": "美联储一动作，全球都跑去换美元",
@@ -327,46 +321,6 @@
         ]
       },
       {
-        "key": "currency",
-        "label": "美元与人民币",
-        "headline_count": 2,
-        "macro_path": "美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好",
-        "a_share_lens": "外资敏感权重、航空造纸、出口链与离岸中国资产",
-        "watch": [
-          {
-            "code": "DXY",
-            "label": "美元指数",
-            "value": "105.49 / -0.18%",
-            "state": "fresh"
-          },
-          {
-            "code": "USDCNH",
-            "label": "USD/CNH",
-            "value": "6.6840 / +0.01%",
-            "state": "fresh"
-          },
-          {
-            "code": "A50",
-            "label": "富时A50",
-            "value": "12,709.80 / +0.42%",
-            "state": "fresh"
-          }
-        ],
-        "invalidation": "失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。",
-        "headlines": [
-          {
-            "title": "全球市场惊现大反转！美股反攻、黄金自低位反弹近100美元，国际油价暴跌逾7%，发生了什么？",
-            "source": "FX168财经",
-            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTkc3UDRnbWZFWldOV3pzRFF4M0xCTVoxVXo1WEFuVWdxelZPZ2x3aVlQb1R4a1dDMzBvY1dvU3FkUGRWdjd5MlRjS2tVZmpEV0gzTVhsZHBldWdsbDVQSWRUeVJOOXdhMFRhQUlJdGVmZ2RacHgzYzRXd2d1aFVxTmxPbUI?oc=5"
-          },
-          {
-            "title": "美联储一动作，全球都跑去换美元",
-            "source": "阿波罗新闻网",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jOVh4Z3Vmd1VBM3V1aUVldld1SE1na01QOC11UGIzbElaUEFuc2hKQ2RaVnRNNTZqdzVrY0JhUjFDSGQzTk9wMUhtUklGYUpoSGEwelpSeDZsd0VMX1E?oc=5"
-          }
-        ]
-      },
-      {
         "key": "technology",
         "label": "科技与产业",
         "headline_count": 1,
@@ -402,37 +356,37 @@
         ]
       },
       {
-        "key": "commodities",
-        "label": "商品与成本",
+        "key": "currency",
+        "label": "美元与人民币",
         "headline_count": 1,
-        "macro_path": "商品价格 → 输入成本与通胀预期 → 企业利润分配",
-        "a_share_lens": "能源、化工、有色、航空运输与中下游成本敏感行业",
+        "macro_path": "美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好",
+        "a_share_lens": "外资敏感权重、航空造纸、出口链与离岸中国资产",
         "watch": [
           {
-            "code": "WTI",
-            "label": "原油",
-            "value": "76.82 / -6.21%",
+            "code": "DXY",
+            "label": "美元指数",
+            "value": "105.49 / -0.18%",
             "state": "fresh"
           },
           {
-            "code": "GOLD",
-            "label": "黄金",
-            "value": "3,754.47 / +0.23%",
+            "code": "USDCNH",
+            "label": "USD/CNH",
+            "value": "6.6840 / +0.01%",
             "state": "fresh"
           },
           {
-            "code": "US10Y",
-            "label": "美债10Y",
-            "value": "4.94%",
-            "state": "stale"
+            "code": "A50",
+            "label": "富时A50",
+            "value": "12,709.80 / +0.42%",
+            "state": "fresh"
           }
         ],
-        "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
+        "invalidation": "失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。",
         "headlines": [
           {
-            "title": "全球市场惊现大反转！美股反攻、黄金自低位反弹近100美元，国际油价暴跌逾7%，发生了什么？",
-            "source": "FX168财经",
-            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTkc3UDRnbWZFWldOV3pzRFF4M0xCTVoxVXo1WEFuVWdxelZPZ2x3aVlQb1R4a1dDMzBvY1dvU3FkUGRWdjd5MlRjS2tVZmpEV0gzTVhsZHBldWdsbDVQSWRUeVJOOXdhMFRhQUlJdGVmZ2RacHgzYzRXd2d1aFVxTmxPbUI?oc=5"
+            "title": "美联储一动作，全球都跑去换美元",
+            "source": "阿波罗新闻网",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jOVh4Z3Vmd1VBM3V1aUVldld1SE1na01QOC11UGIzbElaUEFuc2hKQ2RaVnRNNTZqdzVrY0JhUjFDSGQzTk9wMUhtUklGYUpoSGEwelpSeDZsd0VMX1E?oc=5"
           }
         ]
       }
@@ -442,11 +396,11 @@
   },
   "scorecard": {
     "schema_version": 1,
-    "generated_at": "2026-12-13 00:46",
+    "generated_at": "2026-12-13 02:49",
     "method": "真实运行信号的前向检验；不使用回填的全球与新闻数据伪造历史成绩。",
     "status": "ready",
     "minimum_samples": 20,
-    "signal_count": 416,
+    "signal_count": 417,
     "matured_1d": 408,
     "directional_1d": 359,
     "hit_rate_1d": 46.0,
@@ -483,14 +437,39 @@
       }
     ],
     "current": {
-      "captured_at": "2026-12-13 00:46",
-      "slot": "open",
+      "captured_at": "2026-12-13 02:49",
+      "slot": "midday",
       "score": "-5",
       "stance": "谨慎防守",
       "confidence": "中",
       "health": "markets,us10y,vix"
     },
     "recent": [
+      {
+        "captured_at": "2026-12-13 02:49",
+        "slot": "midday",
+        "signal_date": "2026-12-13",
+        "market_asof_date": "2026-12-11",
+        "score": "-5",
+        "stance": "谨慎防守",
+        "confidence": "中",
+        "sh_close": "3625.59",
+        "sh_pct": "-0.74",
+        "global_avg": "0.2527",
+        "a50_pct": "0.4171604645650584",
+        "usdcnh": "6.684",
+        "usdcnh_pct": "0.013466804327344484",
+        "dxy": "105.4948",
+        "dxy_pct": "-0.17940206880107112",
+        "vix": "15.44",
+        "us10y": "4.94",
+        "health": "markets,us10y,vix",
+        "return_1d": null,
+        "return_3d": null,
+        "return_5d": null,
+        "direction": -1,
+        "hit_1d": null
+      },
       {
         "captured_at": "2026-12-13 00:46",
         "slot": "open",
@@ -962,31 +941,6 @@
         "health": "markets,us10y,vix",
         "return_1d": 0.92,
         "return_3d": null,
-        "return_5d": null,
-        "direction": 1,
-        "hit_1d": true
-      },
-      {
-        "captured_at": "2026-12-08 22:49",
-        "slot": "midday",
-        "signal_date": "2026-12-08",
-        "market_asof_date": "2026-12-08",
-        "score": "6",
-        "stance": "谨慎偏多",
-        "confidence": "中",
-        "sh_close": "3606.37",
-        "sh_pct": "0.16",
-        "global_avg": "0.5694",
-        "a50_pct": "-0.18405394684649634",
-        "usdcnh": "6.677",
-        "usdcnh_pct": "0.14098026276321285",
-        "dxy": "104.815",
-        "dxy_pct": "0.1589126286327458",
-        "vix": "15.44",
-        "us10y": "4.94",
-        "health": "markets,us10y,vix",
-        "return_1d": 0.16,
-        "return_3d": 0.960174,
         "return_5d": null,
         "direction": 1,
         "hit_1d": true
