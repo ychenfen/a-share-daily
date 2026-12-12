@@ -19,7 +19,7 @@
 <a href="https://ychenfen.github.io/a-share-daily/"><img alt="A-Share Pulse 市场天气台" src="assets/social-preview.png"></a>
 
 > [!NOTE]
-> **⚪ 休市 / 未开盘** · 目标日未开市或尚未产生行情，最近交易日 2026-12-11 · 最后检查 `2026-12-12 08:24`（北京时间）
+> **⚪ 休市 / 未开盘** · 目标日未开市或尚未产生行情，最近交易日 2026-12-11 · 最后检查 `2026-12-12 13:57`（北京时间）
 
 [🌐 在线大屏](https://ychenfen.github.io/a-share-daily/) · [一键生成自己的版本](https://github.com/ychenfen/a-share-daily/generate) · [最新 JSON](data/latest.json) · [运行状态](data/status.json) · [完整历史](data/) · [数据字典](docs/DATA_SCHEMA.md) · [自动任务](https://github.com/ychenfen/a-share-daily/actions) · [讨论区](https://github.com/ychenfen/a-share-daily/discussions) · [路线图](ROADMAP.md) · [参与贡献](CONTRIBUTING.md)
 
@@ -86,7 +86,7 @@
 | 美元与人民币 | USD/CNH 6.6840 (+0.01%) / DXY 105.49 (-0.18%) | +0.7 | 美元走弱与人民币走强通常缓解外部流动性压力 |
 | 波动压力 | VIX 15.44 | +0.0 | VIX 越高，全球避险需求通常越强 |
 | 利率压力 | 美债 10Y 4.94% | -5.0 | 长端利率偏高时压制高估值资产 |
-| 新闻语气 | 正向词 2 / 风险词 8 | -8.0 | 标题关键词只做低权重提示，不代替事实核验 |
+| 新闻语气 | 正向词 2 / 风险词 6 | -8.0 | 标题关键词只做低权重提示，不代替事实核验 |
 
 ### 事件传导链
 
@@ -94,11 +94,12 @@
 
 | 事件线索 | 宏观传导 | A 股映射 | 观察指标 | 失效条件 |
 | --- | --- | --- | --- | --- |
-| 央行与利率（6 条） | 政策利率预期 → 美债收益率与美元 → 全球流动性 | 高估值成长、券商、地产与人民币敏感资产 | 美债10Y 4.94%（最近有效值） / 美元指数 105.49 / -0.18%（最新） / USD/CNH 6.6840 / +0.01%（最新） | 失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。 |
-| 美元与人民币（3 条） | 美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好 | 外资敏感权重、航空造纸、出口链与离岸中国资产 | 美元指数 105.49 / -0.18%（最新） / USD/CNH 6.6840 / +0.01%（最新） / 富时A50 12,709.80 / +0.42%（最新） | 失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。 |
+| 央行与利率（4 条） | 政策利率预期 → 美债收益率与美元 → 全球流动性 | 高估值成长、券商、地产与人民币敏感资产 | 美债10Y 4.94%（最近有效值） / 美元指数 105.49 / -0.18%（最新） / USD/CNH 6.6840 / +0.01%（最新） | 失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。 |
+| 美元与人民币（4 条） | 美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好 | 外资敏感权重、航空造纸、出口链与离岸中国资产 | 美元指数 105.49 / -0.18%（最新） / USD/CNH 6.6840 / +0.01%（最新） / 富时A50 12,709.80 / +0.42%（最新） | 失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。 |
+| 商品与成本（2 条） | 商品价格 → 输入成本与通胀预期 → 企业利润分配 | 能源、化工、有色、航空运输与中下游成本敏感行业 | 原油 76.82 / -6.21%（最新） / 黄金 3,754.47 / +0.23%（最新） / 美债10Y 4.94%（最近有效值） | 失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。 |
 | 通胀与就业（1 条） | 通胀与就业数据 → 降息路径与实际利率 → 估值折现率 | 成长估值、可选消费、资源品与利率敏感板块 | 美债10Y 4.94%（最近有效值） / 美元指数 105.49 / -0.18%（最新） / 纳斯达克 23,587.96 / +1.09%（最新） | 失效条件：若实际利率与美元反向运行，单条数据不应直接外推为持续风格切换。 |
+| 地缘与贸易（1 条） | 地缘风险 → 油金与波动率 → 通胀预期和风险偏好 | 黄金、能源、军工、航运与出口链风险敞口 | VIX 15.44（最近有效值） / 黄金 3,754.47 / +0.23%（最新） / 原油 76.82 / -6.21%（最新） | 失效条件：若 VIX、黄金和原油没有共振，事件尚未形成可交易的跨资产冲击。 |
 | 科技与产业（1 条） | 科技盈利与估值 → 全球成长风格 → 风险偏好扩散 | 半导体、算力、通信与其他高估值成长方向 | 纳斯达克 23,587.96 / +1.09%（最新） / 富时A50 12,709.80 / +0.42%（最新） / 美债10Y 4.94%（最近有效值） | 失效条件：若纳指走弱、A50 不确认或长端利率继续上行，主题热度不等于趋势。 |
-| 商品与成本（1 条） | 商品价格 → 输入成本与通胀预期 → 企业利润分配 | 能源、化工、有色、航空运输与中下游成本敏感行业 | 原油 76.82 / -6.21%（最新） / 黄金 3,754.47 / +0.23%（最新） / 美债10Y 4.94%（最近有效值） | 失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。 |
 
 ### 研究观察
 
@@ -106,12 +107,12 @@
 
 ### 新闻雷达
 
-- [特朗普炮轰升级：美股暴跌都怪美联储 沃什不愿与理事会对着干](https://news.google.com/rss/articles/CBMiSEFVX3lxTFB0dDB5U2JJQTNsbktSU3NOZzU1a2lPcW9NUTJ5eXpfLV9mWHBKMEhYOGRTenN1bEZTWEN5d1RIRTFwYzJ1U014MQ?oc=5) · 财联社
 - [全球股票基金再度“失血”！美股基金单周净流出逾200亿美元，AI担忧与加息预期施压_滚动新闻](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xNVoxYnlpZlNHN2R3d0pCTHBzS3Y0TzlfbDg3RUoyNWlHNGtReXBMMFphQnd1WUR5bkpXOU1sSlFhRnJPNldZYkhvRTRqS3BaOWdHNG51UVVzYXZsNWIyNm8zUDQ?oc=5) · 证券之星
+- [本周宏观热点回顾：美联储鹰派加息、美元七连涨，AI融资风险升温，油价回吐地缘溢价](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2Zk5iVzNha0FWYlVQczB4dlFRRHJYajdVQXEyaUtWUXhSNzExbE1PbHFMZG5xTnN1MU03VTNiZGFROE4tREk0NXNHajlYWTJmdDVpQmN3?oc=5) · BlockBeats
 - [全球市场惊现大反转！美股反攻、黄金自低位反弹近100美元，国际油价暴跌逾7%，发生了什么？](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTkc3UDRnbWZFWldOV3pzRFF4M0xCTVoxVXo1WEFuVWdxelZPZ2x3aVlQb1R4a1dDMzBvY1dvU3FkUGRWdjd5MlRjS2tVZmpEV0gzTVhsZHBldWdsbDVQSWRUeVJOOXdhMFRhQUlJdGVmZ2RacHgzYzRXd2d1aFVxTmxPbUI?oc=5) · FX168财经
-- [特朗普把美股暴跌归咎美联储 沃什拒绝低头](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KLUd6VzY1MnNZTVBlUDdlX1BYSDFaQkhIR0pwM0hra3cxbk4xdGh0amFzMmxjdDd6QnJPT21NS29CSXNVU1NoQnVMVXRBMl9ma3ZHZmI0aDBKNlBZWTRyZg?oc=5) · 同花顺财经
 - [美联储2026年收官决议领衔“超级周”：加息几无悬念，2027点阵图、CPI与AI财报共同检验美股脆弱反弹](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTlJLekVydm5lQ3ZmUktOWWRpcDVUYWgyUnloVmhVQ2lqc0Q5Q0pFSzJWYkhsRHp6ajF4RWNtRThLOVMtT21XVllISzI0MHA1cFB1MU80Q2ZMM1RjMnozV1BQMG1hRVRVUmUyR0xnTmUzVVdscnZLazJVaXZiT2ZZREtFN1N6T1k4eUVVaENyYjJUT2ZNR29fT250VEFVWFNVMjlz?oc=5) · 富途牛牛
-- [美联储鹰派加息遇上AI抛售恐慌，美元剑指七周连涨! 奔向特朗普2024年胜选以来最长周线涨势_滚动新闻_财经](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IRHdET1BtS0pFMGxfbkVvSGVXSGRtTjA0b0Q3OUVZem4wX3NFUE9ac2NpWGxfME12M0JfdWQzTDNmbkVKRVViX0FVckRteWVidTZSZXpUb0VWeGF3NDN6VQ?oc=5) · 证券之星
+- [美联储一动作，全球都跑去换美元](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jOVh4Z3Vmd1VBM3V1aUVldld1SE1na01QOC11UGIzbElaUEFuc2hKQ2RaVnRNNTZqdzVrY0JhUjFDSGQzTk9wMUhtUklGYUpoSGEwelpSeDZsd0VMX1E?oc=5) · 阿波罗新闻网
+- [市场引发科技股抛售潮 亚股全日大幅下挫](https://news.google.com/rss/articles/CBMirAJBVV95cUxQQzI0YnNHZVFmekFkQldmbk5RbGZiRmF2MzY2N0lvVHVFX1E2cGtVdXVENkNLcG45empGaHhETFJ5U3J4N3ZaX0F1QmZBaTNqZ1lGZDhBUDJLTWhJakJTWWJ6MDhaNG9JZjRlNm54TExWbEk5WmtpM0VNVnUzVWxmTGZ3Nlh2c2lfazQ3Mmh4Rnk5Q2hseUZ4QXFhSHlpdk1UU1JqTW51VlV4aGhkbjY1RHYtclk5QU9nMmlIcVNZcTR0SlpCa2xSVmhHMm1FYU1LOWY2MDVXY2lhR0xOOGhLSHZ6R1R1YkJEbFhrcEZtbmI5ME8wdDRaOTY3N1dxSnhxMHlDcmh2NjRHSW5UMjNucGd2Y3IyeUktLVFUZXhYV0lTcGdEVlAtbkZMUHk?oc=5) · Newswav
 
 方法：透明规则评分：A股动量、市场宽度、短线情绪、外围股市、A50先行、美元与人民币、VIX、美债10Y和新闻标题低权重语气；黄金与原油只作背景，事件传导链不直接计分。
 
