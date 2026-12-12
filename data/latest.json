@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12 19:50",
+  "generated_at": "2026-12-13 00:46",
   "status": {
     "schema_version": 1,
-    "checked_at": "2026-12-12 19:50",
-    "slot": "overnight",
-    "slot_label": "外围收盘",
-    "target_date": "2026-12-12",
+    "checked_at": "2026-12-13 00:46",
+    "slot": "open",
+    "slot_label": "开盘脉搏",
+    "target_date": "2026-12-13",
     "market_data_date": "2026-12-11",
     "market_state": "non_trading",
     "pulse_updated": false,
@@ -15,7 +15,7 @@
   },
   "global": {
     "schema_version": 1,
-    "generated_at": "2026-12-12 19:50",
+    "generated_at": "2026-12-13 00:46",
     "markets": [
       {
         "code": "SPX",
@@ -195,12 +195,12 @@
   },
   "analysis": {
     "schema_version": 1,
-    "generated_at": "2026-12-12 19:50",
-    "score": -3,
-    "stance": "中性等待",
-    "color": "#8c959f",
+    "generated_at": "2026-12-13 00:46",
+    "score": -5,
+    "stance": "谨慎防守",
+    "color": "#3b9b68",
     "confidence": "中",
-    "summary": "多空线索接近平衡，等待价格、宽度或宏观压力出现更清晰方向。",
+    "summary": "外部或内部风险信号偏多，短期更适合提高验证门槛。",
     "signals": [
       {
         "label": "A股动量",
@@ -252,20 +252,26 @@
       },
       {
         "label": "新闻语气",
-        "value": "正向词 1 / 风险词 1",
-        "contribution": 0,
+        "value": "正向词 1 / 风险词 2",
+        "contribution": -2,
         "note": "标题关键词只做低权重提示，不代替事实核验"
       }
     ],
     "advice": [
-      "减少方向性预判，优先记录关键阈值被突破后的跟随信号。"
+      "降低追涨优先级，重点观察 VIX、长端利率和跌停扩散是否继续恶化。"
     ],
     "news_tone": {
       "positive_hits": 1,
-      "negative_hits": 1,
-      "score": 0
+      "negative_hits": 2,
+      "score": -2
     },
     "news": [
+      {
+        "title": "隔夜美股全复盘(6.22)| 三大股指集体收跌，芯片股走弱，特斯拉跌逾5%；美联储主席鲍威尔强调将继续加息但幅度更温和，期货市场对7月美联储加息25个基点的押注升至80%后重回72%",
+        "source": "TradingView",
+        "published": "Sat, 12 Dec 2026 00:52:25 GMT",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45ZHkxVW55N3Fld2I2TzhQX3VmRldtWWppTWR0R3JtUlBzY2I1RV9INW5TTHFSTWVrblVfUVIxRnJiNEZjaHVYaGFTMExqLWpEcTNLdW1DRGRtZEdTMlJMSG1qcU9lclJ2NlVV?oc=5"
+      },
       {
         "title": "全球市场惊现大反转！美股反攻、黄金自低位反弹近100美元，国际油价暴跌逾7%，发生了什么？",
         "source": "FX168财经",
@@ -280,6 +286,46 @@
       }
     ],
     "events": [
+      {
+        "key": "central_bank",
+        "label": "央行与利率",
+        "headline_count": 2,
+        "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
+        "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
+        "watch": [
+          {
+            "code": "US10Y",
+            "label": "美债10Y",
+            "value": "4.94%",
+            "state": "stale"
+          },
+          {
+            "code": "DXY",
+            "label": "美元指数",
+            "value": "105.49 / -0.18%",
+            "state": "fresh"
+          },
+          {
+            "code": "USDCNH",
+            "label": "USD/CNH",
+            "value": "6.6840 / +0.01%",
+            "state": "fresh"
+          }
+        ],
+        "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
+        "headlines": [
+          {
+            "title": "隔夜美股全复盘(6.22)| 三大股指集体收跌，芯片股走弱，特斯拉跌逾5%；美联储主席鲍威尔强调将继续加息但幅度更温和，期货市场对7月美联储加息25个基点的押注升至80%后重回72%",
+            "source": "TradingView",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45ZHkxVW55N3Fld2I2TzhQX3VmRldtWWppTWR0R3JtUlBzY2I1RV9INW5TTHFSTWVrblVfUVIxRnJiNEZjaHVYaGFTMExqLWpEcTNLdW1DRGRtZEdTMlJMSG1qcU9lclJ2NlVV?oc=5"
+          },
+          {
+            "title": "美联储一动作，全球都跑去换美元",
+            "source": "阿波罗新闻网",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jOVh4Z3Vmd1VBM3V1aUVldld1SE1na01QOC11UGIzbElaUEFuc2hKQ2RaVnRNNTZqdzVrY0JhUjFDSGQzTk9wMUhtUklGYUpoSGEwelpSeDZsd0VMX1E?oc=5"
+          }
+        ]
+      },
       {
         "key": "currency",
         "label": "美元与人民币",
@@ -321,37 +367,37 @@
         ]
       },
       {
-        "key": "central_bank",
-        "label": "央行与利率",
+        "key": "technology",
+        "label": "科技与产业",
         "headline_count": 1,
-        "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
-        "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
+        "macro_path": "科技盈利与估值 → 全球成长风格 → 风险偏好扩散",
+        "a_share_lens": "半导体、算力、通信与其他高估值成长方向",
         "watch": [
+          {
+            "code": "NDX",
+            "label": "纳斯达克",
+            "value": "23,587.96 / +1.09%",
+            "state": "fresh"
+          },
+          {
+            "code": "A50",
+            "label": "富时A50",
+            "value": "12,709.80 / +0.42%",
+            "state": "fresh"
+          },
           {
             "code": "US10Y",
             "label": "美债10Y",
             "value": "4.94%",
             "state": "stale"
-          },
-          {
-            "code": "DXY",
-            "label": "美元指数",
-            "value": "105.49 / -0.18%",
-            "state": "fresh"
-          },
-          {
-            "code": "USDCNH",
-            "label": "USD/CNH",
-            "value": "6.6840 / +0.01%",
-            "state": "fresh"
           }
         ],
-        "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
+        "invalidation": "失效条件：若纳指走弱、A50 不确认或长端利率继续上行，主题热度不等于趋势。",
         "headlines": [
           {
-            "title": "美联储一动作，全球都跑去换美元",
-            "source": "阿波罗新闻网",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jOVh4Z3Vmd1VBM3V1aUVldld1SE1na01QOC11UGIzbElaUEFuc2hKQ2RaVnRNNTZqdzVrY0JhUjFDSGQzTk9wMUhtUklGYUpoSGEwelpSeDZsd0VMX1E?oc=5"
+            "title": "隔夜美股全复盘(6.22)| 三大股指集体收跌，芯片股走弱，特斯拉跌逾5%；美联储主席鲍威尔强调将继续加息但幅度更温和，期货市场对7月美联储加息25个基点的押注升至80%后重回72%",
+            "source": "TradingView",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45ZHkxVW55N3Fld2I2TzhQX3VmRldtWWppTWR0R3JtUlBzY2I1RV9INW5TTHFSTWVrblVfUVIxRnJiNEZjaHVYaGFTMExqLWpEcTNLdW1DRGRtZEdTMlJMSG1qcU9lclJ2NlVV?oc=5"
           }
         ]
       },
@@ -396,11 +442,11 @@
   },
   "scorecard": {
     "schema_version": 1,
-    "generated_at": "2026-12-12 19:50",
+    "generated_at": "2026-12-13 00:46",
     "method": "真实运行信号的前向检验；不使用回填的全球与新闻数据伪造历史成绩。",
     "status": "ready",
     "minimum_samples": 20,
-    "signal_count": 415,
+    "signal_count": 416,
     "matured_1d": 408,
     "directional_1d": 359,
     "hit_rate_1d": 46.0,
@@ -437,14 +483,39 @@
       }
     ],
     "current": {
-      "captured_at": "2026-12-12 19:50",
-      "slot": "overnight",
-      "score": "-3",
-      "stance": "中性等待",
+      "captured_at": "2026-12-13 00:46",
+      "slot": "open",
+      "score": "-5",
+      "stance": "谨慎防守",
       "confidence": "中",
       "health": "markets,us10y,vix"
     },
     "recent": [
+      {
+        "captured_at": "2026-12-13 00:46",
+        "slot": "open",
+        "signal_date": "2026-12-13",
+        "market_asof_date": "2026-12-11",
+        "score": "-5",
+        "stance": "谨慎防守",
+        "confidence": "中",
+        "sh_close": "3625.59",
+        "sh_pct": "-0.74",
+        "global_avg": "0.2527",
+        "a50_pct": "0.4171604645650584",
+        "usdcnh": "6.684",
+        "usdcnh_pct": "0.013466804327344484",
+        "dxy": "105.4948",
+        "dxy_pct": "-0.17940206880107112",
+        "vix": "15.44",
+        "us10y": "4.94",
+        "health": "markets,us10y,vix",
+        "return_1d": null,
+        "return_3d": null,
+        "return_5d": null,
+        "direction": -1,
+        "hit_1d": null
+      },
       {
         "captured_at": "2026-12-12 19:50",
         "slot": "overnight",
@@ -919,31 +990,6 @@
         "return_5d": null,
         "direction": 1,
         "hit_1d": true
-      },
-      {
-        "captured_at": "2026-12-08 21:01",
-        "slot": "open",
-        "signal_date": "2026-12-08",
-        "market_asof_date": "2026-12-08",
-        "score": "2",
-        "stance": "中性等待",
-        "confidence": "中",
-        "sh_close": "3606.37",
-        "sh_pct": "0.16",
-        "global_avg": "-0.0323",
-        "a50_pct": "-0.11455771519238711",
-        "usdcnh": "6.6752",
-        "usdcnh_pct": "0.1139840422340832",
-        "dxy": "104.8684",
-        "dxy_pct": "0.20994049615521426",
-        "vix": "15.44",
-        "us10y": "4.94",
-        "health": "markets,us10y,vix",
-        "return_1d": 0.16,
-        "return_3d": 0.960174,
-        "return_5d": null,
-        "direction": 0,
-        "hit_1d": null
       }
     ],
     "disclaimer": "样本量不足时不展示结论；历史表现不代表未来收益。"
