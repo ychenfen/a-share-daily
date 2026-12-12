@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13 02:49",
-  "score": -5,
+  "generated_at": "2026-12-13 07:01",
+  "score": -7,
   "stance": "谨慎防守",
   "color": "#3b9b68",
   "confidence": "中",
@@ -57,8 +57,8 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 0 / 风险词 1",
-      "contribution": -2,
+      "value": "正向词 0 / 风险词 2",
+      "contribution": -4,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
@@ -67,10 +67,22 @@
   ],
   "news_tone": {
     "positive_hits": 0,
-    "negative_hits": 1,
-    "score": -2
+    "negative_hits": 2,
+    "score": -4
   },
   "news": [
+    {
+      "title": "美股科技股走强，中国资产大涨",
+      "source": "东方财富网",
+      "published": "Sat, 12 Dec 2026 00:16:14 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hZnpCeW5iZGZSNmVQOG5NOEh5elRrYmNLYXBZQmU3ZmEwMVBRcDMzTUMweFhDNU1STy1lVzJaVWN0TDduVGN3R3NmZmt3YXlQclZYQkstS3lDejc5bUxIalNuMDExdw?oc=5"
+    },
+    {
+      "title": "港股周报| 加息落地！科指逆势涨2.6%重返3500点；港交所拟将每日交易时间延长至15.5小时；MiniMax获北水抢筹周涨46% 港美股资讯",
+      "source": "华盛通",
+      "published": "Sat, 12 Dec 2026 08:23:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DR2FSajVOc1NEOExaSHRFcEgyRlBfSk1SX3p5S3pNQS1ka2NCRVd5UFNGQ0REVlJCMERyU2ZILURlYmNLUVh1a0J6YVZJaHltaExNa1dWNXhGeWFCNmFKWk5n?oc=5"
+    },
     {
       "title": "隔夜美股全复盘(6.22)| 三大股指集体收跌，芯片股走弱，特斯拉跌逾5%；美联储主席鲍威尔强调将继续加息但幅度更温和，期货市场对7月美联储加息25个基点的押注升至80%后重回72%",
       "source": "TradingView",
@@ -88,7 +100,7 @@
     {
       "key": "central_bank",
       "label": "央行与利率",
-      "headline_count": 2,
+      "headline_count": 3,
       "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
       "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
       "watch": [
@@ -114,21 +126,21 @@
       "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
       "headlines": [
         {
+          "title": "港股周报| 加息落地！科指逆势涨2.6%重返3500点；港交所拟将每日交易时间延长至15.5小时；MiniMax获北水抢筹周涨46% 港美股资讯",
+          "source": "华盛通",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DR2FSajVOc1NEOExaSHRFcEgyRlBfSk1SX3p5S3pNQS1ka2NCRVd5UFNGQ0REVlJCMERyU2ZILURlYmNLUVh1a0J6YVZJaHltaExNa1dWNXhGeWFCNmFKWk5n?oc=5"
+        },
+        {
           "title": "隔夜美股全复盘(6.22)| 三大股指集体收跌，芯片股走弱，特斯拉跌逾5%；美联储主席鲍威尔强调将继续加息但幅度更温和，期货市场对7月美联储加息25个基点的押注升至80%后重回72%",
           "source": "TradingView",
           "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45ZHkxVW55N3Fld2I2TzhQX3VmRldtWWppTWR0R3JtUlBzY2I1RV9INW5TTHFSTWVrblVfUVIxRnJiNEZjaHVYaGFTMExqLWpEcTNLdW1DRGRtZEdTMlJMSG1qcU9lclJ2NlVV?oc=5"
-        },
-        {
-          "title": "美联储一动作，全球都跑去换美元",
-          "source": "阿波罗新闻网",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jOVh4Z3Vmd1VBM3V1aUVldld1SE1na01QOC11UGIzbElaUEFuc2hKQ2RaVnRNNTZqdzVrY0JhUjFDSGQzTk9wMUhtUklGYUpoSGEwelpSeDZsd0VMX1E?oc=5"
         }
       ]
     },
     {
       "key": "technology",
       "label": "科技与产业",
-      "headline_count": 1,
+      "headline_count": 2,
       "macro_path": "科技盈利与估值 → 全球成长风格 → 风险偏好扩散",
       "a_share_lens": "半导体、算力、通信与其他高估值成长方向",
       "watch": [
@@ -153,6 +165,11 @@
       ],
       "invalidation": "失效条件：若纳指走弱、A50 不确认或长端利率继续上行，主题热度不等于趋势。",
       "headlines": [
+        {
+          "title": "美股科技股走强，中国资产大涨",
+          "source": "东方财富网",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hZnpCeW5iZGZSNmVQOG5NOEh5elRrYmNLYXBZQmU3ZmEwMVBRcDMzTUMweFhDNU1STy1lVzJaVWN0TDduVGN3R3NmZmt3YXlQclZYQkstS3lDejc5bUxIalNuMDExdw?oc=5"
+        },
         {
           "title": "隔夜美股全复盘(6.22)| 三大股指集体收跌，芯片股走弱，特斯拉跌逾5%；美联储主席鲍威尔强调将继续加息但幅度更温和，期货市场对7月美联储加息25个基点的押注升至80%后重回72%",
           "source": "TradingView",

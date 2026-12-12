@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13 02:49",
+  "generated_at": "2026-12-13 07:01",
   "status": {
     "schema_version": 1,
-    "checked_at": "2026-12-13 02:49",
-    "slot": "midday",
-    "slot_label": "午间脉搏",
+    "checked_at": "2026-12-13 07:01",
+    "slot": "close",
+    "slot_label": "收盘快照",
     "target_date": "2026-12-13",
     "market_data_date": "2026-12-11",
     "market_state": "non_trading",
@@ -15,7 +15,7 @@
   },
   "global": {
     "schema_version": 1,
-    "generated_at": "2026-12-13 02:49",
+    "generated_at": "2026-12-13 07:01",
     "markets": [
       {
         "code": "SPX",
@@ -195,8 +195,8 @@
   },
   "analysis": {
     "schema_version": 1,
-    "generated_at": "2026-12-13 02:49",
-    "score": -5,
+    "generated_at": "2026-12-13 07:01",
+    "score": -7,
     "stance": "谨慎防守",
     "color": "#3b9b68",
     "confidence": "中",
@@ -252,8 +252,8 @@
       },
       {
         "label": "新闻语气",
-        "value": "正向词 0 / 风险词 1",
-        "contribution": -2,
+        "value": "正向词 0 / 风险词 2",
+        "contribution": -4,
         "note": "标题关键词只做低权重提示，不代替事实核验"
       }
     ],
@@ -262,10 +262,22 @@
     ],
     "news_tone": {
       "positive_hits": 0,
-      "negative_hits": 1,
-      "score": -2
+      "negative_hits": 2,
+      "score": -4
     },
     "news": [
+      {
+        "title": "美股科技股走强，中国资产大涨",
+        "source": "东方财富网",
+        "published": "Sat, 12 Dec 2026 00:16:14 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hZnpCeW5iZGZSNmVQOG5NOEh5elRrYmNLYXBZQmU3ZmEwMVBRcDMzTUMweFhDNU1STy1lVzJaVWN0TDduVGN3R3NmZmt3YXlQclZYQkstS3lDejc5bUxIalNuMDExdw?oc=5"
+      },
+      {
+        "title": "港股周报| 加息落地！科指逆势涨2.6%重返3500点；港交所拟将每日交易时间延长至15.5小时；MiniMax获北水抢筹周涨46% 港美股资讯",
+        "source": "华盛通",
+        "published": "Sat, 12 Dec 2026 08:23:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DR2FSajVOc1NEOExaSHRFcEgyRlBfSk1SX3p5S3pNQS1ka2NCRVd5UFNGQ0REVlJCMERyU2ZILURlYmNLUVh1a0J6YVZJaHltaExNa1dWNXhGeWFCNmFKWk5n?oc=5"
+      },
       {
         "title": "隔夜美股全复盘(6.22)| 三大股指集体收跌，芯片股走弱，特斯拉跌逾5%；美联储主席鲍威尔强调将继续加息但幅度更温和，期货市场对7月美联储加息25个基点的押注升至80%后重回72%",
         "source": "TradingView",
@@ -283,7 +295,7 @@
       {
         "key": "central_bank",
         "label": "央行与利率",
-        "headline_count": 2,
+        "headline_count": 3,
         "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
         "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
         "watch": [
@@ -309,21 +321,21 @@
         "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
         "headlines": [
           {
+            "title": "港股周报| 加息落地！科指逆势涨2.6%重返3500点；港交所拟将每日交易时间延长至15.5小时；MiniMax获北水抢筹周涨46% 港美股资讯",
+            "source": "华盛通",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DR2FSajVOc1NEOExaSHRFcEgyRlBfSk1SX3p5S3pNQS1ka2NCRVd5UFNGQ0REVlJCMERyU2ZILURlYmNLUVh1a0J6YVZJaHltaExNa1dWNXhGeWFCNmFKWk5n?oc=5"
+          },
+          {
             "title": "隔夜美股全复盘(6.22)| 三大股指集体收跌，芯片股走弱，特斯拉跌逾5%；美联储主席鲍威尔强调将继续加息但幅度更温和，期货市场对7月美联储加息25个基点的押注升至80%后重回72%",
             "source": "TradingView",
             "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45ZHkxVW55N3Fld2I2TzhQX3VmRldtWWppTWR0R3JtUlBzY2I1RV9INW5TTHFSTWVrblVfUVIxRnJiNEZjaHVYaGFTMExqLWpEcTNLdW1DRGRtZEdTMlJMSG1qcU9lclJ2NlVV?oc=5"
-          },
-          {
-            "title": "美联储一动作，全球都跑去换美元",
-            "source": "阿波罗新闻网",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jOVh4Z3Vmd1VBM3V1aUVldld1SE1na01QOC11UGIzbElaUEFuc2hKQ2RaVnRNNTZqdzVrY0JhUjFDSGQzTk9wMUhtUklGYUpoSGEwelpSeDZsd0VMX1E?oc=5"
           }
         ]
       },
       {
         "key": "technology",
         "label": "科技与产业",
-        "headline_count": 1,
+        "headline_count": 2,
         "macro_path": "科技盈利与估值 → 全球成长风格 → 风险偏好扩散",
         "a_share_lens": "半导体、算力、通信与其他高估值成长方向",
         "watch": [
@@ -348,6 +360,11 @@
         ],
         "invalidation": "失效条件：若纳指走弱、A50 不确认或长端利率继续上行，主题热度不等于趋势。",
         "headlines": [
+          {
+            "title": "美股科技股走强，中国资产大涨",
+            "source": "东方财富网",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hZnpCeW5iZGZSNmVQOG5NOEh5elRrYmNLYXBZQmU3ZmEwMVBRcDMzTUMweFhDNU1STy1lVzJaVWN0TDduVGN3R3NmZmt3YXlQclZYQkstS3lDejc5bUxIalNuMDExdw?oc=5"
+          },
           {
             "title": "隔夜美股全复盘(6.22)| 三大股指集体收跌，芯片股走弱，特斯拉跌逾5%；美联储主席鲍威尔强调将继续加息但幅度更温和，期货市场对7月美联储加息25个基点的押注升至80%后重回72%",
             "source": "TradingView",
@@ -396,11 +413,11 @@
   },
   "scorecard": {
     "schema_version": 1,
-    "generated_at": "2026-12-13 02:49",
+    "generated_at": "2026-12-13 07:01",
     "method": "真实运行信号的前向检验；不使用回填的全球与新闻数据伪造历史成绩。",
     "status": "ready",
     "minimum_samples": 20,
-    "signal_count": 417,
+    "signal_count": 418,
     "matured_1d": 408,
     "directional_1d": 359,
     "hit_rate_1d": 46.0,
@@ -437,14 +454,39 @@
       }
     ],
     "current": {
-      "captured_at": "2026-12-13 02:49",
-      "slot": "midday",
-      "score": "-5",
+      "captured_at": "2026-12-13 07:01",
+      "slot": "close",
+      "score": "-7",
       "stance": "谨慎防守",
       "confidence": "中",
       "health": "markets,us10y,vix"
     },
     "recent": [
+      {
+        "captured_at": "2026-12-13 07:01",
+        "slot": "close",
+        "signal_date": "2026-12-13",
+        "market_asof_date": "2026-12-11",
+        "score": "-7",
+        "stance": "谨慎防守",
+        "confidence": "中",
+        "sh_close": "3625.59",
+        "sh_pct": "-0.74",
+        "global_avg": "0.2527",
+        "a50_pct": "0.4171604645650584",
+        "usdcnh": "6.684",
+        "usdcnh_pct": "0.013466804327344484",
+        "dxy": "105.4948",
+        "dxy_pct": "-0.17940206880107112",
+        "vix": "15.44",
+        "us10y": "4.94",
+        "health": "markets,us10y,vix",
+        "return_1d": null,
+        "return_3d": null,
+        "return_5d": null,
+        "direction": -1,
+        "hit_1d": null
+      },
       {
         "captured_at": "2026-12-13 02:49",
         "slot": "midday",
@@ -911,31 +953,6 @@
         "usdcnh_pct": "-0.010487362727906735",
         "dxy": "104.7373",
         "dxy_pct": "-0.0021004492097076444",
-        "vix": "15.44",
-        "us10y": "4.94",
-        "health": "markets,us10y,vix",
-        "return_1d": 0.92,
-        "return_3d": null,
-        "return_5d": null,
-        "direction": 1,
-        "hit_1d": true
-      },
-      {
-        "captured_at": "2026-12-09 03:28",
-        "slot": "close",
-        "signal_date": "2026-12-09",
-        "market_asof_date": "2026-12-08",
-        "score": "8",
-        "stance": "谨慎偏多",
-        "confidence": "中",
-        "sh_close": "3606.37",
-        "sh_pct": "0.16",
-        "global_avg": "0.6277",
-        "a50_pct": "-0.09099563665211363",
-        "usdcnh": "6.675",
-        "usdcnh_pct": "0.11098446217530089",
-        "dxy": "104.7255",
-        "dxy_pct": "0.07338839374018136",
         "vix": "15.44",
         "us10y": "4.94",
         "health": "markets,us10y,vix",
