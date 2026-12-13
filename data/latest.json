@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13 12:40",
+  "generated_at": "2026-12-13 17:39",
   "status": {
     "schema_version": 1,
-    "checked_at": "2026-12-13 12:40",
-    "slot": "night",
-    "slot_label": "夜间校验",
+    "checked_at": "2026-12-13 17:39",
+    "slot": "overnight",
+    "slot_label": "外围收盘",
     "target_date": "2026-12-13",
     "market_data_date": "2026-12-11",
     "market_state": "non_trading",
@@ -15,7 +15,7 @@
   },
   "global": {
     "schema_version": 1,
-    "generated_at": "2026-12-13 12:40",
+    "generated_at": "2026-12-13 17:39",
     "markets": [
       {
         "code": "SPX",
@@ -195,8 +195,8 @@
   },
   "analysis": {
     "schema_version": 1,
-    "generated_at": "2026-12-13 12:40",
-    "score": -9,
+    "generated_at": "2026-12-13 17:39",
+    "score": -7,
     "stance": "谨慎防守",
     "color": "#3b9b68",
     "confidence": "中",
@@ -252,8 +252,8 @@
       },
       {
         "label": "新闻语气",
-        "value": "正向词 0 / 风险词 3",
-        "contribution": -6,
+        "value": "正向词 1 / 风险词 3",
+        "contribution": -4,
         "note": "标题关键词只做低权重提示，不代替事实核验"
       }
     ],
@@ -261,9 +261,9 @@
       "降低追涨优先级，重点观察 VIX、长端利率和跌停扩散是否继续恶化。"
     ],
     "news_tone": {
-      "positive_hits": 0,
+      "positive_hits": 1,
       "negative_hits": 3,
-      "score": -6
+      "score": -4
     },
     "news": [
       {
@@ -279,10 +279,28 @@
         "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU0RzVEdvVm13T1VvSmxtVjNUb1lDQ3JsdlFZaEI3d1hLQVA1dzEzOF9QcWFZS2p5YmpsYl9ldUFlZzJnMHU1TkR2V0J4ZjhHanpGLV9zV0haSDRmOFJ4cHJBSExEUXp2VjJFbXJ3ZjI3TmpNOEVWSk0yZ3dYbGdMTGhHX1M5U3F6OVNtOWNtd29mb1Q2TVN1Z1pnLTVKME9CRmZsaUgwbkR4X01GcHViV2ZjUkdRanA2Y210aXdJdENaRWNyY0k0RGc4TEpPWi1odGQ1S1U1WQ?oc=5"
       },
       {
-        "title": "港股周报| 加息落地！科指逆势涨2.6%重返3500点；港交所拟将每日交易时间延长至15.5小时；MiniMax获北水抢筹周涨46% 港美股资讯",
-        "source": "华盛通",
-        "published": "Sat, 12 Dec 2026 08:23:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DR2FSajVOc1NEOExaSHRFcEgyRlBfSk1SX3p5S3pNQS1ka2NCRVd5UFNGQ0REVlJCMERyU2ZILURlYmNLUVh1a0J6YVZJaHltaExNa1dWNXhGeWFCNmFKWk5n?oc=5"
+        "title": "【美股盘前】英伟达财报点燃市场热情！存储芯片股集体上涨，英伟达上涨8%，Okta飙升19%",
+        "source": "TradingKey",
+        "published": "Sun, 13 Dec 2026 01:43:16 GMT",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOci00aV92THJ3VGVXMzA5cDFkMGJKMFF4TFRIN0lmUUo4U0UzYjR5TnFoYUZzRW0wVGdIMjBTT0FGVlNPT0dnVEJMOXBJQlFqRE9rcjVhMU5zYXU1dWRnNW9aLUw1dUVXWGdWRmY4WnlyLVh3UzVLNTdzQjBPM1RQRGpZVlYweDBpSW1lUUVGMzNyM2FUTmROM0g2ajAxSHNkcm9nTGFBTTZhV2FXLXZHZUNHM0Z3d3daMHRKZXhFN0E0cExpaS1NdmlmSTlRTEFO?oc=5"
+      },
+      {
+        "title": "“超级央行周”来袭！三大央行利率决议、美国四大重磅数据来袭，美联储明年第三次加息预期升温",
+        "source": "FX168财经",
+        "published": "Sun, 13 Dec 2026 02:40:13 GMT",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY0g2SWYtTGs4Y3NEUHk2RzF0Nk5yT2ZlUTJ0NFNmRVlVU1Y1OE4tTkkxd0ZBaUR3OE9oSkdXNVMxSzVnQzBfdS1VZ21YTlUtVlFhb0h2M0JiRGNNclkya3dvZ3ZncWlxenpaSmJTbzJDaFpkVUZqWkdBMFhKNHVna3NUUVNmUlg1RkpCRDN3WUY?oc=5"
+      },
+      {
+        "title": "黄金、白银，“过山车”！",
+        "source": "Moomoo",
+        "published": "Sun, 13 Dec 2026 05:36:06 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QTURQaUN4SnZYSmN3WHhSSTRSUlJGakVkTmxRa19mQ3VTZUNNRnpSbXdpUGJ2alZQTmdCQkZnY3NQYW1CQ3l6b0RVaE1BQ21FeHJ4MDdqZWRLdzVX?oc=5"
+      },
+      {
+        "title": "日经225 (.N225)讨论区- 股票评论- 股吧交流社区",
+        "source": "Moomoo",
+        "published": "Sun, 13 Dec 2026 04:52:30 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPNHlFYlhDSzd6TlBTeldMcGN4NEdjSDlocTB1ejlncGQ4MXRpWFZvODlSay1GTk4yOTI5YmtGOTE3eXlaM0JxSExaOHhJZWt1RkhZRHhBc1JXMHprcm1xdVhB?oc=5"
       }
     ],
     "events": [
@@ -320,9 +338,49 @@
             "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GVDJZT1Z4UzUxcEVZWW9aZjVQSi1wcy1ocXdCOXNPc3dmc0VkbExXcmoxMUMzMDREM1JRSUpFRGJMN3dURU9qRg?oc=5"
           },
           {
-            "title": "港股周报| 加息落地！科指逆势涨2.6%重返3500点；港交所拟将每日交易时间延长至15.5小时；MiniMax获北水抢筹周涨46% 港美股资讯",
-            "source": "华盛通",
-            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DR2FSajVOc1NEOExaSHRFcEgyRlBfSk1SX3p5S3pNQS1ka2NCRVd5UFNGQ0REVlJCMERyU2ZILURlYmNLUVh1a0J6YVZJaHltaExNa1dWNXhGeWFCNmFKWk5n?oc=5"
+            "title": "“超级央行周”来袭！三大央行利率决议、美国四大重磅数据来袭，美联储明年第三次加息预期升温",
+            "source": "FX168财经",
+            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY0g2SWYtTGs4Y3NEUHk2RzF0Nk5yT2ZlUTJ0NFNmRVlVU1Y1OE4tTkkxd0ZBaUR3OE9oSkdXNVMxSzVnQzBfdS1VZ21YTlUtVlFhb0h2M0JiRGNNclkya3dvZ3ZncWlxenpaSmJTbzJDaFpkVUZqWkdBMFhKNHVna3NUUVNmUlg1RkpCRDN3WUY?oc=5"
+          }
+        ]
+      },
+      {
+        "key": "technology",
+        "label": "科技与产业",
+        "headline_count": 2,
+        "macro_path": "科技盈利与估值 → 全球成长风格 → 风险偏好扩散",
+        "a_share_lens": "半导体、算力、通信与其他高估值成长方向",
+        "watch": [
+          {
+            "code": "NDX",
+            "label": "纳斯达克",
+            "value": "23,587.96 / +1.09%",
+            "state": "fresh"
+          },
+          {
+            "code": "A50",
+            "label": "富时A50",
+            "value": "12,709.80 / +0.42%",
+            "state": "fresh"
+          },
+          {
+            "code": "US10Y",
+            "label": "美债10Y",
+            "value": "4.94%",
+            "state": "stale"
+          }
+        ],
+        "invalidation": "失效条件：若纳指走弱、A50 不确认或长端利率继续上行，主题热度不等于趋势。",
+        "headlines": [
+          {
+            "title": "【美股盘前】美伊冲突推升布油至90美元，沃什鹰派讲话压制市场情绪，存储芯片股普跌",
+            "source": "TradingKey",
+            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU0RzVEdvVm13T1VvSmxtVjNUb1lDQ3JsdlFZaEI3d1hLQVA1dzEzOF9QcWFZS2p5YmpsYl9ldUFlZzJnMHU1TkR2V0J4ZjhHanpGLV9zV0haSDRmOFJ4cHJBSExEUXp2VjJFbXJ3ZjI3TmpNOEVWSk0yZ3dYbGdMTGhHX1M5U3F6OVNtOWNtd29mb1Q2TVN1Z1pnLTVKME9CRmZsaUgwbkR4X01GcHViV2ZjUkdRanA2Y210aXdJdENaRWNyY0k0RGc4TEpPWi1odGQ1S1U1WQ?oc=5"
+          },
+          {
+            "title": "【美股盘前】英伟达财报点燃市场热情！存储芯片股集体上涨，英伟达上涨8%，Okta飙升19%",
+            "source": "TradingKey",
+            "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOci00aV92THJ3VGVXMzA5cDFkMGJKMFF4TFRIN0lmUUo4U0UzYjR5TnFoYUZzRW0wVGdIMjBTT0FGVlNPT0dnVEJMOXBJQlFqRE9rcjVhMU5zYXU1dWRnNW9aLUw1dUVXWGdWRmY4WnlyLVh3UzVLNTdzQjBPM1RQRGpZVlYweDBpSW1lUUVGMzNyM2FUTmROM0g2ajAxSHNkcm9nTGFBTTZhV2FXLXZHZUNHM0Z3d3daMHRKZXhFN0E0cExpaS1NdmlmSTlRTEFO?oc=5"
           }
         ]
       },
@@ -362,22 +420,22 @@
         ]
       },
       {
-        "key": "technology",
-        "label": "科技与产业",
+        "key": "commodities",
+        "label": "商品与成本",
         "headline_count": 1,
-        "macro_path": "科技盈利与估值 → 全球成长风格 → 风险偏好扩散",
-        "a_share_lens": "半导体、算力、通信与其他高估值成长方向",
+        "macro_path": "商品价格 → 输入成本与通胀预期 → 企业利润分配",
+        "a_share_lens": "能源、化工、有色、航空运输与中下游成本敏感行业",
         "watch": [
           {
-            "code": "NDX",
-            "label": "纳斯达克",
-            "value": "23,587.96 / +1.09%",
+            "code": "WTI",
+            "label": "原油",
+            "value": "76.82 / -6.21%",
             "state": "fresh"
           },
           {
-            "code": "A50",
-            "label": "富时A50",
-            "value": "12,709.80 / +0.42%",
+            "code": "GOLD",
+            "label": "黄金",
+            "value": "3,754.47 / +0.23%",
             "state": "fresh"
           },
           {
@@ -387,12 +445,12 @@
             "state": "stale"
           }
         ],
-        "invalidation": "失效条件：若纳指走弱、A50 不确认或长端利率继续上行，主题热度不等于趋势。",
+        "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
         "headlines": [
           {
-            "title": "【美股盘前】美伊冲突推升布油至90美元，沃什鹰派讲话压制市场情绪，存储芯片股普跌",
-            "source": "TradingKey",
-            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU0RzVEdvVm13T1VvSmxtVjNUb1lDQ3JsdlFZaEI3d1hLQVA1dzEzOF9QcWFZS2p5YmpsYl9ldUFlZzJnMHU1TkR2V0J4ZjhHanpGLV9zV0haSDRmOFJ4cHJBSExEUXp2VjJFbXJ3ZjI3TmpNOEVWSk0yZ3dYbGdMTGhHX1M5U3F6OVNtOWNtd29mb1Q2TVN1Z1pnLTVKME9CRmZsaUgwbkR4X01GcHViV2ZjUkdRanA2Y210aXdJdENaRWNyY0k0RGc4TEpPWi1odGQ1S1U1WQ?oc=5"
+            "title": "黄金、白银，“过山车”！",
+            "source": "Moomoo",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QTURQaUN4SnZYSmN3WHhSSTRSUlJGakVkTmxRa19mQ3VTZUNNRnpSbXdpUGJ2alZQTmdCQkZnY3NQYW1CQ3l6b0RVaE1BQ21FeHJ4MDdqZWRLdzVX?oc=5"
           }
         ]
       },
@@ -437,11 +495,11 @@
   },
   "scorecard": {
     "schema_version": 1,
-    "generated_at": "2026-12-13 12:40",
+    "generated_at": "2026-12-13 17:39",
     "method": "真实运行信号的前向检验；不使用回填的全球与新闻数据伪造历史成绩。",
     "status": "ready",
     "minimum_samples": 20,
-    "signal_count": 419,
+    "signal_count": 420,
     "matured_1d": 408,
     "directional_1d": 359,
     "hit_rate_1d": 46.0,
@@ -478,14 +536,39 @@
       }
     ],
     "current": {
-      "captured_at": "2026-12-13 12:40",
-      "slot": "night",
-      "score": "-9",
+      "captured_at": "2026-12-13 17:39",
+      "slot": "overnight",
+      "score": "-7",
       "stance": "谨慎防守",
       "confidence": "中",
       "health": "markets,us10y,vix"
     },
     "recent": [
+      {
+        "captured_at": "2026-12-13 17:39",
+        "slot": "overnight",
+        "signal_date": "2026-12-13",
+        "market_asof_date": "2026-12-11",
+        "score": "-7",
+        "stance": "谨慎防守",
+        "confidence": "中",
+        "sh_close": "3625.59",
+        "sh_pct": "-0.74",
+        "global_avg": "0.2527",
+        "a50_pct": "0.4171604645650584",
+        "usdcnh": "6.684",
+        "usdcnh_pct": "0.013466804327344484",
+        "dxy": "105.4948",
+        "dxy_pct": "-0.17940206880107112",
+        "vix": "15.44",
+        "us10y": "4.94",
+        "health": "markets,us10y,vix",
+        "return_1d": null,
+        "return_3d": null,
+        "return_5d": null,
+        "direction": -1,
+        "hit_1d": null
+      },
       {
         "captured_at": "2026-12-13 12:40",
         "slot": "night",
@@ -952,31 +1035,6 @@
         "usdcnh_pct": "0.005992778701657819",
         "dxy": "104.6052",
         "dxy_pct": "-0.12822287675615662",
-        "vix": "15.44",
-        "us10y": "4.94",
-        "health": "markets,us10y,vix",
-        "return_1d": -0.12,
-        "return_3d": 0.052984,
-        "return_5d": null,
-        "direction": 1,
-        "hit_1d": false
-      },
-      {
-        "captured_at": "2026-12-09 14:43",
-        "slot": "overnight",
-        "signal_date": "2026-12-09",
-        "market_asof_date": "2026-12-09",
-        "score": "18",
-        "stance": "谨慎偏多",
-        "confidence": "中",
-        "sh_close": "3606.37",
-        "sh_pct": "0.16",
-        "global_avg": "0.421",
-        "a50_pct": "-0.05791352637841696",
-        "usdcnh": "6.6763",
-        "usdcnh_pct": "0.023971114806675686",
-        "dxy": "104.831",
-        "dxy_pct": "0.08735959213095335",
         "vix": "15.44",
         "us10y": "4.94",
         "health": "markets,us10y,vix",
