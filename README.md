@@ -19,7 +19,7 @@
 <a href="https://ychenfen.github.io/a-share-daily/"><img alt="A-Share Pulse 市场天气台" src="assets/social-preview.png"></a>
 
 > [!NOTE]
-> **⚪ 休市 / 未开盘** · 目标日未开市或尚未产生行情，最近交易日 2026-12-11 · 最后检查 `2026-12-13 17:39`（北京时间）
+> **⚪ 休市 / 未开盘** · 目标日未开市或尚未产生行情，最近交易日 2026-12-11 · 最后检查 `2026-12-13 23:50`（北京时间）
 
 [🌐 在线大屏](https://ychenfen.github.io/a-share-daily/) · [一键生成自己的版本](https://github.com/ychenfen/a-share-daily/generate) · [最新 JSON](data/latest.json) · [运行状态](data/status.json) · [完整历史](data/) · [数据字典](docs/DATA_SCHEMA.md) · [自动任务](https://github.com/ychenfen/a-share-daily/actions) · [讨论区](https://github.com/ychenfen/a-share-daily/discussions) · [路线图](ROADMAP.md) · [参与贡献](CONTRIBUTING.md)
 
@@ -48,7 +48,7 @@
 
 ![全球市场与跨市场风险温度](charts/global_dashboard.svg)
 
-> **风险温度 -7 · 谨慎防守**（置信度：中）
+> **风险温度 -11 · 谨慎防守**（置信度：中）
 > 外部或内部风险信号偏多，短期更适合提高验证门槛。
 
 | 市场 | 地区 | 收盘 | 涨跌幅 |
@@ -86,7 +86,7 @@
 | 美元与人民币 | USD/CNH 6.6840 (+0.01%) / DXY 105.49 (-0.18%) | +0.7 | 美元走弱与人民币走强通常缓解外部流动性压力 |
 | 波动压力 | VIX 15.44 | +0.0 | VIX 越高，全球避险需求通常越强 |
 | 利率压力 | 美债 10Y 4.94% | -5.0 | 长端利率偏高时压制高估值资产 |
-| 新闻语气 | 正向词 1 / 风险词 3 | -4.0 | 标题关键词只做低权重提示，不代替事实核验 |
+| 新闻语气 | 正向词 0 / 风险词 5 | -8.0 | 标题关键词只做低权重提示，不代替事实核验 |
 
 ### 事件传导链
 
@@ -94,11 +94,11 @@
 
 | 事件线索 | 宏观传导 | A 股映射 | 观察指标 | 失效条件 |
 | --- | --- | --- | --- | --- |
-| 央行与利率（2 条） | 政策利率预期 → 美债收益率与美元 → 全球流动性 | 高估值成长、券商、地产与人民币敏感资产 | 美债10Y 4.94%（最近有效值） / 美元指数 105.49 / -0.18%（最新） / USD/CNH 6.6840 / +0.01%（最新） | 失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。 |
-| 科技与产业（2 条） | 科技盈利与估值 → 全球成长风格 → 风险偏好扩散 | 半导体、算力、通信与其他高估值成长方向 | 纳斯达克 23,587.96 / +1.09%（最新） / 富时A50 12,709.80 / +0.42%（最新） / 美债10Y 4.94%（最近有效值） | 失效条件：若纳指走弱、A50 不确认或长端利率继续上行，主题热度不等于趋势。 |
+| 央行与利率（3 条） | 政策利率预期 → 美债收益率与美元 → 全球流动性 | 高估值成长、券商、地产与人民币敏感资产 | 美债10Y 4.94%（最近有效值） / 美元指数 105.49 / -0.18%（最新） / USD/CNH 6.6840 / +0.01%（最新） | 失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。 |
+| 美元与人民币（2 条） | 美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好 | 外资敏感权重、航空造纸、出口链与离岸中国资产 | 美元指数 105.49 / -0.18%（最新） / USD/CNH 6.6840 / +0.01%（最新） / 富时A50 12,709.80 / +0.42%（最新） | 失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。 |
 | 地缘与贸易（1 条） | 地缘风险 → 油金与波动率 → 通胀预期和风险偏好 | 黄金、能源、军工、航运与出口链风险敞口 | VIX 15.44（最近有效值） / 黄金 3,754.47 / +0.23%（最新） / 原油 76.82 / -6.21%（最新） | 失效条件：若 VIX、黄金和原油没有共振，事件尚未形成可交易的跨资产冲击。 |
+| 科技与产业（1 条） | 科技盈利与估值 → 全球成长风格 → 风险偏好扩散 | 半导体、算力、通信与其他高估值成长方向 | 纳斯达克 23,587.96 / +1.09%（最新） / 富时A50 12,709.80 / +0.42%（最新） / 美债10Y 4.94%（最近有效值） | 失效条件：若纳指走弱、A50 不确认或长端利率继续上行，主题热度不等于趋势。 |
 | 商品与成本（1 条） | 商品价格 → 输入成本与通胀预期 → 企业利润分配 | 能源、化工、有色、航空运输与中下游成本敏感行业 | 原油 76.82 / -6.21%（最新） / 黄金 3,754.47 / +0.23%（最新） / 美债10Y 4.94%（最近有效值） | 失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。 |
-| 美元与人民币（1 条） | 美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好 | 外资敏感权重、航空造纸、出口链与离岸中国资产 | 美元指数 105.49 / -0.18%（最新） / USD/CNH 6.6840 / +0.01%（最新） / 富时A50 12,709.80 / +0.42%（最新） | 失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。 |
 
 ### 研究观察
 
@@ -107,11 +107,11 @@
 ### 新闻雷达
 
 - [环球下周看点：多家央行料宣布加息 甲骨文、美光财报考验AI行情](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GVDJZT1Z4UzUxcEVZWW9aZjVQSi1wcy1ocXdCOXNPc3dmc0VkbExXcmoxMUMzMDREM1JRSUpFRGJMN3dURU9qRg?oc=5) · 财联社
-- [【美股盘前】美伊冲突推升布油至90美元，沃什鹰派讲话压制市场情绪，存储芯片股普跌](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU0RzVEdvVm13T1VvSmxtVjNUb1lDQ3JsdlFZaEI3d1hLQVA1dzEzOF9QcWFZS2p5YmpsYl9ldUFlZzJnMHU1TkR2V0J4ZjhHanpGLV9zV0haSDRmOFJ4cHJBSExEUXp2VjJFbXJ3ZjI3TmpNOEVWSk0yZ3dYbGdMTGhHX1M5U3F6OVNtOWNtd29mb1Q2TVN1Z1pnLTVKME9CRmZsaUgwbkR4X01GcHViV2ZjUkdRanA2Y210aXdJdENaRWNyY0k0RGc4TEpPWi1odGQ1S1U1WQ?oc=5) · TradingKey
-- [【美股盘前】英伟达财报点燃市场热情！存储芯片股集体上涨，英伟达上涨8%，Okta飙升19%](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOci00aV92THJ3VGVXMzA5cDFkMGJKMFF4TFRIN0lmUUo4U0UzYjR5TnFoYUZzRW0wVGdIMjBTT0FGVlNPT0dnVEJMOXBJQlFqRE9rcjVhMU5zYXU1dWRnNW9aLUw1dUVXWGdWRmY4WnlyLVh3UzVLNTdzQjBPM1RQRGpZVlYweDBpSW1lUUVGMzNyM2FUTmROM0g2ajAxSHNkcm9nTGFBTTZhV2FXLXZHZUNHM0Z3d3daMHRKZXhFN0E0cExpaS1NdmlmSTlRTEFO?oc=5) · TradingKey
 - [“超级央行周”来袭！三大央行利率决议、美国四大重磅数据来袭，美联储明年第三次加息预期升温](https://news.google.com/rss/articles/CBMikAFBVV95cUxPY0g2SWYtTGs4Y3NEUHk2RzF0Nk5yT2ZlUTJ0NFNmRVlVU1Y1OE4tTkkxd0ZBaUR3OE9oSkdXNVMxSzVnQzBfdS1VZ21YTlUtVlFhb0h2M0JiRGNNclkya3dvZ3ZncWlxenpaSmJTbzJDaFpkVUZqWkdBMFhKNHVna3NUUVNmUlg1RkpCRDN3WUY?oc=5) · FX168财经
-- [黄金、白银，“过山车”！](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QTURQaUN4SnZYSmN3WHhSSTRSUlJGakVkTmxRa19mQ3VTZUNNRnpSbXdpUGJ2alZQTmdCQkZnY3NQYW1CQ3l6b0RVaE1BQ21FeHJ4MDdqZWRLdzVX?oc=5) · Moomoo
 - [日经225 (.N225)讨论区- 股票评论- 股吧交流社区](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPNHlFYlhDSzd6TlBTeldMcGN4NEdjSDlocTB1ejlncGQ4MXRpWFZvODlSay1GTk4yOTI5YmtGOTE3eXlaM0JxSExaOHhJZWt1RkhZRHhBc1JXMHprcm1xdVhB?oc=5) · Moomoo
+- [【美股盘前】美伊冲突推升布油至90美元，沃什鹰派讲话压制市场情绪，存储芯片股普跌](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU0RzVEdvVm13T1VvSmxtVjNUb1lDQ3JsdlFZaEI3d1hLQVA1dzEzOF9QcWFZS2p5YmpsYl9ldUFlZzJnMHU1TkR2V0J4ZjhHanpGLV9zV0haSDRmOFJ4cHJBSExEUXp2VjJFbXJ3ZjI3TmpNOEVWSk0yZ3dYbGdMTGhHX1M5U3F6OVNtOWNtd29mb1Q2TVN1Z1pnLTVKME9CRmZsaUgwbkR4X01GcHViV2ZjUkdRanA2Y210aXdJdENaRWNyY0k0RGc4TEpPWi1odGQ1S1U1WQ?oc=5) · TradingKey
+- [黄金、白银，“过山车”！](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QTURQaUN4SnZYSmN3WHhSSTRSUlJGakVkTmxRa19mQ3VTZUNNRnpSbXdpUGJ2alZQTmdCQkZnY3NQYW1CQ3l6b0RVaE1BQ21FeHJ4MDdqZWRLdzVX?oc=5) · Moomoo
+- [央行动态：英欧日央行下周或各加息25基点，美元干预风险同步升温](https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzQ2Q2RXdxcXVKS0xxaTlvc19pREltdHcyRTNYRk00ODhvTkxtWm1xaDk4RHhmSEhTN3BIek43VDZHSXJnbi1PTEFJRUNWSWZnX3c?oc=5) · 币界网
 
 方法：透明规则评分：A股动量、市场宽度、短线情绪、外围股市、A50先行、美元与人民币、VIX、美债10Y和新闻标题低权重语气；黄金与原油只作背景，事件传导链不直接计分。
 
