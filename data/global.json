@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15 01:10",
+  "generated_at": "2026-12-15 03:56",
   "markets": [
     {
       "code": "SPX",
       "name": "标普 500",
       "region": "美国",
       "kind": "index",
-      "close": 7040.75,
-      "pct": -0.36,
-      "change": -25.42,
+      "close": 7029.67,
+      "pct": -0.52,
+      "change": -36.5,
       "previous_close": 7066.17,
-      "quote_time": "2026-12-14 12:09:59",
+      "quote_time": "2026-12-14 14:56:21",
       "stale": false
     },
     {
@@ -19,11 +19,11 @@
       "name": "纳斯达克",
       "region": "美国",
       "kind": "index",
-      "close": 23546.43,
-      "pct": -0.18,
-      "change": -41.53,
+      "close": 23513.46,
+      "pct": -0.32,
+      "change": -74.5,
       "previous_close": 23587.96,
-      "quote_time": "2026-12-14 12:09:59",
+      "quote_time": "2026-12-14 14:56:21",
       "stale": false
     },
     {
@@ -31,11 +31,11 @@
       "name": "道琼斯",
       "region": "美国",
       "kind": "index",
-      "close": 48747.47,
-      "pct": -0.5,
-      "change": -246.41,
+      "close": 48705.39,
+      "pct": -0.59,
+      "change": -288.49,
       "previous_close": 48993.88,
-      "quote_time": "2026-12-14 12:09:59",
+      "quote_time": "2026-12-14 14:56:21",
       "stale": false
     },
     {
@@ -55,11 +55,11 @@
       "name": "欧洲股票 ETF",
       "region": "欧洲（美股代理）",
       "kind": "ETF proxy",
-      "close": 83.77,
-      "pct": -0.44,
-      "change": -0.37,
+      "close": 83.66,
+      "pct": -0.58,
+      "change": -0.48,
       "previous_close": 84.14,
-      "quote_time": "2026-12-14 12:09:58",
+      "quote_time": "2026-12-14 14:56:16",
       "stale": false
     },
     {
@@ -82,11 +82,11 @@
       "region": "中国离岸",
       "kind": "future",
       "role": "scored",
-      "close": 12604.9,
-      "pct": -0.48239381020054317,
-      "change": -61.100000000000364,
+      "close": 12603.9,
+      "pct": -0.49028896257697907,
+      "change": -62.100000000000364,
       "previous_close": 12666.0,
-      "quote_time": "2026-12-15 01:10:39",
+      "quote_time": "2026-12-15 03:56:41",
       "stale": false
     },
     {
@@ -95,11 +95,11 @@
       "region": "中国离岸",
       "kind": "fx",
       "role": "scored",
-      "close": 6.698,
-      "pct": 0.195964038355112,
-      "change": 0.013100000000000556,
+      "close": 6.6987,
+      "pct": 0.20643539918323572,
+      "change": 0.013799999999999812,
       "previous_close": 6.6849,
-      "quote_time": "2026-12-15 01:10:26",
+      "quote_time": "2026-12-15 03:56:42",
       "stale": false
     },
     {
@@ -108,11 +108,11 @@
       "region": "全球",
       "kind": "index",
       "role": "scored",
-      "close": 105.9362,
-      "pct": 0.420122662167155,
-      "change": 0.4432000000000045,
+      "close": 105.9343,
+      "pct": 0.41832159479775477,
+      "change": 0.44129999999999825,
       "previous_close": 105.493,
-      "quote_time": "2026-12-15 01:10:34",
+      "quote_time": "2026-12-15 03:56:44",
       "stale": false
     },
     {
@@ -121,11 +121,11 @@
       "region": "全球商品",
       "kind": "future",
       "role": "context",
-      "close": 3685.24,
-      "pct": -1.5615567486711002,
-      "change": -58.460000000000036,
+      "close": 3683.626,
+      "pct": -1.6046691775516098,
+      "change": -60.073999999999614,
       "previous_close": 3743.7,
-      "quote_time": "2026-12-15 01:10:39",
+      "quote_time": "2026-12-15 03:56:50",
       "stale": false
     },
     {
@@ -134,11 +134,11 @@
       "region": "全球商品",
       "kind": "future",
       "role": "context",
-      "close": 77.804,
-      "pct": 0.7823834196891255,
-      "change": 0.6039999999999992,
+      "close": 77.806,
+      "pct": 0.7849740932642346,
+      "change": 0.6059999999999945,
       "previous_close": 77.2,
-      "quote_time": "2026-12-15 01:10:39",
+      "quote_time": "2026-12-15 03:56:50",
       "stale": false
     }
   ],
@@ -168,7 +168,7 @@
       "status": "stale"
     },
     "news": {
-      "status": "fresh"
+      "status": "stale"
     }
   },
   "sources": {
