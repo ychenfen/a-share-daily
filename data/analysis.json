@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17 10:22",
-  "score": -13,
+  "generated_at": "2026-12-17 16:17",
+  "score": -17,
   "stance": "谨慎防守",
   "color": "#3b9b68",
   "confidence": "中",
@@ -27,20 +27,20 @@
     },
     {
       "label": "外围股市",
-      "value": "6 个市场均值 +0.59%",
-      "contribution": 4.1,
+      "value": "6 个市场均值 +0.63%",
+      "contribution": 4.4,
       "note": "衡量隔夜风险偏好共振"
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 +0.47%",
-      "contribution": 2.8,
+      "value": "富时 A50 +0.22%",
+      "contribution": 1.3,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.7139 (-0.08%) / DXY 106.46 (-0.14%)",
-      "contribution": 1.6,
+      "value": "USD/CNH 6.7176 (-0.02%) / DXY 106.45 (-0.14%)",
+      "contribution": 1.0,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -57,8 +57,8 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 2 / 风险词 4",
-      "contribution": -4,
+      "value": "正向词 1 / 风险词 4",
+      "contribution": -6,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
@@ -66,11 +66,23 @@
     "降低追涨优先级，重点观察 VIX、长端利率和跌停扩散是否继续恶化。"
   ],
   "news_tone": {
-    "positive_hits": 2,
+    "positive_hits": 1,
     "negative_hits": 4,
-    "score": -4
+    "score": -6
   },
   "news": [
+    {
+      "title": "券商晨会精华| 欧日央行或跟进加息红利扩容底仓提效聚焦红利与AI主线_短线策略",
+      "source": "证券之星",
+      "published": "Thu, 17 Dec 2026 01:16:37 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WNnQ3cXRUdTVZS1hRb1Fza3BYbkpiLXNyd01JRy1BNGZzX3M2cmVjWjdXTDdBSkxYMUNhOEk5all3Smh4TDhZenNrem9JNVJWbzlBdVdUei1nSXphSjNXNVlB?oc=5"
+    },
+    {
+      "title": "【黄金收评】黄金又遭抛售！金价重挫逾40美元金银盯住关键技术价位_金市直播",
+      "source": "黄金网",
+      "published": "Thu, 17 Dec 2026 01:46:02 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkVjZyanZYYXFiZm44UzVLc0Y4RXdSdS1jcWdnMmJ1RHIwVFZXd0NXX0JwMDdiZ2MwdlU2dnA5b2sxWE9JZnFvdGtaYjlTbi1KcXIyUnc3MXI2aXpmUWI1ZF8wQXFsY1lU?oc=5"
+    },
     {
       "title": "“超级央行周”，三大央行即将议息(行情)-更新中",
       "source": "中财网",
@@ -84,40 +96,28 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZnE4Sk5wamx6ZTJ4bDBkYUZzSFZTV3g0SnZ4STg0cXNUb3RGNEF4LVJTMFlJWXRBSmdUZ1RyRUZtZ2lUMkVJSU1aWEZJVzFxVjBMdGs5RUdMRld1endoT0NYWHZVLTE2Q1J4Q2IwTWFmb041UFB6eW13bmpId0FfNFVlN0o3WWI0SnNvY1ZWVHdCZnRGOUZKaTVPNWtkQ2l6SGxiNWE0RQ?oc=5"
     },
     {
-      "title": "美股前瞻| 三大股指期货齐涨“恐怖数据”今晚揭晓美光盘后公布业绩_全球市场_财经",
-      "source": "证券之星",
-      "published": "Wed, 16 Dec 2026 12:08:10 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmYWw4eVBaMmtNTTBhXzdfRkhJaG1SQk45V1BSVXZSNzdiUllaM0o5MlE2YWh5ajBXcFloSTNVa002QXJCa2ZPZzZlOW1DZExQOXZ3eEhKeUQ2WWRNcERmMg?oc=5"
-    },
-    {
       "title": "金价跌破3650！美元狂飙压制无息资产，全球央行决议成下一胜负手",
       "source": "Moomoo",
       "published": "Wed, 16 Dec 2026 13:07:12 GMT",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qazNTMUZrU0ZBTEJpNTFPRnV3cGM3SndhVTFOSWZBX19VN0R6Q2gxMlh2WHhudW1TaGpTb3Y5MnJBR1R0QjVmTGEwWnZUVnhKSXliNXYwLXNkV1hy?oc=5"
     },
     {
-      "title": "【黄金收评】黄金又遭抛售！金价重挫逾40美元 金银盯住关键技术价位",
-      "source": "FX168财经",
-      "published": "Wed, 16 Dec 2026 23:45:44 GMT",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TVjBLcUZYQmJ0cW1pX0hWU2F2UnhhcEJBMVVuWi1saHV0YjBjMWcwRklQXzgwOFNTdDFiRHB5ZHNNRzlYT0tRUzUwSmtBWFlMczd4X2t3Vkh3WE5XbzAtM1phaHhEM1pSM21ObQ?oc=5"
+      "title": "美股前瞻| 三大股指期货齐涨“恐怖数据”今晚揭晓美光盘后公布业绩_全球市场_财经",
+      "source": "证券之星",
+      "published": "Wed, 16 Dec 2026 12:08:10 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmYWw4eVBaMmtNTTBhXzdfRkhJaG1SQk45V1BSVXZSNzdiUllaM0o5MlE2YWh5ajBXcFloSTNVa002QXJCa2ZPZzZlOW1DZExQOXZ3eEhKeUQ2WWRNcERmMg?oc=5"
     },
     {
-      "title": "一周展望：黄金扛住加息盯4500，特朗普“大决定”将至，沙特危局升温-市场参考",
-      "source": "金十数据",
-      "published": "Wed, 16 Dec 2026 05:25:04 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81cFV1akwwam4wSU9kZkRseDZfZmt4SHZJYUdxdjRhdU9PTTJJaWN0Z294NEdWV29rMi1QeEJKN2pZdjAzQm83ZWxXVTNGU1k?oc=5"
+      "title": "黄金跌破关键枢轴：美联储1月加息概率82%，多头还能撑多久？",
+      "source": "Moomoo",
+      "published": "Wed, 16 Dec 2026 09:19:59 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1STm5uNk9tSFpWbGpKaGlVaVBpMWI3cWlRN25lOS1GWTh4S1JrRC1ZeWJhakx0YzFnWXY5X0xrRFU3VWdMRlhxZ3drNXBHa1ZOU2pKZ1hsTjB0MzNm?oc=5"
     },
     {
-      "title": "紧急出手！市场“圣诞老人行情”恐落空，美元触及21个月新高、比特币跌破4.4万 两大风暴来袭",
-      "source": "FX168财经",
-      "published": "Wed, 16 Dec 2026 11:29:03 GMT",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tVTN6YU0zQzlPR2ZHN0pSYmNDckFqeEc1U2xWQXFkSU5DdXRmZ2F1LTVRSlgtZV92U2lSMFdFcEZKMjVjdTZIdUQxMG15cVdvY292VHhtWHFYeUxQdWlFSjJheklhNnJtREJ4S0ZVVnRJcUtoWGpxQg?oc=5"
-    },
-    {
-      "title": "全球利率明年将大转向？市场身处“加息月”，心系“降息年”！",
-      "source": "富途牛牛",
-      "published": "Wed, 16 Dec 2026 07:11:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQXJPVDlFV29wajAxa1Yyc0xMN2tKTHVFNllja2RWSWFPVVBuMzE1SEJoR0ZaY2tfTko2eFF0UVRXT0NsT3gyRzd2bmRhQUdZemt4Z1dVRk1DaVZzVWNoU2Raa3RKS3kwTThKYkVkZC1hVEYzZ2o1V0w3MHloalYyRWl3cDBNN2daZXpLczdHNmpPMFpJaVZldUNJdw?oc=5"
+      "title": "A股盘前播报 | 纳指涨1.48% 费半涨5.99% 医疗设备增配",
+      "source": "凤凰网",
+      "published": "Thu, 17 Dec 2026 01:14:49 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByMWhBeklETFhldnQwRmxaUzBnVy14aTJ4MG1sWGN1R1NrS3gxd3BTbG1QYkIxRkNRWmtHVGZjeVBqVld3eU52V3VQOXc?oc=5"
     }
   ],
   "events": [
@@ -137,67 +137,27 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.46 / -0.14%",
+          "value": "106.45 / -0.14%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.7139 / -0.08%",
+          "value": "6.7176 / -0.02%",
           "state": "fresh"
         }
       ],
       "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
       "headlines": [
         {
+          "title": "券商晨会精华| 欧日央行或跟进加息红利扩容底仓提效聚焦红利与AI主线_短线策略",
+          "source": "证券之星",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WNnQ3cXRUdTVZS1hRb1Fza3BYbkpiLXNyd01JRy1BNGZzX3M2cmVjWjdXTDdBSkxYMUNhOEk5all3Smh4TDhZenNrem9JNVJWbzlBdVdUei1nSXphSjNXNVlB?oc=5"
+        },
+        {
           "title": "“超级央行周”，三大央行即将议息(行情)-更新中",
           "source": "中财网",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Dd3FrejM2b0FQUEs5elNxRmpPZ2R1S0xKTDc2WU5BTkhWYWJWR18tajJ6d3JwU1pPbHFISWMxNHJ2cldmSlVhVEN4bmF4T2JueW5sUW5sWkNCZlV4SDA3NWJZSHh5bEdiVVE?oc=5"
-        },
-        {
-          "title": "全球股市全年涨幅接近“归零”，投行点评：市场已开始担忧增长，而美联储仍在谈论通胀",
-          "source": "富途牛牛",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZnE4Sk5wamx6ZTJ4bDBkYUZzSFZTV3g0SnZ4STg0cXNUb3RGNEF4LVJTMFlJWXRBSmdUZ1RyRUZtZ2lUMkVJSU1aWEZJVzFxVjBMdGs5RUdMRld1endoT0NYWHZVLTE2Q1J4Q2IwTWFmb041UFB6eW13bmpId0FfNFVlN0o3WWI0SnNvY1ZWVHdCZnRGOUZKaTVPNWtkQ2l6SGxiNWE0RQ?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "currency",
-      "label": "美元与人民币",
-      "headline_count": 3,
-      "macro_path": "美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好",
-      "a_share_lens": "外资敏感权重、航空造纸、出口链与离岸中国资产",
-      "watch": [
-        {
-          "code": "DXY",
-          "label": "美元指数",
-          "value": "106.46 / -0.14%",
-          "state": "fresh"
-        },
-        {
-          "code": "USDCNH",
-          "label": "USD/CNH",
-          "value": "6.7139 / -0.08%",
-          "state": "fresh"
-        },
-        {
-          "code": "A50",
-          "label": "富时A50",
-          "value": "12,721.99 / +0.47%",
-          "state": "fresh"
-        }
-      ],
-      "invalidation": "失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。",
-      "headlines": [
-        {
-          "title": "金价跌破3650！美元狂飙压制无息资产，全球央行决议成下一胜负手",
-          "source": "Moomoo",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qazNTMUZrU0ZBTEJpNTFPRnV3cGM3SndhVTFOSWZBX19VN0R6Q2gxMlh2WHhudW1TaGpTb3Y5MnJBR1R0QjVmTGEwWnZUVnhKSXliNXYwLXNkV1hy?oc=5"
-        },
-        {
-          "title": "【黄金收评】黄金又遭抛售！金价重挫逾40美元 金银盯住关键技术价位",
-          "source": "FX168财经",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TVjBLcUZYQmJ0cW1pX0hWU2F2UnhhcEJBMVVuWi1saHV0YjBjMWcwRklQXzgwOFNTdDFiRHB5ZHNNRzlYT0tRUzUwSmtBWFlMczd4X2t3Vkh3WE5XbzAtM1phaHhEM1pSM21ObQ?oc=5"
         }
       ]
     },
@@ -211,13 +171,13 @@
         {
           "code": "WTI",
           "label": "原油",
-          "value": "78.98 / +1.33%",
+          "value": "79.56 / +2.08%",
           "state": "fresh"
         },
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,699.91 / +1.68%",
+          "value": "3,692.48 / +1.48%",
           "state": "fresh"
         },
         {
@@ -230,14 +190,54 @@
       "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
       "headlines": [
         {
-          "title": "【黄金收评】黄金又遭抛售！金价重挫逾40美元 金银盯住关键技术价位",
-          "source": "FX168财经",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TVjBLcUZYQmJ0cW1pX0hWU2F2UnhhcEJBMVVuWi1saHV0YjBjMWcwRklQXzgwOFNTdDFiRHB5ZHNNRzlYT0tRUzUwSmtBWFlMczd4X2t3Vkh3WE5XbzAtM1phaHhEM1pSM21ObQ?oc=5"
+          "title": "【黄金收评】黄金又遭抛售！金价重挫逾40美元金银盯住关键技术价位_金市直播",
+          "source": "黄金网",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkVjZyanZYYXFiZm44UzVLc0Y4RXdSdS1jcWdnMmJ1RHIwVFZXd0NXX0JwMDdiZ2MwdlU2dnA5b2sxWE9JZnFvdGtaYjlTbi1KcXIyUnc3MXI2aXpmUWI1ZF8wQXFsY1lU?oc=5"
         },
         {
-          "title": "一周展望：黄金扛住加息盯4500，特朗普“大决定”将至，沙特危局升温-市场参考",
-          "source": "金十数据",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81cFV1akwwam4wSU9kZkRseDZfZmt4SHZJYUdxdjRhdU9PTTJJaWN0Z294NEdWV29rMi1QeEJKN2pZdjAzQm83ZWxXVTNGU1k?oc=5"
+          "title": "黄金跌破关键枢轴：美联储1月加息概率82%，多头还能撑多久？",
+          "source": "Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1STm5uNk9tSFpWbGpKaGlVaVBpMWI3cWlRN25lOS1GWTh4S1JrRC1ZeWJhakx0YzFnWXY5X0xrRFU3VWdMRlhxZ3drNXBHa1ZOU2pKZ1hsTjB0MzNm?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "currency",
+      "label": "美元与人民币",
+      "headline_count": 2,
+      "macro_path": "美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好",
+      "a_share_lens": "外资敏感权重、航空造纸、出口链与离岸中国资产",
+      "watch": [
+        {
+          "code": "DXY",
+          "label": "美元指数",
+          "value": "106.45 / -0.14%",
+          "state": "fresh"
+        },
+        {
+          "code": "USDCNH",
+          "label": "USD/CNH",
+          "value": "6.7176 / -0.02%",
+          "state": "fresh"
+        },
+        {
+          "code": "A50",
+          "label": "富时A50",
+          "value": "12,690.40 / +0.22%",
+          "state": "fresh"
+        }
+      ],
+      "invalidation": "失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。",
+      "headlines": [
+        {
+          "title": "【黄金收评】黄金又遭抛售！金价重挫逾40美元金银盯住关键技术价位_金市直播",
+          "source": "黄金网",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkVjZyanZYYXFiZm44UzVLc0Y4RXdSdS1jcWdnMmJ1RHIwVFZXd0NXX0JwMDdiZ2MwdlU2dnA5b2sxWE9JZnFvdGtaYjlTbi1KcXIyUnc3MXI2aXpmUWI1ZF8wQXFsY1lU?oc=5"
+        },
+        {
+          "title": "金价跌破3650！美元狂飙压制无息资产，全球央行决议成下一胜负手",
+          "source": "Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qazNTMUZrU0ZBTEJpNTFPRnV3cGM3SndhVTFOSWZBX19VN0R6Q2gxMlh2WHhudW1TaGpTb3Y5MnJBR1R0QjVmTGEwWnZUVnhKSXliNXYwLXNkV1hy?oc=5"
         }
       ]
     },
@@ -257,7 +257,7 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.46 / -0.14%",
+          "value": "106.45 / -0.14%",
           "state": "fresh"
         },
         {
