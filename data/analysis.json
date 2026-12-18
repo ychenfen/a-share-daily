@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18 15:58",
-  "score": 16,
+  "generated_at": "2026-12-18 17:59",
+  "score": 13,
   "stance": "谨慎偏多",
   "color": "#e05a47",
   "confidence": "中",
@@ -27,20 +27,20 @@
     },
     {
       "label": "外围股市",
-      "value": "6 个市场均值 +2.10%",
-      "contribution": 14.7,
+      "value": "6 个市场均值 +2.15%",
+      "contribution": 15.0,
       "note": "衡量隔夜风险偏好共振"
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 +0.61%",
-      "contribution": 3.7,
+      "value": "富时 A50 +0.04%",
+      "contribution": 0.3,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.7081 (-0.06%) / DXY 106.02 (-0.05%)",
-      "contribution": 1.0,
+      "value": "USD/CNH 6.7070 (-0.08%) / DXY 106.04 (-0.03%)",
+      "contribution": 1.1,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -137,13 +137,13 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.02 / -0.05%",
+          "value": "106.04 / -0.03%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.7081 / -0.06%",
+          "value": "6.7070 / -0.08%",
           "state": "fresh"
         }
       ],
@@ -177,7 +177,7 @@
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,766.88 / +0.61%",
+          "value": "12,781.56 / +0.04%",
           "state": "fresh"
         },
         {
@@ -211,13 +211,13 @@
         {
           "code": "WTI",
           "label": "原油",
-          "value": "80.52 / -0.49%",
+          "value": "80.39 / -0.65%",
           "state": "fresh"
         },
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,687.73 / -1.26%",
+          "value": "3,669.04 / -1.76%",
           "state": "fresh"
         },
         {
@@ -251,19 +251,19 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.02 / -0.05%",
+          "value": "106.04 / -0.03%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.7081 / -0.06%",
+          "value": "6.7070 / -0.08%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,766.88 / +0.61%",
+          "value": "12,781.56 / +0.04%",
           "state": "fresh"
         }
       ],
@@ -297,13 +297,13 @@
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,687.73 / -1.26%",
+          "value": "3,669.04 / -1.76%",
           "state": "fresh"
         },
         {
           "code": "WTI",
           "label": "原油",
-          "value": "80.52 / -0.49%",
+          "value": "80.39 / -0.65%",
           "state": "fresh"
         }
       ],
@@ -326,19 +326,19 @@
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,766.88 / +0.61%",
+          "value": "12,781.56 / +0.04%",
           "state": "fresh"
         },
         {
           "code": "HSI",
           "label": "恒生指数",
-          "value": "21,945.69 / +0.33%",
+          "value": "22,006.64 / +0.61%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.7081 / -0.06%",
+          "value": "6.7070 / -0.08%",
           "state": "fresh"
         }
       ],

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18 15:58",
+  "generated_at": "2026-12-18 17:59",
   "method": "真实运行信号的前向检验；不使用回填的全球与新闻数据伪造历史成绩。",
   "status": "ready",
   "minimum_samples": 20,
-  "signal_count": 446,
+  "signal_count": 447,
   "matured_1d": 440,
   "directional_1d": 388,
   "hit_rate_1d": 44.6,
@@ -41,14 +41,39 @@
     }
   ],
   "current": {
-    "captured_at": "2026-12-18 15:58",
-    "slot": "open",
-    "score": "16",
+    "captured_at": "2026-12-18 17:59",
+    "slot": "midday",
+    "score": "13",
     "stance": "谨慎偏多",
     "confidence": "中",
-    "health": "markets,us10y,vix"
+    "health": "markets,news,us10y,vix"
   },
   "recent": [
+    {
+      "captured_at": "2026-12-18 17:59",
+      "slot": "midday",
+      "signal_date": "2026-12-18",
+      "market_asof_date": "2026-12-18",
+      "score": "13",
+      "stance": "谨慎偏多",
+      "confidence": "中",
+      "sh_close": "3616.04",
+      "sh_pct": "-0.17",
+      "global_avg": "2.146",
+      "a50_pct": "0.04351909830933032",
+      "usdcnh": "6.707",
+      "usdcnh_pct": "-0.0789595220714201",
+      "dxy": "106.0442",
+      "dxy_pct": "-0.032711500590598686",
+      "vix": "15.44",
+      "us10y": "4.94",
+      "health": "markets,news,us10y,vix",
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null,
+      "direction": 1,
+      "hit_1d": null
+    },
     {
       "captured_at": "2026-12-18 15:58",
       "slot": "open",
@@ -523,31 +548,6 @@
       "return_5d": null,
       "direction": -1,
       "hit_1d": false
-    },
-    {
-      "captured_at": "2026-12-15 03:56",
-      "slot": "midday",
-      "signal_date": "2026-12-15",
-      "market_asof_date": "2026-12-14",
-      "score": "-10",
-      "stance": "谨慎防守",
-      "confidence": "中",
-      "sh_close": "3630.10",
-      "sh_pct": "0.03",
-      "global_avg": "-0.0273",
-      "a50_pct": "-0.49028896257697907",
-      "usdcnh": "6.6987",
-      "usdcnh_pct": "0.20643539918323572",
-      "dxy": "105.9343",
-      "dxy_pct": "0.41832159479775477",
-      "vix": "15.44",
-      "us10y": "4.94",
-      "health": "markets,news,us10y,vix",
-      "return_1d": -0.14,
-      "return_3d": -0.299793,
-      "return_5d": null,
-      "direction": -1,
-      "hit_1d": true
     }
   ],
   "disclaimer": "样本量不足时不展示结论；历史表现不代表未来收益。"
