@@ -19,7 +19,7 @@
 <a href="https://ychenfen.github.io/a-share-daily/"><img alt="A-Share Pulse 市场天气台" src="assets/social-preview.png"></a>
 
 > [!NOTE]
-> **⚪ 休市 / 未开盘** · 目标日未开市或尚未产生行情，最近交易日 2026-12-17 · 最后检查 `2026-12-18 01:57`（北京时间）
+> **🟢 盘中** · 外围收盘已更新 · 最后检查 `2026-12-18 09:29`（北京时间）
 
 [🌐 在线大屏](https://ychenfen.github.io/a-share-daily/) · [一键生成自己的版本](https://github.com/ychenfen/a-share-daily/generate) · [最新 JSON](data/latest.json) · [运行状态](data/status.json) · [完整历史](data/) · [数据字典](docs/DATA_SCHEMA.md) · [自动任务](https://github.com/ychenfen/a-share-daily/actions) · [讨论区](https://github.com/ychenfen/a-share-daily/discussions) · [路线图](ROADMAP.md) · [参与贡献](CONTRIBUTING.md)
 
@@ -48,16 +48,16 @@
 
 ![全球市场与跨市场风险温度](charts/global_dashboard.svg)
 
-> **风险温度 +11 · 谨慎偏多**（置信度：中）
+> **风险温度 +10 · 谨慎偏多**（置信度：中）
 > 风险偏好略占优，但信号并未形成全面共振。
 
 | 市场 | 地区 | 收盘 | 涨跌幅 |
 | --- | --- | ---: | ---: |
-| 标普 500 | 美国 | 7175.65 | +2.89% |
-| 纳斯达克 | 美国 | 24334.47 | +3.78% |
-| 道琼斯 | 美国 | 48890.61 | +2.03% |
-| 恒生指数 | 中国香港 | 21872.67 | -0.38% |
-| 欧洲股票 ETF | 欧洲（美股代理） | 83.18 | +1.12% |
+| 标普 500 | 美国 | 7196.60 | +3.19% |
+| 纳斯达克 | 美国 | 24420.18 | +4.14% |
+| 道琼斯 | 美国 | 48973.79 | +2.21% |
+| 恒生指数 | 中国香港 | 21872.67 | +0.00% |
+| 欧洲股票 ETF | 欧洲（美股代理） | 83.36 | +1.35% |
 | 日经 225 | 日本 | 65018.95 | +1.38% |
 
 ### 跨资产先行带
@@ -66,11 +66,11 @@
 
 | 资产 | 角色 | 最新值 | 涨跌幅 | 状态 |
 | --- | --- | ---: | ---: | --- |
-| 富时中国 A50 期货 | 低权重计分 | 12,756.00 | +0.53% | 最新 |
-| 美元兑离岸人民币 | 低权重计分 | 6.7130 | -0.09% | 最新 |
-| 美元指数 | 低权重计分 | 106.16 | -0.42% | 最新 |
-| COMEX 黄金 | 背景观察 | 3,728.03 | +2.45% | 最新 |
-| WTI 原油 | 背景观察 | 80.84 | +3.72% | 最新 |
+| 富时中国 A50 期货 | 低权重计分 | 12,736.40 | +0.37% | 最新 |
+| 美元兑离岸人民币 | 低权重计分 | 6.7102 | -0.03% | 最新 |
+| 美元指数 | 低权重计分 | 105.96 | -0.12% | 最新 |
+| COMEX 黄金 | 背景观察 | 3,725.28 | -0.25% | 最新 |
+| WTI 原油 | 背景观察 | 80.40 | -0.63% | 最新 |
 
 > ⚠️ 数据降级：全球指数、VIX、美债10Y本轮未完全刷新，已尽量保留最近有效值。
 
@@ -81,9 +81,9 @@
 | A股动量 | 上证 -0.17% | -1.4 | 反映本地市场价格强弱 |
 | 市场宽度 | 涨 2760 / 跌 2643 | +0.4 | 上涨家数占优时提高风险偏好 |
 | 短线情绪 | 涨停 48 / 跌停 8 / 炸板率 36.0% | +2.2 | 涨停扩散加分，炸板率过高扣分 |
-| 外围股市 | 6 个市场均值 +1.80% | +12.6 | 衡量隔夜风险偏好共振 |
-| A50 先行 | 富时 A50 +0.53% | +3.2 | 离岸期货只作低权重先行确认，避免重复计算 A 股现货动量 |
-| 美元与人民币 | USD/CNH 6.7130 (-0.09%) / DXY 106.16 (-0.42%) | +3.2 | 美元走弱与人民币走强通常缓解外部流动性压力 |
+| 外围股市 | 6 个市场均值 +2.04% | +14.3 | 衡量隔夜风险偏好共振 |
+| A50 先行 | 富时 A50 +0.37% | +2.2 | 离岸期货只作低权重先行确认，避免重复计算 A 股现货动量 |
+| 美元与人民币 | USD/CNH 6.7102 (-0.03%) / DXY 105.96 (-0.12%) | +1.0 | 美元走弱与人民币走强通常缓解外部流动性压力 |
 | 波动压力 | VIX 15.44 | +0.0 | VIX 越高，全球避险需求通常越强 |
 | 利率压力 | 美债 10Y 4.94% | -5.0 | 长端利率偏高时压制高估值资产 |
 | 新闻语气 | 正向词 2 / 风险词 4 | -4.0 | 标题关键词只做低权重提示，不代替事实核验 |
@@ -94,10 +94,11 @@
 
 | 事件线索 | 宏观传导 | A 股映射 | 观察指标 | 失效条件 |
 | --- | --- | --- | --- | --- |
-| 央行与利率（5 条） | 政策利率预期 → 美债收益率与美元 → 全球流动性 | 高估值成长、券商、地产与人民币敏感资产 | 美债10Y 4.94%（最近有效值） / 美元指数 106.16 / -0.42%（最新） / USD/CNH 6.7130 / -0.09%（最新） | 失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。 |
-| 通胀与就业（1 条） | 通胀与就业数据 → 降息路径与实际利率 → 估值折现率 | 成长估值、可选消费、资源品与利率敏感板块 | 美债10Y 4.94%（最近有效值） / 美元指数 106.16 / -0.42%（最新） / 纳斯达克 24,334.47 / +3.78%（最新） | 失效条件：若实际利率与美元反向运行，单条数据不应直接外推为持续风格切换。 |
-| 商品与成本（1 条） | 商品价格 → 输入成本与通胀预期 → 企业利润分配 | 能源、化工、有色、航空运输与中下游成本敏感行业 | 原油 80.84 / +3.72%（最新） / 黄金 3,728.03 / +2.45%（最新） / 美债10Y 4.94%（最近有效值） | 失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。 |
-| 美元与人民币（1 条） | 美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好 | 外资敏感权重、航空造纸、出口链与离岸中国资产 | 美元指数 106.16 / -0.42%（最新） / USD/CNH 6.7130 / -0.09%（最新） / 富时A50 12,756.00 / +0.53%（最新） | 失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。 |
+| 央行与利率（4 条） | 政策利率预期 → 美债收益率与美元 → 全球流动性 | 高估值成长、券商、地产与人民币敏感资产 | 美债10Y 4.94%（最近有效值） / 美元指数 105.96 / -0.12%（最新） / USD/CNH 6.7102 / -0.03%（最新） | 失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。 |
+| 商品与成本（4 条） | 商品价格 → 输入成本与通胀预期 → 企业利润分配 | 能源、化工、有色、航空运输与中下游成本敏感行业 | 原油 80.40 / -0.63%（最新） / 黄金 3,725.28 / -0.25%（最新） / 美债10Y 4.94%（最近有效值） | 失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。 |
+| 科技与产业（3 条） | 科技盈利与估值 → 全球成长风格 → 风险偏好扩散 | 半导体、算力、通信与其他高估值成长方向 | 纳斯达克 24,420.18 / +4.14%（最新） / 富时A50 12,736.40 / +0.37%（最新） / 美债10Y 4.94%（最近有效值） | 失效条件：若纳指走弱、A50 不确认或长端利率继续上行，主题热度不等于趋势。 |
+| 美元与人民币（2 条） | 美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好 | 外资敏感权重、航空造纸、出口链与离岸中国资产 | 美元指数 105.96 / -0.12%（最新） / USD/CNH 6.7102 / -0.03%（最新） / 富时A50 12,736.40 / +0.37%（最新） | 失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。 |
+| 地缘与贸易（1 条） | 地缘风险 → 油金与波动率 → 通胀预期和风险偏好 | 黄金、能源、军工、航运与出口链风险敞口 | VIX 15.44（最近有效值） / 黄金 3,725.28 / -0.25%（最新） / 原油 80.40 / -0.63%（最新） | 失效条件：若 VIX、黄金和原油没有共振，事件尚未形成可交易的跨资产冲击。 |
 
 ### 研究观察
 
@@ -105,12 +106,12 @@
 
 ### 新闻雷达
 
-- [券商晨会精华\| 欧日央行或跟进加息红利扩容底仓提效聚焦红利与AI主线_短线策略](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WNnQ3cXRUdTVZS1hRb1Fza3BYbkpiLXNyd01JRy1BNGZzX3M2cmVjWjdXTDdBSkxYMUNhOEk5all3Smh4TDhZenNrem9JNVJWbzlBdVdUei1nSXphSjNXNVlB?oc=5) · 证券之星
+- [12月18日财经早餐：科技股反弹，半导体两日暴涨15%，美元跳水、黄金重返3700附近，油价因中东警报飙升](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DUUVSN1htM0syRWQ3Yk1TdEI3TkdJdTN5cGpWMTVqS042eDBJcERXUW56YlJQb0JpclEzZGFhM05MVHZfWThZVlJCTjZuVnJlaWxqb1ljOXkwdk0?oc=5) · 汇通财经
+- [华盛早报｜美股全线狂飙！纳指飙升逾4%，英伟达领升12%；特朗普再度喊话美联储降息；英伟达拟与云厂商分享GPU租赁收入港美股资讯](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EZmluV3MxUU5JVmFRdm5hX1kxWGl6SUtNZFJUTHZKMUI1eWFFMnI4cS1pQ1FFQlAxRmFHVGRNN1JWY2V4dkZPRXlnZk1HMlhFcmlwaDdSYTBBU21ZUVVBX2xn?oc=5) · www.hstong.com
+- [金十数据全球财经早餐\| 2026年12月18日-市场参考](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wUVFFLUQ4OGQ3UjViX2hKZl9obGlXaXBLQnFzekk3VjZjSGFmd0Fienh2Tk50NmNXUVIyU1RUVDNYZS03bWZUM1Y5SzFRR00?oc=5) · 金十数据
+- [黄金跌破关键枢轴：美联储1月加息概率82%，多头还能撑多久？](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1STm5uNk9tSFpWbGpKaGlVaVBpMWI3cWlRN25lOS1GWTh4S1JrRC1ZeWJhakx0YzFnWXY5X0xrRFU3VWdMRlhxZ3drNXBHa1ZOU2pKZ1hsTjB0MzNm?oc=5) · Moomoo
 - [欧英日央行议息在即，高利率重塑全球资产](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LZHprVDgyQlBBU2tOSlh5ay1pdjQ5U3hTZDJTcnptZzZtdzVRSU9neDVpVExVYkVZZ3pKaThRb3RZM0NjNl9ndkhJU2lkcUNwbUQyak9KekFuRnFmNmc?oc=5) · 京报网
 - [ATFX:英央行与欧央行晚间决议 预期双双加息25基点](https://news.google.com/rss/articles/CBMinAFBVV95cUxOb3hoZTJZQUFRSEoxOVRTV0h4Wkg1Z2FxZ1ZnelZVek9yRUEwNXpIUDkxSzJCaURLWHc1Y3dZYkE2cWNtN1RlZWptWTNJZjJmaGI0VDdkSVBWWVE2WWFfRHJ1aFlmRl9DQmxzQjdhRTJMQkh5QXo3TS0zVEs1eXFzVTBIZ0tPX3RvUnhQb0hUTm0xNU1tQ0ZkalVWVkQ?oc=5) · 新浪财经
-- [【黄金收评】黄金又遭抛售！金价重挫逾40美元金银盯住关键技术价位_金市直播](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkVjZyanZYYXFiZm44UzVLc0Y4RXdSdS1jcWdnMmJ1RHIwVFZXd0NXX0JwMDdiZ2MwdlU2dnA5b2sxWE9JZnFvdGtaYjlTbi1KcXIyUnc3MXI2aXpmUWI1ZF8wQXFsY1lU?oc=5) · 黄金网
-- [全球股市全年涨幅接近“归零”，投行点评：市场已开始担忧增长，而美联储仍在谈论通胀](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZnE4Sk5wamx6ZTJ4bDBkYUZzSFZTV3g0SnZ4STg0cXNUb3RGNEF4LVJTMFlJWXRBSmdUZ1RyRUZtZ2lUMkVJSU1aWEZJVzFxVjBMdGs5RUdMRld1endoT0NYWHZVLTE2Q1J4Q2IwTWFmb041UFB6eW13bmpId0FfNFVlN0o3WWI0SnNvY1ZWVHdCZnRGOUZKaTVPNWtkQ2l6SGxiNWE0RQ?oc=5) · 富途牛牛
-- [金十数据全球财经早餐\| 2026年12月17日-市场参考](https://news.google.com/rss/articles/CBMiT0FVX3lxTE15Yzg3ZWZpZUIyYnJfdHpaYnlsT2QxaW1BZmJTZ25aRTYtZUxLTmc5TVhMQnNhTUNwdmo3bzd2QmVWMlVjMkFJMFd5dFlBbWc?oc=5) · 金十数据
 
 方法：透明规则评分：A股动量、市场宽度、短线情绪、外围股市、A50先行、美元与人民币、VIX、美债10Y和新闻标题低权重语气；黄金与原油只作背景，事件传导链不直接计分。
 
