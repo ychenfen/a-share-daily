@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18 09:29",
-  "score": 10,
+  "generated_at": "2026-12-18 15:58",
+  "score": 16,
   "stance": "谨慎偏多",
   "color": "#e05a47",
   "confidence": "中",
@@ -27,19 +27,19 @@
     },
     {
       "label": "外围股市",
-      "value": "6 个市场均值 +2.04%",
-      "contribution": 14.3,
+      "value": "6 个市场均值 +2.10%",
+      "contribution": 14.7,
       "note": "衡量隔夜风险偏好共振"
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 +0.37%",
-      "contribution": 2.2,
+      "value": "富时 A50 +0.61%",
+      "contribution": 3.7,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.7102 (-0.03%) / DXY 105.96 (-0.12%)",
+      "value": "USD/CNH 6.7081 (-0.06%) / DXY 106.02 (-0.05%)",
       "contribution": 1.0,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
@@ -57,8 +57,8 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 2 / 风险词 4",
-      "contribution": -4,
+      "value": "正向词 2 / 风险词 2",
+      "contribution": 0,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
@@ -67,19 +67,25 @@
   ],
   "news_tone": {
     "positive_hits": 2,
-    "negative_hits": 4,
-    "score": -4
+    "negative_hits": 2,
+    "score": 0
   },
   "news": [
     {
+      "title": "在全球收紧政策升温之际，日本央行将利率上调至31年高点。比特币几乎未动。",
+      "source": "Moomoo",
+      "published": "Fri, 18 Dec 2026 07:52:10 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTXFvQWdET0h5cXA2YjFUMWxRS0xOS1dTNkVLb3Ryd1EzcGFfSGVTOVllT3Nyd1lhTVV4R1ZPSUVfdHh2NG8zdEszMU9SamM2OVhJWHJTcmZYakdoVWM5LWg3WElMNGNxc180RzNjaV9pVkhRSWt4VC1nU296U3JOVFRNaHd3ZHZ0UFhjMFJWbFpLNjdNa293YWdJRUxmM0hjeDNF?oc=5"
+    },
+    {
       "title": "12月18日财经早餐：科技股反弹，半导体两日暴涨15%，美元跳水、黄金重返3700附近，油价因中东警报飙升",
-      "source": "汇通财经",
-      "published": "Thu, 17 Dec 2026 22:40:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DUUVSN1htM0syRWQ3Yk1TdEI3TkdJdTN5cGpWMTVqS042eDBJcERXUW56YlJQb0JpclEzZGFhM05MVHZfWThZVlJCTjZuVnJlaWxqb1ljOXkwdk0?oc=5"
+      "source": "中金在线",
+      "published": "Fri, 18 Dec 2026 01:59:05 GMT",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lZDF6VW9GT3JFSHFHQmRoRTFDV3hacDRja2thUXl0RTVQUEMyaVFxVnJpYnJiRkJza0xrbHFCR053UHlrQ3d0RHRPaklhVGU5UlJfWWxNTm5oM2dWYmVoQjRaRmpvMGkxWDIyRmRR?oc=5"
     },
     {
       "title": "华盛早报｜美股全线狂飙！纳指飙升逾4%，英伟达领升12%；特朗普再度喊话美联储降息；英伟达拟与云厂商分享GPU租赁收入港美股资讯",
-      "source": "www.hstong.com",
+      "source": "华盛通",
       "published": "Fri, 18 Dec 2026 00:20:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EZmluV3MxUU5JVmFRdm5hX1kxWGl6SUtNZFJUTHZKMUI1eWFFMnI4cS1pQ1FFQlAxRmFHVGRNN1JWY2V4dkZPRXlnZk1HMlhFcmlwaDdSYTBBU21ZUVVBX2xn?oc=5"
     },
@@ -90,16 +96,10 @@
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wUVFFLUQ4OGQ3UjViX2hKZl9obGlXaXBLQnFzekk3VjZjSGFmd0Fienh2Tk50NmNXUVIyU1RUVDNYZS03bWZUM1Y5SzFRR00?oc=5"
     },
     {
-      "title": "黄金跌破关键枢轴：美联储1月加息概率82%，多头还能撑多久？",
-      "source": "Moomoo",
-      "published": "Thu, 17 Dec 2026 19:40:03 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1STm5uNk9tSFpWbGpKaGlVaVBpMWI3cWlRN25lOS1GWTh4S1JrRC1ZeWJhakx0YzFnWXY5X0xrRFU3VWdMRlhxZ3drNXBHa1ZOU2pKZ1hsTjB0MzNm?oc=5"
-    },
-    {
-      "title": "欧英日央行议息在即，高利率重塑全球资产",
-      "source": "京报网",
-      "published": "Thu, 17 Dec 2026 03:08:39 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LZHprVDgyQlBBU2tOSlh5ay1pdjQ5U3hTZDJTcnptZzZtdzVRSU9neDVpVExVYkVZZ3pKaThRb3RZM0NjNl9ndkhJU2lkcUNwbUQyak9KekFuRnFmNmc?oc=5"
+      "title": "报！昨晚美股大涨，英伟达大涨11.75% ​",
+      "source": "手机新浪网",
+      "published": "Fri, 18 Dec 2026 00:41:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA0cWhPbXJlOVIwNXBwQUtyUWZXRl9iM1VRMXY2VEFpTHZ5Q0l2NjBYcEp5cHBQYWFIeUZ5b2c0bEpuUndxVWJxZW03U2hVYkQtUlFRdk9BNVlHdUlWaTdlVjBfZw?oc=5"
     },
     {
       "title": "ATFX:英央行与欧央行晚间决议 预期双双加息25基点",
@@ -108,23 +108,23 @@
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb3hoZTJZQUFRSEoxOVRTV0h4Wkg1Z2FxZ1ZnelZVek9yRUEwNXpIUDkxSzJCaURLWHc1Y3dZYkE2cWNtN1RlZWptWTNJZjJmaGI0VDdkSVBWWVE2WWFfRHJ1aFlmRl9DQmxzQjdhRTJMQkh5QXo3TS0zVEs1eXFzVTBIZ0tPX3RvUnhQb0hUTm0xNU1tQ0ZkalVWVkQ?oc=5"
     },
     {
-      "title": "美光财报前夕，AI交易回暖，纳指100涨2%，英伟达大涨6%，美债下跌，原油大涨",
-      "source": "Sohu",
-      "published": "Thu, 17 Dec 2026 08:50:28 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWTJzdDl2cUNiRUdjZnQ2Tzh2WDBiSC1STWJ5NktLUmNjSUNVdHFZX2R4X0d5UnVwaXJaUm81UzZ5N08xOFp2eWwzU0F2ZGllX0pqSjAzSkdrUzJuS1FnRXZtbTdWNjhSZXVtSE9uVHlMQVNBZjdKYXNXTXlHTGJRVnd1WGRQUmlX?oc=5"
+      "title": "黄金跌破关键枢轴：美联储1月加息概率82%，多头还能撑多久？",
+      "source": "Moomoo",
+      "published": "Thu, 17 Dec 2026 19:40:03 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1STm5uNk9tSFpWbGpKaGlVaVBpMWI3cWlRN25lOS1GWTh4S1JrRC1ZeWJhakx0YzFnWXY5X0xrRFU3VWdMRlhxZ3drNXBHa1ZOU2pKZ1hsTjB0MzNm?oc=5"
     },
     {
-      "title": "【黄金收评】黄金又遭抛售！金价重挫逾40美元金银盯住关键技术价位_金市直播",
-      "source": "黄金网",
-      "published": "Thu, 17 Dec 2026 01:46:02 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtUHhsZ0pxay1KSEVMWDVCbTVHQUYxU2JXWWVrRnRpSXdZMmhBOElTTjVfZ2NYSW5hZGpnQzZ1V1c3U2duNjVxQlJfQV83WE9NSm5Yd3RUUVBWT3VwVHZjdU1NeVJYd1ZHUnc?oc=5"
+      "title": "71 天亏损18.1 万亿美元，科技股为何成了“双刃剑”？|雷·达里奥|美联储|高盛|科技股_新浪新闻",
+      "source": "手机新浪网",
+      "published": "Thu, 17 Dec 2026 22:59:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83ZU9KUHNYUFBTWTZVV2FoNHBqd3Nnd3VwOU1tUHliTmlJbFR0THRqZHRNbF9WaDZ4aUI1dUU0dHdYWDZXenQwdWZyeHQzQURQZzlFU0hnN0QwWHh6ZG5BdHVNTQ?oc=5"
     }
   ],
   "events": [
     {
       "key": "central_bank",
       "label": "央行与利率",
-      "headline_count": 4,
+      "headline_count": 5,
       "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
       "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
       "watch": [
@@ -137,74 +137,34 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "105.96 / -0.12%",
+          "value": "106.02 / -0.05%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.7102 / -0.03%",
+          "value": "6.7081 / -0.06%",
           "state": "fresh"
         }
       ],
       "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
       "headlines": [
         {
+          "title": "在全球收紧政策升温之际，日本央行将利率上调至31年高点。比特币几乎未动。",
+          "source": "Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTXFvQWdET0h5cXA2YjFUMWxRS0xOS1dTNkVLb3Ryd1EzcGFfSGVTOVllT3Nyd1lhTVV4R1ZPSUVfdHh2NG8zdEszMU9SamM2OVhJWHJTcmZYakdoVWM5LWg3WElMNGNxc180RzNjaV9pVkhRSWt4VC1nU296U3JOVFRNaHd3ZHZ0UFhjMFJWbFpLNjdNa293YWdJRUxmM0hjeDNF?oc=5"
+        },
+        {
           "title": "华盛早报｜美股全线狂飙！纳指飙升逾4%，英伟达领升12%；特朗普再度喊话美联储降息；英伟达拟与云厂商分享GPU租赁收入港美股资讯",
-          "source": "www.hstong.com",
+          "source": "华盛通",
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EZmluV3MxUU5JVmFRdm5hX1kxWGl6SUtNZFJUTHZKMUI1eWFFMnI4cS1pQ1FFQlAxRmFHVGRNN1JWY2V4dkZPRXlnZk1HMlhFcmlwaDdSYTBBU21ZUVVBX2xn?oc=5"
-        },
-        {
-          "title": "黄金跌破关键枢轴：美联储1月加息概率82%，多头还能撑多久？",
-          "source": "Moomoo",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1STm5uNk9tSFpWbGpKaGlVaVBpMWI3cWlRN25lOS1GWTh4S1JrRC1ZeWJhakx0YzFnWXY5X0xrRFU3VWdMRlhxZ3drNXBHa1ZOU2pKZ1hsTjB0MzNm?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "commodities",
-      "label": "商品与成本",
-      "headline_count": 4,
-      "macro_path": "商品价格 → 输入成本与通胀预期 → 企业利润分配",
-      "a_share_lens": "能源、化工、有色、航空运输与中下游成本敏感行业",
-      "watch": [
-        {
-          "code": "WTI",
-          "label": "原油",
-          "value": "80.40 / -0.63%",
-          "state": "fresh"
-        },
-        {
-          "code": "GOLD",
-          "label": "黄金",
-          "value": "3,725.28 / -0.25%",
-          "state": "fresh"
-        },
-        {
-          "code": "US10Y",
-          "label": "美债10Y",
-          "value": "4.94%",
-          "state": "stale"
-        }
-      ],
-      "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
-      "headlines": [
-        {
-          "title": "12月18日财经早餐：科技股反弹，半导体两日暴涨15%，美元跳水、黄金重返3700附近，油价因中东警报飙升",
-          "source": "汇通财经",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DUUVSN1htM0syRWQ3Yk1TdEI3TkdJdTN5cGpWMTVqS042eDBJcERXUW56YlJQb0JpclEzZGFhM05MVHZfWThZVlJCTjZuVnJlaWxqb1ljOXkwdk0?oc=5"
-        },
-        {
-          "title": "黄金跌破关键枢轴：美联储1月加息概率82%，多头还能撑多久？",
-          "source": "Moomoo",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1STm5uNk9tSFpWbGpKaGlVaVBpMWI3cWlRN25lOS1GWTh4S1JrRC1ZeWJhakx0YzFnWXY5X0xrRFU3VWdMRlhxZ3drNXBHa1ZOU2pKZ1hsTjB0MzNm?oc=5"
         }
       ]
     },
     {
       "key": "technology",
       "label": "科技与产业",
-      "headline_count": 3,
+      "headline_count": 4,
       "macro_path": "科技盈利与估值 → 全球成长风格 → 风险偏好扩散",
       "a_share_lens": "半导体、算力、通信与其他高估值成长方向",
       "watch": [
@@ -217,7 +177,7 @@
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,736.40 / +0.37%",
+          "value": "12,766.88 / +0.61%",
           "state": "fresh"
         },
         {
@@ -231,13 +191,53 @@
       "headlines": [
         {
           "title": "12月18日财经早餐：科技股反弹，半导体两日暴涨15%，美元跳水、黄金重返3700附近，油价因中东警报飙升",
-          "source": "汇通财经",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DUUVSN1htM0syRWQ3Yk1TdEI3TkdJdTN5cGpWMTVqS042eDBJcERXUW56YlJQb0JpclEzZGFhM05MVHZfWThZVlJCTjZuVnJlaWxqb1ljOXkwdk0?oc=5"
+          "source": "中金在线",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lZDF6VW9GT3JFSHFHQmRoRTFDV3hacDRja2thUXl0RTVQUEMyaVFxVnJpYnJiRkJza0xrbHFCR053UHlrQ3d0RHRPaklhVGU5UlJfWWxNTm5oM2dWYmVoQjRaRmpvMGkxWDIyRmRR?oc=5"
         },
         {
           "title": "华盛早报｜美股全线狂飙！纳指飙升逾4%，英伟达领升12%；特朗普再度喊话美联储降息；英伟达拟与云厂商分享GPU租赁收入港美股资讯",
-          "source": "www.hstong.com",
+          "source": "华盛通",
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EZmluV3MxUU5JVmFRdm5hX1kxWGl6SUtNZFJUTHZKMUI1eWFFMnI4cS1pQ1FFQlAxRmFHVGRNN1JWY2V4dkZPRXlnZk1HMlhFcmlwaDdSYTBBU21ZUVVBX2xn?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "commodities",
+      "label": "商品与成本",
+      "headline_count": 2,
+      "macro_path": "商品价格 → 输入成本与通胀预期 → 企业利润分配",
+      "a_share_lens": "能源、化工、有色、航空运输与中下游成本敏感行业",
+      "watch": [
+        {
+          "code": "WTI",
+          "label": "原油",
+          "value": "80.52 / -0.49%",
+          "state": "fresh"
+        },
+        {
+          "code": "GOLD",
+          "label": "黄金",
+          "value": "3,687.73 / -1.26%",
+          "state": "fresh"
+        },
+        {
+          "code": "US10Y",
+          "label": "美债10Y",
+          "value": "4.94%",
+          "state": "stale"
+        }
+      ],
+      "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
+      "headlines": [
+        {
+          "title": "12月18日财经早餐：科技股反弹，半导体两日暴涨15%，美元跳水、黄金重返3700附近，油价因中东警报飙升",
+          "source": "中金在线",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lZDF6VW9GT3JFSHFHQmRoRTFDV3hacDRja2thUXl0RTVQUEMyaVFxVnJpYnJiRkJza0xrbHFCR053UHlrQ3d0RHRPaklhVGU5UlJfWWxNTm5oM2dWYmVoQjRaRmpvMGkxWDIyRmRR?oc=5"
+        },
+        {
+          "title": "黄金跌破关键枢轴：美联储1月加息概率82%，多头还能撑多久？",
+          "source": "Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1STm5uNk9tSFpWbGpKaGlVaVBpMWI3cWlRN25lOS1GWTh4S1JrRC1ZeWJhakx0YzFnWXY5X0xrRFU3VWdMRlhxZ3drNXBHa1ZOU2pKZ1hsTjB0MzNm?oc=5"
         }
       ]
     },
@@ -251,19 +251,19 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "105.96 / -0.12%",
+          "value": "106.02 / -0.05%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.7102 / -0.03%",
+          "value": "6.7081 / -0.06%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,736.40 / +0.37%",
+          "value": "12,766.88 / +0.61%",
           "state": "fresh"
         }
       ],
@@ -271,13 +271,13 @@
       "headlines": [
         {
           "title": "12月18日财经早餐：科技股反弹，半导体两日暴涨15%，美元跳水、黄金重返3700附近，油价因中东警报飙升",
-          "source": "汇通财经",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DUUVSN1htM0syRWQ3Yk1TdEI3TkdJdTN5cGpWMTVqS042eDBJcERXUW56YlJQb0JpclEzZGFhM05MVHZfWThZVlJCTjZuVnJlaWxqb1ljOXkwdk0?oc=5"
+          "source": "中金在线",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lZDF6VW9GT3JFSHFHQmRoRTFDV3hacDRja2thUXl0RTVQUEMyaVFxVnJpYnJiRkJza0xrbHFCR053UHlrQ3d0RHRPaklhVGU5UlJfWWxNTm5oM2dWYmVoQjRaRmpvMGkxWDIyRmRR?oc=5"
         },
         {
-          "title": "【黄金收评】黄金又遭抛售！金价重挫逾40美元金银盯住关键技术价位_金市直播",
-          "source": "黄金网",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtUHhsZ0pxay1KSEVMWDVCbTVHQUYxU2JXWWVrRnRpSXdZMmhBOElTTjVfZ2NYSW5hZGpnQzZ1V1c3U2duNjVxQlJfQV83WE9NSm5Yd3RUUVBWT3VwVHZjdU1NeVJYd1ZHUnc?oc=5"
+          "title": "71 天亏损18.1 万亿美元，科技股为何成了“双刃剑”？|雷·达里奥|美联储|高盛|科技股_新浪新闻",
+          "source": "手机新浪网",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83ZU9KUHNYUFBTWTZVV2FoNHBqd3Nnd3VwOU1tUHliTmlJbFR0THRqZHRNbF9WaDZ4aUI1dUU0dHdYWDZXenQwdWZyeHQzQURQZzlFU0hnN0QwWHh6ZG5BdHVNTQ?oc=5"
         }
       ]
     },
@@ -297,13 +297,13 @@
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,725.28 / -0.25%",
+          "value": "3,687.73 / -1.26%",
           "state": "fresh"
         },
         {
           "code": "WTI",
           "label": "原油",
-          "value": "80.40 / -0.63%",
+          "value": "80.52 / -0.49%",
           "state": "fresh"
         }
       ],
@@ -311,8 +311,43 @@
       "headlines": [
         {
           "title": "12月18日财经早餐：科技股反弹，半导体两日暴涨15%，美元跳水、黄金重返3700附近，油价因中东警报飙升",
-          "source": "汇通财经",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DUUVSN1htM0syRWQ3Yk1TdEI3TkdJdTN5cGpWMTVqS042eDBJcERXUW56YlJQb0JpclEzZGFhM05MVHZfWThZVlJCTjZuVnJlaWxqb1ljOXkwdk0?oc=5"
+          "source": "中金在线",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lZDF6VW9GT3JFSHFHQmRoRTFDV3hacDRja2thUXl0RTVQUEMyaVFxVnJpYnJiRkJza0xrbHFCR053UHlrQ3d0RHRPaklhVGU5UlJfWWxNTm5oM2dWYmVoQjRaRmpvMGkxWDIyRmRR?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "domestic_policy",
+      "label": "国内政策与需求",
+      "headline_count": 1,
+      "macro_path": "国内政策预期 → 信用与需求 → 盈利修复和风险溢价",
+      "a_share_lens": "金融地产、基建、消费与顺周期方向",
+      "watch": [
+        {
+          "code": "A50",
+          "label": "富时A50",
+          "value": "12,766.88 / +0.61%",
+          "state": "fresh"
+        },
+        {
+          "code": "HSI",
+          "label": "恒生指数",
+          "value": "21,945.69 / +0.33%",
+          "state": "fresh"
+        },
+        {
+          "code": "USDCNH",
+          "label": "USD/CNH",
+          "value": "6.7081 / -0.06%",
+          "state": "fresh"
+        }
+      ],
+      "invalidation": "失效条件：若 A50、港股与人民币均未改善，政策标题仍需等待价格和数据验证。",
+      "headlines": [
+        {
+          "title": "在全球收紧政策升温之际，日本央行将利率上调至31年高点。比特币几乎未动。",
+          "source": "Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTXFvQWdET0h5cXA2YjFUMWxRS0xOS1dTNkVLb3Ryd1EzcGFfSGVTOVllT3Nyd1lhTVV4R1ZPSUVfdHh2NG8zdEszMU9SamM2OVhJWHJTcmZYakdoVWM5LWg3WElMNGNxc180RzNjaV9pVkhRSWt4VC1nU296U3JOVFRNaHd3ZHZ0UFhjMFJWbFpLNjdNa293YWdJRUxmM0hjeDNF?oc=5"
         }
       ]
     }
