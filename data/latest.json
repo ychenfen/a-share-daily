@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19 17:35",
+  "generated_at": "2026-12-19 21:09",
   "status": {
     "schema_version": 1,
-    "checked_at": "2026-12-19 17:35",
-    "slot": "midday",
-    "slot_label": "午间脉搏",
+    "checked_at": "2026-12-19 21:09",
+    "slot": "close",
+    "slot_label": "收盘快照",
     "target_date": "2026-12-19",
     "market_data_date": "2026-12-18",
     "market_state": "non_trading",
@@ -15,7 +15,7 @@
   },
   "global": {
     "schema_version": 1,
-    "generated_at": "2026-12-19 17:35",
+    "generated_at": "2026-12-19 21:09",
     "markets": [
       {
         "code": "SPX",
@@ -195,12 +195,12 @@
   },
   "analysis": {
     "schema_version": 1,
-    "generated_at": "2026-12-19 17:35",
-    "score": -1,
-    "stance": "中性等待",
-    "color": "#8c959f",
+    "generated_at": "2026-12-19 21:09",
+    "score": -7,
+    "stance": "谨慎防守",
+    "color": "#3b9b68",
     "confidence": "中",
-    "summary": "多空线索接近平衡，等待价格、宽度或宏观压力出现更清晰方向。",
+    "summary": "外部或内部风险信号偏多，短期更适合提高验证门槛。",
     "signals": [
       {
         "label": "A股动量",
@@ -252,20 +252,26 @@
       },
       {
         "label": "新闻语气",
-        "value": "正向词 2 / 风险词 2",
-        "contribution": 0,
+        "value": "正向词 1 / 风险词 4",
+        "contribution": -6,
         "note": "标题关键词只做低权重提示，不代替事实核验"
       }
     ],
     "advice": [
-      "减少方向性预判，优先记录关键阈值被突破后的跟随信号。"
+      "降低追涨优先级，重点观察 VIX、长端利率和跌停扩散是否继续恶化。"
     ],
     "news_tone": {
-      "positive_hits": 2,
-      "negative_hits": 2,
-      "score": 0
+      "positive_hits": 1,
+      "negative_hits": 4,
+      "score": -6
     },
     "news": [
+      {
+        "title": "全球央行“各行其道”",
+        "source": "东方财富",
+        "published": "Fri, 18 Dec 2026 23:09:30 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCalJIb3N1TkU3REQzS0ZmcGkyVnlraW1KYWtXUmt3ZGdmQzZCNkZ0NnJwM1NZYUozLVhtTk9XbC1CR1JzZU8zSE55dVUtRkJsTWZGTnNiaVVYMW91S2N4RnFfNA?oc=5"
+      },
       {
         "title": "黄金不再避险：油价涨它跌得最狠，负相关超所有资产|美联储|黄金|原油|负相关_新浪新闻",
         "source": "手机新浪网",
@@ -279,47 +285,41 @@
         "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xYWJmZ3hoYy1ITnRJNU9QOXItVS1nVm9BNWNLcjJ4MzdKRjdXV3UwLTlGc3F6UmYyR1cwZ0p0dnhNOFNKMVNfTHN3?oc=5"
       },
       {
-        "title": "晚报丨今夜7.6万亿美元期权到期；全球市场年底或迎1400亿美元买盘；华尔街大砍美光目标价，股价盘前跌近6%；伯恩斯坦称英伟达当“包租公”比“卖铲人”更赚钱",
-        "source": "21财经",
-        "published": "Fri, 18 Dec 2026 11:01:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQanhLcGVSWWVwZmFHT1BTNmpwZUNLcGctT0E2Y0RoRXk0Q1FQRkRnN3lKcGQ1X0lJNXhSX2ttdGRmUWJ5Q19IQkFXRkxmUzdEWm5jaGxfamxKbXpwX0FJeWxoMzNnbFBOWjdELWlUZ0VNNjJBQnYzZzF5OHh4a1QwQlVDZkQ5X21VNG54WA?oc=5"
-      },
-      {
         "title": "加美财经解释：日本央行加息，全球市场为何担心日元套息交易逆转？",
         "source": "加美财经",
         "published": "Fri, 18 Dec 2026 16:38:02 GMT",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YbmNYMHc0aFRHdDFja0N0anZUdUpKVC1Kem12eHJmeGVjUkd6TEJheVpFc2F6WlRkNGFKWDRqU2RNOF9hamFSWkJ2WUJhbDY4T09VMkxlVGpRQQ?oc=5"
       },
       {
-        "title": "美股前瞻|三大股指期货涨跌不一 美光绩后下挫拖累AI硬件股 史上最大“三巫日”今晚驾到_大风号",
-        "source": "凤凰网",
-        "published": "Fri, 18 Dec 2026 12:14:39 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1lZGZBZ04tMmRZQkpkQjM1UmpBQ0xyZnlxcHczVUJ3bWd4Um5iSDU3VzJBWEdiaG5MSFEyLTRnVjVodmE3cm9HellnMXE?oc=5"
+        "title": "晚报丨今夜7.6万亿美元期权到期；全球市场年底或迎1400亿美元买盘；华尔街大砍美光目标价，股价盘前跌近6%；伯恩斯坦称英伟达当“包租公”比“卖铲人”更赚钱",
+        "source": "东方财富",
+        "published": "Fri, 18 Dec 2026 14:19:05 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xOE5ieTNMSlhIWkt5eHdGbmE2dDUzX2dyUjktWVo1MEpJWDhTWmUtZGliRzdpTXlRZnVoc1ZIYlFYSURuMm5ERkJsOTlHUThoZGxtazZKUkRKRUc1c19vU29Ndw?oc=5"
+      },
+      {
+        "title": "离正常水平还远，但信心回升给了美联储加息减压|密歇根大学|美联储|消费者信心指数|通胀预期_新浪新闻",
+        "source": "手机新浪网",
+        "published": "Sat, 19 Dec 2026 07:59:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SbThsTGppbnJMQ1JlWjBOY1RmZUNmTWpZYzRzYWx0RVAwbUtpcDlpZDhWX0pyYTNHdUxuTXd2c0NMWl9fNWQxclJ0MTl5a2tvbXdhRGUzaVNqUzNCcFN5VllfOA?oc=5"
+      },
+      {
+        "title": "美联储只是开始！全球三大央行本周恐接连加息",
+        "source": "FX168财经",
+        "published": "Fri, 18 Dec 2026 13:57:57 GMT",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS09PcGhfVkpCZDlLREc5TFpsX0FFSUdRTzFqMExva1o2SEYwYTR0Ynk0U2RtaVFrc0lCVm1aYlFfSnlyVlZwZFM0OEx1WnZxS3Bfc0dIY2d4dEowOXdlZkkxY3laY3U2eFRPVFVWNGY3VXJNU2w3bWVhc3VKZVFnc04zQks?oc=5"
       },
       {
         "title": "黄金跌去16.4%，别把技术性反弹当成趋势反转|美联储|瑞银|道富|央行|黄金|ETF_新浪新闻",
         "source": "手机新浪网",
         "published": "Fri, 18 Dec 2026 23:57:00 GMT",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDc3F0X3FPZUV0cHVwTldVTWdrYlAtWnlNejlmTTlJbWNCQl93Vmg4OHJMMEp6VTZzSlRVUHVlZnlramtBNmRuZXJPLXpJTmFnbDhwYUxKY3h4RENpYkdGNmlnSQ?oc=5"
-      },
-      {
-        "title": "全球央行加息潮落地、宏观真空期撞上圣诞节：比特币会破新低吗？-新闻资讯",
-        "source": "www.cngold.com.cn",
-        "published": "Fri, 18 Dec 2026 10:24:16 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPTlNQVHdkUjlNNWM2cTNqSXJLSmhhWmF0YVB4RzQ4SG1qUVptZm0xZmlRdUdZakFLanpxZ3ZObVZQd0RCME5QOHk5NU9KbnliMHJzaUd0Sk5Kd3U0UUE?oc=5"
-      },
-      {
-        "title": "亚股全日多数走高 整体涨势明显弱于隔夜美股",
-        "source": "Newswav",
-        "published": "Fri, 18 Dec 2026 09:37:48 GMT",
-        "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPQllYNmNMSE1rdjhHZkFub0c4Wk5RT3BrNXRGSGFBanQxa2lXMThoUGM2NVFfM2xzaFNMS25ReFZxV2dwbm5jQUFyZjVRNUpjeDhKeW5GdHdXeF85WGVRR1BuYUdVZ1BJb0ZPV3Fpd3g5TEZsNGNPNmwzb01aeWRzVzAza1Z2VS1lajZMNk1ZS0JWNkc2M3ZwMXBpdmFSbHhwOHd6aVFqai15cmFTMmFNM3licHI0R2haQ0pfOHVhTFA5R2oxVlJhN2pwZUFha1hZdnFmV0kyUHA5em9fTjJDdVkwVUhSV3RtYWY1b25fTVBvWVJJQTNxUkFIR1RrQ1JfQ0RkTDBQZUNJVGVuc3A4dER1QnRZUGl6THRIYjY3SUY3X2s2UVp0ZzZyd3k5ZzJxaDhoUU1LR043bkszcFJCdmJpNlA?oc=5"
       }
     ],
     "events": [
       {
         "key": "central_bank",
         "label": "央行与利率",
-        "headline_count": 4,
+        "headline_count": 6,
         "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
         "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
         "watch": [
@@ -345,14 +345,14 @@
         "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
         "headlines": [
           {
+            "title": "全球央行“各行其道”",
+            "source": "东方财富",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCalJIb3N1TkU3REQzS0ZmcGkyVnlraW1KYWtXUmt3ZGdmQzZCNkZ0NnJwM1NZYUozLVhtTk9XbC1CR1JzZU8zSE55dVUtRkJsTWZGTnNiaVVYMW91S2N4RnFfNA?oc=5"
+          },
+          {
             "title": "黄金不再避险：油价涨它跌得最狠，负相关超所有资产|美联储|黄金|原油|负相关_新浪新闻",
             "source": "手机新浪网",
             "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WTGxHTFVvSmFDampkdk5WWENhYTJRME1GSnNlSWpwUFlZR290em1mWEJ1Uk9PMHY4bk5ja0oxQkNTRFd1cjNkWTY1Q3BEaDRVSUtGTVY1OGMzWUFJN0d0WjBkVQ?oc=5"
-          },
-          {
-            "title": "加美财经解释：日本央行加息，全球市场为何担心日元套息交易逆转？",
-            "source": "加美财经",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YbmNYMHc0aFRHdDFja0N0anZUdUpKVC1Kem12eHJmeGVjUkd6TEJheVpFc2F6WlRkNGFKWDRqU2RNOF9hamFSWkJ2WUJhbDY4T09VMkxlVGpRQQ?oc=5"
           }
         ]
       },
@@ -397,6 +397,41 @@
         ]
       },
       {
+        "key": "inflation",
+        "label": "通胀与就业",
+        "headline_count": 1,
+        "macro_path": "通胀与就业数据 → 降息路径与实际利率 → 估值折现率",
+        "a_share_lens": "成长估值、可选消费、资源品与利率敏感板块",
+        "watch": [
+          {
+            "code": "US10Y",
+            "label": "美债10Y",
+            "value": "4.94%",
+            "state": "stale"
+          },
+          {
+            "code": "DXY",
+            "label": "美元指数",
+            "value": "106.44 / +0.34%",
+            "state": "fresh"
+          },
+          {
+            "code": "NDX",
+            "label": "纳斯达克",
+            "value": "24,888.18 / +1.92%",
+            "state": "fresh"
+          }
+        ],
+        "invalidation": "失效条件：若实际利率与美元反向运行，单条数据不应直接外推为持续风格切换。",
+        "headlines": [
+          {
+            "title": "离正常水平还远，但信心回升给了美联储加息减压|密歇根大学|美联储|消费者信心指数|通胀预期_新浪新闻",
+            "source": "手机新浪网",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SbThsTGppbnJMQ1JlWjBOY1RmZUNmTWpZYzRzYWx0RVAwbUtpcDlpZDhWX0pyYTNHdUxuTXd2c0NMWl9fNWQxclJ0MTl5a2tvbXdhRGUzaVNqUzNCcFN5VllfOA?oc=5"
+          }
+        ]
+      },
+      {
         "key": "technology",
         "label": "科技与产业",
         "headline_count": 1,
@@ -426,8 +461,8 @@
         "headlines": [
           {
             "title": "晚报丨今夜7.6万亿美元期权到期；全球市场年底或迎1400亿美元买盘；华尔街大砍美光目标价，股价盘前跌近6%；伯恩斯坦称英伟达当“包租公”比“卖铲人”更赚钱",
-            "source": "21财经",
-            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQanhLcGVSWWVwZmFHT1BTNmpwZUNLcGctT0E2Y0RoRXk0Q1FQRkRnN3lKcGQ1X0lJNXhSX2ttdGRmUWJ5Q19IQkFXRkxmUzdEWm5jaGxfamxKbXpwX0FJeWxoMzNnbFBOWjdELWlUZ0VNNjJBQnYzZzF5OHh4a1QwQlVDZkQ5X21VNG54WA?oc=5"
+            "source": "东方财富",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xOE5ieTNMSlhIWkt5eHdGbmE2dDUzX2dyUjktWVo1MEpJWDhTWmUtZGliRzdpTXlRZnVoc1ZIYlFYSURuMm5ERkJsOTlHUThoZGxtazZKUkRKRUc1c19vU29Ndw?oc=5"
           }
         ]
       },
@@ -461,8 +496,43 @@
         "headlines": [
           {
             "title": "晚报丨今夜7.6万亿美元期权到期；全球市场年底或迎1400亿美元买盘；华尔街大砍美光目标价，股价盘前跌近6%；伯恩斯坦称英伟达当“包租公”比“卖铲人”更赚钱",
-            "source": "21财经",
-            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQanhLcGVSWWVwZmFHT1BTNmpwZUNLcGctT0E2Y0RoRXk0Q1FQRkRnN3lKcGQ1X0lJNXhSX2ttdGRmUWJ5Q19IQkFXRkxmUzdEWm5jaGxfamxKbXpwX0FJeWxoMzNnbFBOWjdELWlUZ0VNNjJBQnYzZzF5OHh4a1QwQlVDZkQ5X21VNG54WA?oc=5"
+            "source": "东方财富",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xOE5ieTNMSlhIWkt5eHdGbmE2dDUzX2dyUjktWVo1MEpJWDhTWmUtZGliRzdpTXlRZnVoc1ZIYlFYSURuMm5ERkJsOTlHUThoZGxtazZKUkRKRUc1c19vU29Ndw?oc=5"
+          }
+        ]
+      },
+      {
+        "key": "domestic_policy",
+        "label": "国内政策与需求",
+        "headline_count": 1,
+        "macro_path": "国内政策预期 → 信用与需求 → 盈利修复和风险溢价",
+        "a_share_lens": "金融地产、基建、消费与顺周期方向",
+        "watch": [
+          {
+            "code": "A50",
+            "label": "富时A50",
+            "value": "12,805.42 / +0.23%",
+            "state": "fresh"
+          },
+          {
+            "code": "HSI",
+            "label": "恒生指数",
+            "value": "22,006.64 / +0.61%",
+            "state": "fresh"
+          },
+          {
+            "code": "USDCNH",
+            "label": "USD/CNH",
+            "value": "6.7109 / -0.02%",
+            "state": "fresh"
+          }
+        ],
+        "invalidation": "失效条件：若 A50、港股与人民币均未改善，政策标题仍需等待价格和数据验证。",
+        "headlines": [
+          {
+            "title": "离正常水平还远，但信心回升给了美联储加息减压|密歇根大学|美联储|消费者信心指数|通胀预期_新浪新闻",
+            "source": "手机新浪网",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SbThsTGppbnJMQ1JlWjBOY1RmZUNmTWpZYzRzYWx0RVAwbUtpcDlpZDhWX0pyYTNHdUxuTXd2c0NMWl9fNWQxclJ0MTl5a2tvbXdhRGUzaVNqUzNCcFN5VllfOA?oc=5"
           }
         ]
       }
@@ -472,11 +542,11 @@
   },
   "scorecard": {
     "schema_version": 1,
-    "generated_at": "2026-12-19 17:35",
+    "generated_at": "2026-12-19 21:09",
     "method": "真实运行信号的前向检验；不使用回填的全球与新闻数据伪造历史成绩。",
     "status": "ready",
     "minimum_samples": 20,
-    "signal_count": 452,
+    "signal_count": 453,
     "matured_1d": 446,
     "directional_1d": 393,
     "hit_rate_1d": 44.8,
@@ -513,14 +583,39 @@
       }
     ],
     "current": {
-      "captured_at": "2026-12-19 17:35",
-      "slot": "midday",
-      "score": "-1",
-      "stance": "中性等待",
+      "captured_at": "2026-12-19 21:09",
+      "slot": "close",
+      "score": "-7",
+      "stance": "谨慎防守",
       "confidence": "中",
       "health": "markets,us10y,vix"
     },
     "recent": [
+      {
+        "captured_at": "2026-12-19 21:09",
+        "slot": "close",
+        "signal_date": "2026-12-19",
+        "market_asof_date": "2026-12-18",
+        "score": "-7",
+        "stance": "谨慎防守",
+        "confidence": "中",
+        "sh_close": "3619.74",
+        "sh_pct": "0.10",
+        "global_avg": "1.141",
+        "a50_pct": "0.23027551659360324",
+        "usdcnh": "6.7109",
+        "usdcnh_pct": "-0.020857232245286017",
+        "dxy": "106.4397",
+        "dxy_pct": "0.3401241905788943",
+        "vix": "15.44",
+        "us10y": "4.94",
+        "health": "markets,us10y,vix",
+        "return_1d": null,
+        "return_3d": null,
+        "return_5d": null,
+        "direction": -1,
+        "hit_1d": null
+      },
       {
         "captured_at": "2026-12-19 17:35",
         "slot": "midday",
@@ -987,31 +1082,6 @@
         "usdcnh_pct": "0.13273478397042293",
         "dxy": "106.0232",
         "dxy_pct": "0.19372848905008233",
-        "vix": "15.44",
-        "us10y": "4.94",
-        "health": "markets,us10y,vix",
-        "return_1d": -0.17,
-        "return_3d": null,
-        "return_5d": null,
-        "direction": -1,
-        "hit_1d": true
-      },
-      {
-        "captured_at": "2026-12-16 10:55",
-        "slot": "close",
-        "signal_date": "2026-12-16",
-        "market_asof_date": "2026-12-16",
-        "score": "-32",
-        "stance": "防守优先",
-        "confidence": "中",
-        "sh_close": "3622.07",
-        "sh_pct": "-0.15",
-        "global_avg": "-0.7756",
-        "a50_pct": "0.19023075093171915",
-        "usdcnh": "6.7132",
-        "usdcnh_pct": "0.12080356743373599",
-        "dxy": "105.9636",
-        "dxy_pct": "0.13740547467260278",
         "vix": "15.44",
         "us10y": "4.94",
         "health": "markets,us10y,vix",
