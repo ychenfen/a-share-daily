@@ -19,7 +19,7 @@
 <a href="https://ychenfen.github.io/a-share-daily/"><img alt="A-Share Pulse 市场天气台" src="assets/social-preview.png"></a>
 
 > [!NOTE]
-> **⚪ 休市 / 未开盘** · 目标日未开市或尚未产生行情，最近交易日 2026-12-18 · 最后检查 `2026-12-20 17:41`（北京时间）
+> **⚪ 休市 / 未开盘** · 目标日未开市或尚未产生行情，最近交易日 2026-12-18 · 最后检查 `2026-12-20 21:13`（北京时间）
 
 [🌐 在线大屏](https://ychenfen.github.io/a-share-daily/) · [一键生成自己的版本](https://github.com/ychenfen/a-share-daily/generate) · [最新 JSON](data/latest.json) · [运行状态](data/status.json) · [完整历史](data/) · [数据字典](docs/DATA_SCHEMA.md) · [自动任务](https://github.com/ychenfen/a-share-daily/actions) · [讨论区](https://github.com/ychenfen/a-share-daily/discussions) · [路线图](ROADMAP.md) · [参与贡献](CONTRIBUTING.md)
 
@@ -96,7 +96,6 @@
 | --- | --- | --- | --- | --- |
 | 央行与利率（2 条） | 政策利率预期 → 美债收益率与美元 → 全球流动性 | 高估值成长、券商、地产与人民币敏感资产 | 美债10Y 4.94%（最近有效值） / 美元指数 106.44 / +0.34%（最新） / USD/CNH 6.7109 / -0.02%（最新） | 失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。 |
 | 通胀与就业（1 条） | 通胀与就业数据 → 降息路径与实际利率 → 估值折现率 | 成长估值、可选消费、资源品与利率敏感板块 | 美债10Y 4.94%（最近有效值） / 美元指数 106.44 / +0.34%（最新） / 纳斯达克 24,888.18 / +1.92%（最新） | 失效条件：若实际利率与美元反向运行，单条数据不应直接外推为持续风格切换。 |
-| 地缘与贸易（1 条） | 地缘风险 → 油金与波动率 → 通胀预期和风险偏好 | 黄金、能源、军工、航运与出口链风险敞口 | VIX 15.44（最近有效值） / 黄金 3,672.32 / -1.67%（最新） / 原油 81.10 / +0.24%（最新） | 失效条件：若 VIX、黄金和原油没有共振，事件尚未形成可交易的跨资产冲击。 |
 
 ### 研究观察
 
@@ -104,8 +103,10 @@
 
 ### 新闻雷达
 
-- [下周外盘看点丨美国PCE锁定美联储1月加息？特朗普会见以色列新总理如何影响中东](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTm1nY0NRME85UEhRd3dSVFQ1SzJXSXFscE1hdHU0NU5hcDlMdS0tZTBtc1labG12Q3ZHd1lhM0hQSXdfSy0wQnVCSDZyMktkSWNEdEk1X0dFblZWOGswc3c4aUJESVIwelliVUdHQzF6Q3MwQzdQdDY3czhMMVNDVWVHYk1tSTBN?oc=5) · Sohu
-- [下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jR0RZdzlJMmxfNHBrTFBmLVE3WlBwRU9YSUNQbE9NbzJRZkRhdDBWTWJkTDZ3d19yWU1nSjVXUGtNZ1VuUzRkNDNR?oc=5) · 全天候科技
+- [管涛：美欧日央行加息齐步走，英国央行再度落后](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XU2dEOXBReHVYX0Q3TVRybU11bTBLWEQxdldrSk1mWUhQUmtQS3ZkbGdrU3VNLXFKY0pfdEwxbm85M3RXRkpJMDBkVjFZYk1OQXRsUzdtRQ?oc=5) · 大河财立方
+- [策略周报：如何看待A股跨年行情？_趋势策略_研报](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HSVdFMUFVLW1RbUFQQlpyc0xrQTlxX0FQRDFYaFlzbW41N0J3aWR1Y0dwbk9rWEdQcjQ1amhpUmVRS3JodDkwdDBZdFNyMWxGXzdRXzBxZk9hamptclNtOGxB?oc=5) · 证券之星
+- [下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EZXZmWmVfUjRILU9ZZm1jMWpWcmp3MzcwVG1MQ3hHYWtud3VjMDNqT0x6VGp4RFQtbEVEdWx0dU8wNHU4WlMyRDJ1NVFMNjd1Z2JuSUhn?oc=5) · yeeyi
+- [本周美股行情 - 2026-12-21](https://news.google.com/rss/articles/CBMikwFBVV95cUxNSGlLUm5MX19kSmZoUl8zZlRXdUw4TVRGTnFMdkxHU05IZW9Qd29PSnJreUpocWp5UUlkVFl4UURfejZ1ejdEZzhYVzh0T05HRDJkUnVvaE1QMkF5WVJucXNhZlljSDJWZkN4WEh3QU5OblFXN1dxR3EzTnlJVlpSa0w5cG8zV2xwRnJHSTZINDNSOEU?oc=5) · TradingKey
 
 方法：透明规则评分：A股动量、市场宽度、短线情绪、外围股市、A50先行、美元与人民币、VIX、美债10Y和新闻标题低权重语气；黄金与原油只作背景，事件传导链不直接计分。
 

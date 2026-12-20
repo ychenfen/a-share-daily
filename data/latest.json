@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20 17:41",
+  "generated_at": "2026-12-20 21:13",
   "status": {
     "schema_version": 1,
-    "checked_at": "2026-12-20 17:41",
-    "slot": "midday",
-    "slot_label": "午间脉搏",
+    "checked_at": "2026-12-20 21:13",
+    "slot": "close",
+    "slot_label": "收盘快照",
     "target_date": "2026-12-20",
     "market_data_date": "2026-12-18",
     "market_state": "non_trading",
@@ -15,7 +15,7 @@
   },
   "global": {
     "schema_version": 1,
-    "generated_at": "2026-12-20 17:41",
+    "generated_at": "2026-12-20 21:13",
     "markets": [
       {
         "code": "SPX",
@@ -195,7 +195,7 @@
   },
   "analysis": {
     "schema_version": 1,
-    "generated_at": "2026-12-20 17:41",
+    "generated_at": "2026-12-20 21:13",
     "score": -5,
     "stance": "谨慎防守",
     "color": "#3b9b68",
@@ -267,16 +267,28 @@
     },
     "news": [
       {
-        "title": "下周外盘看点丨美国PCE锁定美联储1月加息？特朗普会见以色列新总理如何影响中东",
-        "source": "Sohu",
-        "published": "Sun, 20 Dec 2026 04:08:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTm1nY0NRME85UEhRd3dSVFQ1SzJXSXFscE1hdHU0NU5hcDlMdS0tZTBtc1labG12Q3ZHd1lhM0hQSXdfSy0wQnVCSDZyMktkSWNEdEk1X0dFblZWOGswc3c4aUJESVIwelliVUdHQzF6Q3MwQzdQdDY3czhMMVNDVWVHYk1tSTBN?oc=5"
+        "title": "管涛：美欧日央行加息齐步走，英国央行再度落后",
+        "source": "大河财立方",
+        "published": "Sun, 20 Dec 2026 12:39:04 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XU2dEOXBReHVYX0Q3TVRybU11bTBLWEQxdldrSk1mWUhQUmtQS3ZkbGdrU3VNLXFKY0pfdEwxbm85M3RXRkpJMDBkVjFZYk1OQXRsUzdtRQ?oc=5"
+      },
+      {
+        "title": "策略周报：如何看待A股跨年行情？_趋势策略_研报",
+        "source": "证券之星",
+        "published": "Sun, 20 Dec 2026 07:00:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HSVdFMUFVLW1RbUFQQlpyc0xrQTlxX0FQRDFYaFlzbW41N0J3aWR1Y0dwbk9rWEdQcjQ1amhpUmVRS3JodDkwdDBZdFNyMWxGXzdRXzBxZk9hamptclNtOGxB?oc=5"
       },
       {
         "title": "下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？",
-        "source": "全天候科技",
-        "published": "Sun, 20 Dec 2026 05:14:46 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jR0RZdzlJMmxfNHBrTFBmLVE3WlBwRU9YSUNQbE9NbzJRZkRhdDBWTWJkTDZ3d19yWU1nSjVXUGtNZ1VuUzRkNDNR?oc=5"
+        "source": "yeeyi",
+        "published": "Sun, 20 Dec 2026 06:43:23 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EZXZmWmVfUjRILU9ZZm1jMWpWcmp3MzcwVG1MQ3hHYWtud3VjMDNqT0x6VGp4RFQtbEVEdWx0dU8wNHU4WlMyRDJ1NVFMNjd1Z2JuSUhn?oc=5"
+      },
+      {
+        "title": "本周美股行情 - 2026-12-21",
+        "source": "TradingKey",
+        "published": "Sun, 20 Dec 2026 10:31:12 GMT",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSGlLUm5MX19kSmZoUl8zZlRXdUw4TVRGTnFMdkxHU05IZW9Qd29PSnJreUpocWp5UUlkVFl4UURfejZ1ejdEZzhYVzh0T05HRDJkUnVvaE1QMkF5WVJucXNhZlljSDJWZkN4WEh3QU5OblFXN1dxR3EzTnlJVlpSa0w5cG8zV2xwRnJHSTZINDNSOEU?oc=5"
       }
     ],
     "events": [
@@ -309,14 +321,14 @@
         "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
         "headlines": [
           {
-            "title": "下周外盘看点丨美国PCE锁定美联储1月加息？特朗普会见以色列新总理如何影响中东",
-            "source": "Sohu",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTm1nY0NRME85UEhRd3dSVFQ1SzJXSXFscE1hdHU0NU5hcDlMdS0tZTBtc1labG12Q3ZHd1lhM0hQSXdfSy0wQnVCSDZyMktkSWNEdEk1X0dFblZWOGswc3c4aUJESVIwelliVUdHQzF6Q3MwQzdQdDY3czhMMVNDVWVHYk1tSTBN?oc=5"
+            "title": "管涛：美欧日央行加息齐步走，英国央行再度落后",
+            "source": "大河财立方",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XU2dEOXBReHVYX0Q3TVRybU11bTBLWEQxdldrSk1mWUhQUmtQS3ZkbGdrU3VNLXFKY0pfdEwxbm85M3RXRkpJMDBkVjFZYk1OQXRsUzdtRQ?oc=5"
           },
           {
             "title": "下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？",
-            "source": "全天候科技",
-            "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jR0RZdzlJMmxfNHBrTFBmLVE3WlBwRU9YSUNQbE9NbzJRZkRhdDBWTWJkTDZ3d19yWU1nSjVXUGtNZ1VuUzRkNDNR?oc=5"
+            "source": "yeeyi",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EZXZmWmVfUjRILU9ZZm1jMWpWcmp3MzcwVG1MQ3hHYWtud3VjMDNqT0x6VGp4RFQtbEVEdWx0dU8wNHU4WlMyRDJ1NVFMNjd1Z2JuSUhn?oc=5"
           }
         ]
       },
@@ -350,43 +362,8 @@
         "headlines": [
           {
             "title": "下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？",
-            "source": "全天候科技",
-            "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jR0RZdzlJMmxfNHBrTFBmLVE3WlBwRU9YSUNQbE9NbzJRZkRhdDBWTWJkTDZ3d19yWU1nSjVXUGtNZ1VuUzRkNDNR?oc=5"
-          }
-        ]
-      },
-      {
-        "key": "geopolitics",
-        "label": "地缘与贸易",
-        "headline_count": 1,
-        "macro_path": "地缘风险 → 油金与波动率 → 通胀预期和风险偏好",
-        "a_share_lens": "黄金、能源、军工、航运与出口链风险敞口",
-        "watch": [
-          {
-            "code": "VIX",
-            "label": "VIX",
-            "value": "15.44",
-            "state": "stale"
-          },
-          {
-            "code": "GOLD",
-            "label": "黄金",
-            "value": "3,672.32 / -1.67%",
-            "state": "fresh"
-          },
-          {
-            "code": "WTI",
-            "label": "原油",
-            "value": "81.10 / +0.24%",
-            "state": "fresh"
-          }
-        ],
-        "invalidation": "失效条件：若 VIX、黄金和原油没有共振，事件尚未形成可交易的跨资产冲击。",
-        "headlines": [
-          {
-            "title": "下周外盘看点丨美国PCE锁定美联储1月加息？特朗普会见以色列新总理如何影响中东",
-            "source": "Sohu",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTm1nY0NRME85UEhRd3dSVFQ1SzJXSXFscE1hdHU0NU5hcDlMdS0tZTBtc1labG12Q3ZHd1lhM0hQSXdfSy0wQnVCSDZyMktkSWNEdEk1X0dFblZWOGswc3c4aUJESVIwelliVUdHQzF6Q3MwQzdQdDY3czhMMVNDVWVHYk1tSTBN?oc=5"
+            "source": "yeeyi",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EZXZmWmVfUjRILU9ZZm1jMWpWcmp3MzcwVG1MQ3hHYWtud3VjMDNqT0x6VGp4RFQtbEVEdWx0dU8wNHU4WlMyRDJ1NVFMNjd1Z2JuSUhn?oc=5"
           }
         ]
       }
@@ -396,11 +373,11 @@
   },
   "scorecard": {
     "schema_version": 1,
-    "generated_at": "2026-12-20 17:41",
+    "generated_at": "2026-12-20 21:13",
     "method": "真实运行信号的前向检验；不使用回填的全球与新闻数据伪造历史成绩。",
     "status": "ready",
     "minimum_samples": 20,
-    "signal_count": 457,
+    "signal_count": 458,
     "matured_1d": 446,
     "directional_1d": 393,
     "hit_rate_1d": 44.8,
@@ -437,14 +414,39 @@
       }
     ],
     "current": {
-      "captured_at": "2026-12-20 17:41",
-      "slot": "midday",
+      "captured_at": "2026-12-20 21:13",
+      "slot": "close",
       "score": "-5",
       "stance": "谨慎防守",
       "confidence": "中",
       "health": "markets,us10y,vix"
     },
     "recent": [
+      {
+        "captured_at": "2026-12-20 21:13",
+        "slot": "close",
+        "signal_date": "2026-12-20",
+        "market_asof_date": "2026-12-18",
+        "score": "-5",
+        "stance": "谨慎防守",
+        "confidence": "中",
+        "sh_close": "3619.74",
+        "sh_pct": "0.10",
+        "global_avg": "1.141",
+        "a50_pct": "0.23027551659360324",
+        "usdcnh": "6.7109",
+        "usdcnh_pct": "-0.020857232245286017",
+        "dxy": "106.4397",
+        "dxy_pct": "0.3401241905788943",
+        "vix": "15.44",
+        "us10y": "4.94",
+        "health": "markets,us10y,vix",
+        "return_1d": null,
+        "return_3d": null,
+        "return_5d": null,
+        "direction": -1,
+        "hit_1d": null
+      },
       {
         "captured_at": "2026-12-20 17:41",
         "slot": "midday",
@@ -911,31 +913,6 @@
         "usdcnh_pct": "0.18791666045248068",
         "dxy": "106.5948",
         "dxy_pct": "0.7339002175429155",
-        "vix": "15.44",
-        "us10y": "4.94",
-        "health": "markets,us10y,vix",
-        "return_1d": 0.1,
-        "return_3d": null,
-        "return_5d": null,
-        "direction": -1,
-        "hit_1d": false
-      },
-      {
-        "captured_at": "2026-12-17 01:54",
-        "slot": "close",
-        "signal_date": "2026-12-17",
-        "market_asof_date": "2026-12-16",
-        "score": "-30",
-        "stance": "防守优先",
-        "confidence": "中",
-        "sh_close": "3627.85",
-        "sh_pct": "0.01",
-        "global_avg": "0.341",
-        "a50_pct": "-0.030800821355236874",
-        "usdcnh": "6.7194",
-        "usdcnh_pct": "0.213270495592921",
-        "dxy": "106.6308",
-        "dxy_pct": "0.7679208302541429",
         "vix": "15.44",
         "us10y": "4.94",
         "health": "markets,us10y,vix",
