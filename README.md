@@ -19,7 +19,7 @@
 <a href="https://ychenfen.github.io/a-share-daily/"><img alt="A-Share Pulse 市场天气台" src="assets/social-preview.png"></a>
 
 > [!NOTE]
-> **⚪ 休市 / 未开盘** · 目标日未开市或尚未产生行情，最近交易日 2026-12-18 · 最后检查 `2026-12-20 15:51`（北京时间）
+> **⚪ 休市 / 未开盘** · 目标日未开市或尚未产生行情，最近交易日 2026-12-18 · 最后检查 `2026-12-20 17:41`（北京时间）
 
 [🌐 在线大屏](https://ychenfen.github.io/a-share-daily/) · [一键生成自己的版本](https://github.com/ychenfen/a-share-daily/generate) · [最新 JSON](data/latest.json) · [运行状态](data/status.json) · [完整历史](data/) · [数据字典](docs/DATA_SCHEMA.md) · [自动任务](https://github.com/ychenfen/a-share-daily/actions) · [讨论区](https://github.com/ychenfen/a-share-daily/discussions) · [路线图](ROADMAP.md) · [参与贡献](CONTRIBUTING.md)
 
@@ -48,8 +48,8 @@
 
 ![全球市场与跨市场风险温度](charts/global_dashboard.svg)
 
-> **风险温度 -1 · 中性等待**（置信度：中）
-> 多空线索接近平衡，等待价格、宽度或宏观压力出现更清晰方向。
+> **风险温度 -5 · 谨慎防守**（置信度：中）
+> 外部或内部风险信号偏多，短期更适合提高验证门槛。
 
 | 市场 | 地区 | 收盘 | 涨跌幅 |
 | --- | --- | ---: | ---: |
@@ -86,7 +86,7 @@
 | 美元与人民币 | USD/CNH 6.7109 (-0.02%) / DXY 106.44 (+0.34%) | -1.5 | 美元走弱与人民币走强通常缓解外部流动性压力 |
 | 波动压力 | VIX 15.44 | +0.0 | VIX 越高，全球避险需求通常越强 |
 | 利率压力 | 美债 10Y 4.94% | -5.0 | 长端利率偏高时压制高估值资产 |
-| 新闻语气 | 正向词 2 / 风险词 2 | +0.0 | 标题关键词只做低权重提示，不代替事实核验 |
+| 新闻语气 | 正向词 0 / 风险词 2 | -4.0 | 标题关键词只做低权重提示，不代替事实核验 |
 
 ### 事件传导链
 
@@ -96,18 +96,16 @@
 | --- | --- | --- | --- | --- |
 | 央行与利率（2 条） | 政策利率预期 → 美债收益率与美元 → 全球流动性 | 高估值成长、券商、地产与人民币敏感资产 | 美债10Y 4.94%（最近有效值） / 美元指数 106.44 / +0.34%（最新） / USD/CNH 6.7109 / -0.02%（最新） | 失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。 |
 | 通胀与就业（1 条） | 通胀与就业数据 → 降息路径与实际利率 → 估值折现率 | 成长估值、可选消费、资源品与利率敏感板块 | 美债10Y 4.94%（最近有效值） / 美元指数 106.44 / +0.34%（最新） / 纳斯达克 24,888.18 / +1.92%（最新） | 失效条件：若实际利率与美元反向运行，单条数据不应直接外推为持续风格切换。 |
-| 商品与成本（1 条） | 商品价格 → 输入成本与通胀预期 → 企业利润分配 | 能源、化工、有色、航空运输与中下游成本敏感行业 | 原油 81.10 / +0.24%（最新） / 黄金 3,672.32 / -1.67%（最新） / 美债10Y 4.94%（最近有效值） | 失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。 |
-| 国内政策与需求（1 条） | 国内政策预期 → 信用与需求 → 盈利修复和风险溢价 | 金融地产、基建、消费与顺周期方向 | 富时A50 12,805.42 / +0.23%（最新） / 恒生指数 22,006.64 / +0.61%（最新） / USD/CNH 6.7109 / -0.02%（最新） | 失效条件：若 A50、港股与人民币均未改善，政策标题仍需等待价格和数据验证。 |
+| 地缘与贸易（1 条） | 地缘风险 → 油金与波动率 → 通胀预期和风险偏好 | 黄金、能源、军工、航运与出口链风险敞口 | VIX 15.44（最近有效值） / 黄金 3,672.32 / -1.67%（最新） / 原油 81.10 / +0.24%（最新） | 失效条件：若 VIX、黄金和原油没有共振，事件尚未形成可交易的跨资产冲击。 |
 
 ### 研究观察
 
-- 减少方向性预判，优先记录关键阈值被突破后的跟随信号。
+- 降低追涨优先级，重点观察 VIX、长端利率和跌停扩散是否继续恶化。
 
 ### 新闻雷达
 
-- [港美股周报 \| 市值突破2万亿跃居全球第七！Anthropic再创新高；“大空头”喊话抄底港股；港股机器人概念狂飙](https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5X255WTZwc0d1Tm14ZWZ5ZUFGYnA5c2ZRbWgxdmV1RGhsLTFhdFR3RVdueFprOU1WanBKYklWVzZibXkzenUzaVBIUlNxcFR3MXZnQ2JQeF8wN1ZyXzZCb1NB?oc=5) · 华盛通
-- [黄金不再避险：油价涨它跌得最狠，负相关超所有资产\|美联储\|黄金\|原油\|负相关_新浪新闻](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WTGxHTFVvSmFDampkdk5WWENhYTJRME1GSnNlSWpwUFlZR290em1mWEJ1Uk9PMHY4bk5ja0oxQkNTRFd1cjNkWTY1Q3BEaDRVSUtGTVY1OGMzWUFJN0d0WjBkVQ?oc=5) · 手机新浪网
-- [离正常水平还远，但信心回升给了美联储加息减压\|密歇根大学\|美联储\|消费者信心指数\|通胀预期_新浪新闻](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SbThsTGppbnJMQ1JlWjBOY1RmZUNmTWpZYzRzYWx0RVAwbUtpcDlpZDhWX0pyYTNHdUxuTXd2c0NMWl9fNWQxclJ0MTl5a2tvbXdhRGUzaVNqUzNCcFN5VllfOA?oc=5) · 手机新浪网
+- [下周外盘看点丨美国PCE锁定美联储1月加息？特朗普会见以色列新总理如何影响中东](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTm1nY0NRME85UEhRd3dSVFQ1SzJXSXFscE1hdHU0NU5hcDlMdS0tZTBtc1labG12Q3ZHd1lhM0hQSXdfSy0wQnVCSDZyMktkSWNEdEk1X0dFblZWOGswc3c4aUJESVIwelliVUdHQzF6Q3MwQzdQdDY3czhMMVNDVWVHYk1tSTBN?oc=5) · Sohu
+- [下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jR0RZdzlJMmxfNHBrTFBmLVE3WlBwRU9YSUNQbE9NbzJRZkRhdDBWTWJkTDZ3d19yWU1nSjVXUGtNZ1VuUzRkNDNR?oc=5) · 全天候科技
 
 方法：透明规则评分：A股动量、市场宽度、短线情绪、外围股市、A50先行、美元与人民币、VIX、美债10Y和新闻标题低权重语气；黄金与原油只作背景，事件传导链不直接计分。
 
