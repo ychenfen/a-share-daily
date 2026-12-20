@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20 01:11",
-  "score": 1,
-  "stance": "中性等待",
-  "color": "#8c959f",
+  "generated_at": "2026-12-20 08:55",
+  "score": -5,
+  "stance": "谨慎防守",
+  "color": "#3b9b68",
   "confidence": "中",
-  "summary": "多空线索接近平衡，等待价格、宽度或宏观压力出现更清晰方向。",
+  "summary": "外部或内部风险信号偏多，短期更适合提高验证门槛。",
   "signals": [
     {
       "label": "A股动量",
@@ -57,18 +57,18 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 3 / 风险词 2",
-      "contribution": 2,
+      "value": "正向词 2 / 风险词 4",
+      "contribution": -4,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
   "advice": [
-    "减少方向性预判，优先记录关键阈值被突破后的跟随信号。"
+    "降低追涨优先级，重点观察 VIX、长端利率和跌停扩散是否继续恶化。"
   ],
   "news_tone": {
-    "positive_hits": 3,
-    "negative_hits": 2,
-    "score": 2
+    "positive_hits": 2,
+    "negative_hits": 4,
+    "score": -4
   },
   "news": [
     {
@@ -78,22 +78,22 @@
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5X255WTZwc0d1Tm14ZWZ5ZUFGYnA5c2ZRbWgxdmV1RGhsLTFhdFR3RVdueFprOU1WanBKYklWVzZibXkzenUzaVBIUlNxcFR3MXZnQ2JQeF8wN1ZyXzZCb1NB?oc=5"
     },
     {
-      "title": "全球央行“各行其道”",
-      "source": "东方财富",
-      "published": "Fri, 18 Dec 2026 23:09:30 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCalJIb3N1TkU3REQzS0ZmcGkyVnlraW1KYWtXUmt3ZGdmQzZCNkZ0NnJwM1NZYUozLVhtTk9XbC1CR1JzZU8zSE55dVUtRkJsTWZGTnNiaVVYMW91S2N4RnFfNA?oc=5"
+      "title": "环球下周看点：美股节前迎通胀考验 华尔街期待“圣诞行情”回归",
+      "source": "财联社电报",
+      "published": "Sat, 19 Dec 2026 02:27:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1iTWNWaHR1aUpDZGU4eEZ3YWxNbU5pUWstZVdrUk8xMExQR1hxdXp6alZ6UW9fdm1Sa21RWXdzMmFXVWJPUUE?oc=5"
+    },
+    {
+      "title": "一周展望：PCE携GDP数据把脉美联储1月加息，黄金能否在圣诞周“逆袭”？",
+      "source": "富途牛牛",
+      "published": "Sat, 19 Dec 2026 16:10:36 GMT",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeDZvbmxhMXlabjE1WHlnSGVjZTM4OUxvbmQ5eVg5ZTBLaEpYTElvdE5WUkJTWVExM2w3b1lBWGV6UjB4MTlqMnNkbk1FaDNIczdncmhGd2EyNlFOT2NxTi1fQWtVWFlpVTE1NDZkYktTdHZGX2RycFJDVmszTENWaUdmaWNVakhQXy14bmdTWG5qZw?oc=5"
     },
     {
       "title": "黄金不再避险：油价涨它跌得最狠，负相关超所有资产|美联储|黄金|原油|负相关_新浪新闻",
       "source": "手机新浪网",
       "published": "Sat, 19 Dec 2026 08:04:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WTGxHTFVvSmFDampkdk5WWENhYTJRME1GSnNlSWpwUFlZR290em1mWEJ1Uk9PMHY4bk5ja0oxQkNTRFd1cjNkWTY1Q3BEaDRVSUtGTVY1OGMzWUFJN0d0WjBkVQ?oc=5"
-    },
-    {
-      "title": "美光绩后重挫无阻美股指三连涨，Anthropic大涨市值首破2万亿，布油三连涨",
-      "source": "全天候科技",
-      "published": "Fri, 18 Dec 2026 22:47:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xYWJmZ3hoYy1ITnRJNU9QOXItVS1nVm9BNWNLcjJ4MzdKRjdXV3UwLTlGc3F6UmYyR1cwZ0p0dnhNOFNKMVNfTHN3?oc=5"
     },
     {
       "title": "半导体股3天狂飙逾15% 全球股市迎来圣诞行情",
@@ -108,17 +108,17 @@
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SbThsTGppbnJMQ1JlWjBOY1RmZUNmTWpZYzRzYWx0RVAwbUtpcDlpZDhWX0pyYTNHdUxuTXd2c0NMWl9fNWQxclJ0MTl5a2tvbXdhRGUzaVNqUzNCcFN5VllfOA?oc=5"
     },
     {
-      "title": "黄金跌去16.4%，别把技术性反弹当成趋势反转|美联储|瑞银|道富|央行|黄金|ETF_新浪新闻",
-      "source": "手机新浪网",
-      "published": "Fri, 18 Dec 2026 23:57:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDc3F0X3FPZUV0cHVwTldVTWdrYlAtWnlNejlmTTlJbWNCQl93Vmg4OHJMMEp6VTZzSlRVUHVlZnlramtBNmRuZXJPLXpJTmFnbDhwYUxKY3h4RENpYkdGNmlnSQ?oc=5"
+      "title": "抄底时机到了？美银：全球股市广度触发逆向买入信号，牛熊指标降至中性水平",
+      "source": "富途牛牛",
+      "published": "Sat, 19 Dec 2026 05:45:28 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYTdJaUVseWlPMG5JREhBYi01UUNlaXFkTlFxNmdXeGJwekZ4VkZKRWRVNU94VDAwdGVaNE80amdrT25VQmZ5MU8wTHpDX2F0dU9VQU9jLVJUSkZ2bU1CWHNid21qU1pYbkV1dTdEcHFlVlR4czVVaE5rOENDcUxvYlpRNHZLd0dj?oc=5"
     }
   ],
   "events": [
     {
       "key": "central_bank",
       "label": "央行与利率",
-      "headline_count": 4,
+      "headline_count": 3,
       "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
       "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
       "watch": [
@@ -144,14 +144,54 @@
       "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
       "headlines": [
         {
-          "title": "全球央行“各行其道”",
-          "source": "东方财富",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCalJIb3N1TkU3REQzS0ZmcGkyVnlraW1KYWtXUmt3ZGdmQzZCNkZ0NnJwM1NZYUozLVhtTk9XbC1CR1JzZU8zSE55dVUtRkJsTWZGTnNiaVVYMW91S2N4RnFfNA?oc=5"
+          "title": "一周展望：PCE携GDP数据把脉美联储1月加息，黄金能否在圣诞周“逆袭”？",
+          "source": "富途牛牛",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeDZvbmxhMXlabjE1WHlnSGVjZTM4OUxvbmQ5eVg5ZTBLaEpYTElvdE5WUkJTWVExM2w3b1lBWGV6UjB4MTlqMnNkbk1FaDNIczdncmhGd2EyNlFOT2NxTi1fQWtVWFlpVTE1NDZkYktTdHZGX2RycFJDVmszTENWaUdmaWNVakhQXy14bmdTWG5qZw?oc=5"
         },
         {
           "title": "黄金不再避险：油价涨它跌得最狠，负相关超所有资产|美联储|黄金|原油|负相关_新浪新闻",
           "source": "手机新浪网",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WTGxHTFVvSmFDampkdk5WWENhYTJRME1GSnNlSWpwUFlZR290em1mWEJ1Uk9PMHY4bk5ja0oxQkNTRFd1cjNkWTY1Q3BEaDRVSUtGTVY1OGMzWUFJN0d0WjBkVQ?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "inflation",
+      "label": "通胀与就业",
+      "headline_count": 2,
+      "macro_path": "通胀与就业数据 → 降息路径与实际利率 → 估值折现率",
+      "a_share_lens": "成长估值、可选消费、资源品与利率敏感板块",
+      "watch": [
+        {
+          "code": "US10Y",
+          "label": "美债10Y",
+          "value": "4.94%",
+          "state": "stale"
+        },
+        {
+          "code": "DXY",
+          "label": "美元指数",
+          "value": "106.44 / +0.34%",
+          "state": "fresh"
+        },
+        {
+          "code": "NDX",
+          "label": "纳斯达克",
+          "value": "24,888.18 / +1.92%",
+          "state": "fresh"
+        }
+      ],
+      "invalidation": "失效条件：若实际利率与美元反向运行，单条数据不应直接外推为持续风格切换。",
+      "headlines": [
+        {
+          "title": "环球下周看点：美股节前迎通胀考验 华尔街期待“圣诞行情”回归",
+          "source": "财联社电报",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1iTWNWaHR1aUpDZGU4eEZ3YWxNbU5pUWstZVdrUk8xMExQR1hxdXp6alZ6UW9fdm1Sa21RWXdzMmFXVWJPUUE?oc=5"
+        },
+        {
+          "title": "离正常水平还远，但信心回升给了美联储加息减压|密歇根大学|美联储|消费者信心指数|通胀预期_新浪新闻",
+          "source": "手机新浪网",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SbThsTGppbnJMQ1JlWjBOY1RmZUNmTWpZYzRzYWx0RVAwbUtpcDlpZDhWX0pyYTNHdUxuTXd2c0NMWl9fNWQxclJ0MTl5a2tvbXdhRGUzaVNqUzNCcFN5VllfOA?oc=5"
         }
       ]
     },
@@ -184,49 +224,14 @@
       "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
       "headlines": [
         {
+          "title": "一周展望：PCE携GDP数据把脉美联储1月加息，黄金能否在圣诞周“逆袭”？",
+          "source": "富途牛牛",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeDZvbmxhMXlabjE1WHlnSGVjZTM4OUxvbmQ5eVg5ZTBLaEpYTElvdE5WUkJTWVExM2w3b1lBWGV6UjB4MTlqMnNkbk1FaDNIczdncmhGd2EyNlFOT2NxTi1fQWtVWFlpVTE1NDZkYktTdHZGX2RycFJDVmszTENWaUdmaWNVakhQXy14bmdTWG5qZw?oc=5"
+        },
+        {
           "title": "黄金不再避险：油价涨它跌得最狠，负相关超所有资产|美联储|黄金|原油|负相关_新浪新闻",
           "source": "手机新浪网",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WTGxHTFVvSmFDampkdk5WWENhYTJRME1GSnNlSWpwUFlZR290em1mWEJ1Uk9PMHY4bk5ja0oxQkNTRFd1cjNkWTY1Q3BEaDRVSUtGTVY1OGMzWUFJN0d0WjBkVQ?oc=5"
-        },
-        {
-          "title": "黄金跌去16.4%，别把技术性反弹当成趋势反转|美联储|瑞银|道富|央行|黄金|ETF_新浪新闻",
-          "source": "手机新浪网",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDc3F0X3FPZUV0cHVwTldVTWdrYlAtWnlNejlmTTlJbWNCQl93Vmg4OHJMMEp6VTZzSlRVUHVlZnlramtBNmRuZXJPLXpJTmFnbDhwYUxKY3h4RENpYkdGNmlnSQ?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "inflation",
-      "label": "通胀与就业",
-      "headline_count": 1,
-      "macro_path": "通胀与就业数据 → 降息路径与实际利率 → 估值折现率",
-      "a_share_lens": "成长估值、可选消费、资源品与利率敏感板块",
-      "watch": [
-        {
-          "code": "US10Y",
-          "label": "美债10Y",
-          "value": "4.94%",
-          "state": "stale"
-        },
-        {
-          "code": "DXY",
-          "label": "美元指数",
-          "value": "106.44 / +0.34%",
-          "state": "fresh"
-        },
-        {
-          "code": "NDX",
-          "label": "纳斯达克",
-          "value": "24,888.18 / +1.92%",
-          "state": "fresh"
-        }
-      ],
-      "invalidation": "失效条件：若实际利率与美元反向运行，单条数据不应直接外推为持续风格切换。",
-      "headlines": [
-        {
-          "title": "离正常水平还远，但信心回升给了美联储加息减压|密歇根大学|美联储|消费者信心指数|通胀预期_新浪新闻",
-          "source": "手机新浪网",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SbThsTGppbnJMQ1JlWjBOY1RmZUNmTWpZYzRzYWx0RVAwbUtpcDlpZDhWX0pyYTNHdUxuTXd2c0NMWl9fNWQxclJ0MTl5a2tvbXdhRGUzaVNqUzNCcFN5VllfOA?oc=5"
         }
       ]
     },
