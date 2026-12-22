@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22 16:41",
-  "score": 17,
+  "generated_at": "2026-12-22 18:40",
+  "score": 19,
   "stance": "谨慎偏多",
   "color": "#e05a47",
   "confidence": "中",
@@ -33,14 +33,14 @@
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 -0.26%",
-      "contribution": -1.6,
+      "value": "富时 A50 +0.00%",
+      "contribution": 0.0,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.7106 (+0.02%) / DXY 106.13 (-0.04%)",
-      "contribution": -0.1,
+      "value": "USD/CNH 6.7103 (+0.02%) / DXY 106.13 (-0.05%)",
+      "contribution": 0.0,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -107,13 +107,13 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.13 / -0.04%",
+          "value": "106.13 / -0.05%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.7106 / +0.02%",
+          "value": "6.7103 / +0.02%",
           "state": "fresh"
         }
       ],
@@ -147,7 +147,7 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.13 / -0.04%",
+          "value": "106.13 / -0.05%",
           "state": "fresh"
         },
         {
@@ -182,13 +182,13 @@
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,611.63 / -0.67%",
+          "value": "3,606.20 / -0.82%",
           "state": "fresh"
         },
         {
           "code": "WTI",
           "label": "原油",
-          "value": "82.39 / +0.88%",
+          "value": "82.65 / +1.20%",
           "state": "fresh"
         }
       ],
@@ -211,13 +211,13 @@
         {
           "code": "WTI",
           "label": "原油",
-          "value": "82.39 / +0.88%",
+          "value": "82.65 / +1.20%",
           "state": "fresh"
         },
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,611.63 / -0.67%",
+          "value": "3,606.20 / -0.82%",
           "state": "fresh"
         },
         {
@@ -246,19 +246,19 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.13 / -0.04%",
+          "value": "106.13 / -0.05%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.7106 / +0.02%",
+          "value": "6.7103 / +0.02%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,674.04 / -0.26%",
+          "value": "12,677.50 / +0.00%",
           "state": "fresh"
         }
       ],
