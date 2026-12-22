@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22 22:57",
-  "score": -34,
+  "generated_at": "2026-12-23 03:27",
+  "score": -33,
   "stance": "防守优先",
   "color": "#08783e",
   "confidence": "中",
@@ -33,14 +33,14 @@
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 +0.10%",
-      "contribution": 0.6,
+      "value": "富时 A50 +0.21%",
+      "contribution": 1.3,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.7119 (+0.04%) / DXY 106.07 (-0.11%)",
-      "contribution": 0.0,
+      "value": "USD/CNH 6.7100 (+0.01%) / DXY 106.12 (-0.06%)",
+      "contribution": 0.1,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -84,16 +84,16 @@
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PR3VCTXRsbmtLdHZLZWJPcG5EallPdTMxWFJfcFN0QUtGN2FBbElBbjFubGdxR1R0U1F0OHprQ1dhczhYQWt2YTRvV3owMnU1dmVLMWxybw?oc=5"
     },
     {
-      "title": "2027年全球央行迎来五重考验！通胀、债务、AI与网络安全齐施压",
-      "source": "富途牛牛",
-      "published": "Tue, 22 Dec 2026 06:15:38 GMT",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZmw5dk1VQ1BIZGJtLXBnU1lOSGxHNzZGREk0RTl2aUJlSVFJUXIxMmpuVUZiSE5qVnRYWGdJY2p0Wnp5LVllZGlWc1JzeENndFhKRFc3bTFyakNMTTBzQXp0Ny1pRlVLUEhncEQ5ZmpOMnlqZUdfaWo3UkRnTHNaaE1jd3ZIcTRjMVN5TTViWXNJZ254Z2lzaQ?oc=5"
-    },
-    {
       "title": "2927年前瞻：加息、强美元、战争三股力量撕扯，黄金原油会分道还是同归？",
       "source": "Moomoo",
       "published": "Tue, 22 Dec 2026 02:40:12 GMT",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JU1Foc0hpQ0RtRmRzTUpDNm13T2FaUlREN2g2NWRfMjdiSlhWMENRdmVyTXN0YUJhdC1uU09ua0JBa0JYMUhYbDc2c3lIT0d2S2ljYTNIMEUxdlFF?oc=5"
+    },
+    {
+      "title": "2027年全球央行迎来五重考验！通胀、债务、AI与网络安全齐施压",
+      "source": "富途牛牛",
+      "published": "Tue, 22 Dec 2026 06:15:38 GMT",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZmw5dk1VQ1BIZGJtLXBnU1lOSGxHNzZGREk0RTl2aUJlSVFJUXIxMmpuVUZiSE5qVnRYWGdJY2p0Wnp5LVllZGlWc1JzeENndFhKRFc3bTFyakNMTTBzQXp0Ny1pRlVLUEhncEQ5ZmpOMnlqZUdfaWo3UkRnTHNaaE1jd3ZIcTRjMVN5TTViWXNJZ254Z2lzaQ?oc=5"
     }
   ],
   "events": [
@@ -113,27 +113,27 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.07 / -0.11%",
+          "value": "106.12 / -0.06%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.7119 / +0.04%",
+          "value": "6.7100 / +0.01%",
           "state": "fresh"
         }
       ],
       "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
       "headlines": [
         {
-          "title": "2027年全球央行迎来五重考验！通胀、债务、AI与网络安全齐施压",
-          "source": "富途牛牛",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZmw5dk1VQ1BIZGJtLXBnU1lOSGxHNzZGREk0RTl2aUJlSVFJUXIxMmpuVUZiSE5qVnRYWGdJY2p0Wnp5LVllZGlWc1JzeENndFhKRFc3bTFyakNMTTBzQXp0Ny1pRlVLUEhncEQ5ZmpOMnlqZUdfaWo3UkRnTHNaaE1jd3ZIcTRjMVN5TTViWXNJZ254Z2lzaQ?oc=5"
-        },
-        {
           "title": "2927年前瞻：加息、强美元、战争三股力量撕扯，黄金原油会分道还是同归？",
           "source": "Moomoo",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JU1Foc0hpQ0RtRmRzTUpDNm13T2FaUlREN2g2NWRfMjdiSlhWMENRdmVyTXN0YUJhdC1uU09ua0JBa0JYMUhYbDc2c3lIT0d2S2ljYTNIMEUxdlFF?oc=5"
+        },
+        {
+          "title": "2027年全球央行迎来五重考验！通胀、债务、AI与网络安全齐施压",
+          "source": "富途牛牛",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZmw5dk1VQ1BIZGJtLXBnU1lOSGxHNzZGREk0RTl2aUJlSVFJUXIxMmpuVUZiSE5qVnRYWGdJY2p0Wnp5LVllZGlWc1JzeENndFhKRFc3bTFyakNMTTBzQXp0Ny1pRlVLUEhncEQ5ZmpOMnlqZUdfaWo3UkRnTHNaaE1jd3ZIcTRjMVN5TTViWXNJZ254Z2lzaQ?oc=5"
         }
       ]
     },
@@ -153,13 +153,13 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.07 / -0.11%",
+          "value": "106.12 / -0.06%",
           "state": "fresh"
         },
         {
           "code": "NDX",
           "label": "纳斯达克",
-          "value": "24,707.53 / -1.24%",
+          "value": "24,702.68 / -1.26%",
           "state": "fresh"
         }
       ],
@@ -187,13 +187,13 @@
         {
           "code": "WTI",
           "label": "原油",
-          "value": "84.13 / +3.01%",
+          "value": "84.28 / +3.20%",
           "state": "fresh"
         },
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,629.58 / -0.17%",
+          "value": "3,609.20 / -0.73%",
           "state": "fresh"
         },
         {
@@ -227,19 +227,19 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.07 / -0.11%",
+          "value": "106.12 / -0.06%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.7119 / +0.04%",
+          "value": "6.7100 / +0.01%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,689.80 / +0.10%",
+          "value": "12,704.00 / +0.21%",
           "state": "fresh"
         }
       ],
@@ -273,13 +273,13 @@
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,629.58 / -0.17%",
+          "value": "3,609.20 / -0.73%",
           "state": "fresh"
         },
         {
           "code": "WTI",
           "label": "原油",
-          "value": "84.13 / +3.01%",
+          "value": "84.28 / +3.20%",
           "state": "fresh"
         }
       ],
