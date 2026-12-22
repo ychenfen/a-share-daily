@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22 05:09",
-  "score": 22,
+  "generated_at": "2026-12-22 11:19",
+  "score": 18,
   "stance": "谨慎偏多",
   "color": "#e05a47",
   "confidence": "中",
@@ -27,20 +27,20 @@
     },
     {
       "label": "外围股市",
-      "value": "6 个市场均值 +0.84%",
-      "contribution": 5.9,
+      "value": "6 个市场均值 +0.74%",
+      "contribution": 5.2,
       "note": "衡量隔夜风险偏好共振"
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 -0.20%",
-      "contribution": -1.2,
+      "value": "富时 A50 -0.07%",
+      "contribution": -0.4,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.7093 (-0.04%) / DXY 106.21 (-0.16%)",
-      "contribution": 1.3,
+      "value": "USD/CNH 6.7115 (+0.04%) / DXY 106.26 (+0.08%)",
+      "contribution": -0.8,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -57,8 +57,8 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 0 / 风险词 2",
-      "contribution": -4,
+      "value": "正向词 0 / 风险词 3",
+      "contribution": -6,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
@@ -67,33 +67,21 @@
   ],
   "news_tone": {
     "positive_hits": 0,
-    "negative_hits": 2,
-    "score": -4
+    "negative_hits": 3,
+    "score": -6
   },
   "news": [
     {
-      "title": "高利率没压垮美股，市场正在用严苛标尺筛选优质标的|日本央行|美联储|欧央行|V 型反转|美股|高利率|基本面_新浪新闻",
-      "source": "手机新浪网",
-      "published": "Mon, 21 Dec 2026 02:54:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KRkhSZlBadndtNlRiSDZqMkgyWE14LXZYcjJGZDFNTkx1VFJPTzhndkc5bkdRYUNCeFhRUWQxcDFTVXphdkVFaVdZNS1jYmZVYU5MNldYUFhfT28yNmFFNHVrRQ?oc=5"
+      "title": "回望2026美股震撼时刻：AI牛市迎大考 标普头号牛股花落生物医药赛道 港美股资讯",
+      "source": "www.hstong.com",
+      "published": "Tue, 22 Dec 2026 01:23:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GckZGSV9LOF9hUUF1ZWpKcWFZeEtEdlBCRnRSUVVVVTk1VlJzTW9oYkdfcks4NVBDTzVraWhaTGJTLUdEUlMxbDU5ODhQcUtqeG1idE5XQmhjN3ViTFpEbVBB?oc=5"
     },
     {
-      "title": "美联储重磅决议倒计时！美元、黄金、美股及比特币面临关键考验，八大品种最新技术分析",
-      "source": "FX168财经",
-      "published": "Mon, 21 Dec 2026 01:37:41 GMT",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pSU83RUc5YUMtRllFdTdHWjhDOXJQUFAzb1lxQmNtdl91VzNFUUEzai1NNVh3WDZCOUxmZllIbmFTaVpvRFlWSWdrbWk0QmE1cVoycks0eDV1NGNxWXRYTENzWGtSOGlaTks4SkF4Y3VBcnNmVUlMTw?oc=5"
-    },
-    {
-      "title": "明年一月，黄金将迎来38亿美元“被动买盘”",
-      "source": "富途牛牛",
-      "published": "Mon, 21 Dec 2026 04:54:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUUhJcjhNR0FaLW1CM2d0NUpLbWUzdlJLQWlBQzRjbklfaElTaEVXd3FOYi1tc2p4czUtYVdYblRzXy1IV1ZDbVctVjVBWHgtc1FWX0tPVVlHdHFoM0lfd21pTWlzRkRSNHExZVZscVJKb1N6R2JWcHB3d1RsSGlkT1BJODlGM2Ro?oc=5"
-    },
-    {
-      "title": "2027黄金展望：油价、美元、央行购金联手，金价能否绝地反击？",
+      "title": "2927年前瞻：加息、强美元、战争三股力量撕扯，黄金原油会分道还是同归？",
       "source": "Moomoo",
-      "published": "Mon, 21 Dec 2026 02:34:31 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNOEdsQWo0UUlKcnNEV29DU2JCZHZZYnJibzFvRUJFRUxhM2Y3VkhlWFVfdjJtMUVUdXVsZUxrMjUweU9oOXd0NklPdHlEd2EzS3BzcVQxbW04OXBD?oc=5"
+      "published": "Tue, 22 Dec 2026 02:40:12 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JU1Foc0hpQ0RtRmRzTUpDNm13T2FaUlREN2g2NWRfMjdiSlhWMENRdmVyTXN0YUJhdC1uU09ua0JBa0JYMUhYbDc2c3lIT0d2S2ljYTNIMEUxdlFF?oc=5"
     },
     {
       "title": "特朗普一句话引爆全球市场！道指狂飙1150点、油价暴跌5%，黄金重上4100，比特币却逆势失守7.5万",
@@ -102,70 +90,30 @@
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RNDRqQ2sxc25TOG5CdkFnaU15NUZreEtvRGJOWUE1UTFSMlk3WGhSVnlIX0VSU21lYy14emNIRnd6SzdnZFlnV0l1NzM5TDg5ajlJbmd6MzExaG9pS0ozMFhjT3N5WVBxSUNhRDBKamI2aUpTS0l5dQ?oc=5"
     },
     {
-      "title": "下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？",
-      "source": "yeeyi",
-      "published": "Mon, 21 Dec 2026 00:12:18 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EZXZmWmVfUjRILU9ZZm1jMWpWcmp3MzcwVG1MQ3hHYWtud3VjMDNqT0x6VGp4RFQtbEVEdWx0dU8wNHU4WlMyRDJ1NVFMNjd1Z2JuSUhn?oc=5"
+      "title": "明年一月，黄金将迎来38亿美元“被动买盘”",
+      "source": "富途牛牛",
+      "published": "Mon, 21 Dec 2026 04:54:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUUhJcjhNR0FaLW1CM2d0NUpLbWUzdlJLQWlBQzRjbklfaElTaEVXd3FOYi1tc2p4czUtYVdYblRzXy1IV1ZDbVctVjVBWHgtc1FWX0tPVVlHdHFoM0lfd21pTWlzRkRSNHExZVZscVJKb1N6R2JWcHB3d1RsSGlkT1BJODlGM2Ro?oc=5"
     }
   ],
   "events": [
     {
-      "key": "central_bank",
-      "label": "央行与利率",
-      "headline_count": 4,
-      "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
-      "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
-      "watch": [
-        {
-          "code": "US10Y",
-          "label": "美债10Y",
-          "value": "4.94%",
-          "state": "stale"
-        },
-        {
-          "code": "DXY",
-          "label": "美元指数",
-          "value": "106.21 / -0.16%",
-          "state": "fresh"
-        },
-        {
-          "code": "USDCNH",
-          "label": "USD/CNH",
-          "value": "6.7093 / -0.04%",
-          "state": "fresh"
-        }
-      ],
-      "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
-      "headlines": [
-        {
-          "title": "高利率没压垮美股，市场正在用严苛标尺筛选优质标的|日本央行|美联储|欧央行|V 型反转|美股|高利率|基本面_新浪新闻",
-          "source": "手机新浪网",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KRkhSZlBadndtNlRiSDZqMkgyWE14LXZYcjJGZDFNTkx1VFJPTzhndkc5bkdRYUNCeFhRUWQxcDFTVXphdkVFaVdZNS1jYmZVYU5MNldYUFhfT28yNmFFNHVrRQ?oc=5"
-        },
-        {
-          "title": "美联储重磅决议倒计时！美元、黄金、美股及比特币面临关键考验，八大品种最新技术分析",
-          "source": "FX168财经",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pSU83RUc5YUMtRllFdTdHWjhDOXJQUFAzb1lxQmNtdl91VzNFUUEzai1NNVh3WDZCOUxmZllIbmFTaVpvRFlWSWdrbWk0QmE1cVoycks0eDV1NGNxWXRYTENzWGtSOGlaTks4SkF4Y3VBcnNmVUlMTw?oc=5"
-        }
-      ]
-    },
-    {
       "key": "commodities",
       "label": "商品与成本",
-      "headline_count": 4,
+      "headline_count": 3,
       "macro_path": "商品价格 → 输入成本与通胀预期 → 企业利润分配",
       "a_share_lens": "能源、化工、有色、航空运输与中下游成本敏感行业",
       "watch": [
         {
           "code": "WTI",
           "label": "原油",
-          "value": "81.77 / +1.34%",
+          "value": "81.45 / -0.27%",
           "state": "fresh"
         },
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,634.83 / -1.17%",
+          "value": "3,637.85 / +0.05%",
           "state": "fresh"
         },
         {
@@ -178,49 +126,49 @@
       "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
       "headlines": [
         {
-          "title": "美联储重磅决议倒计时！美元、黄金、美股及比特币面临关键考验，八大品种最新技术分析",
-          "source": "FX168财经",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pSU83RUc5YUMtRllFdTdHWjhDOXJQUFAzb1lxQmNtdl91VzNFUUEzai1NNVh3WDZCOUxmZllIbmFTaVpvRFlWSWdrbWk0QmE1cVoycks0eDV1NGNxWXRYTENzWGtSOGlaTks4SkF4Y3VBcnNmVUlMTw?oc=5"
+          "title": "2927年前瞻：加息、强美元、战争三股力量撕扯，黄金原油会分道还是同归？",
+          "source": "Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JU1Foc0hpQ0RtRmRzTUpDNm13T2FaUlREN2g2NWRfMjdiSlhWMENRdmVyTXN0YUJhdC1uU09ua0JBa0JYMUhYbDc2c3lIT0d2S2ljYTNIMEUxdlFF?oc=5"
         },
         {
-          "title": "明年一月，黄金将迎来38亿美元“被动买盘”",
-          "source": "富途牛牛",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUUhJcjhNR0FaLW1CM2d0NUpLbWUzdlJLQWlBQzRjbklfaElTaEVXd3FOYi1tc2p4czUtYVdYblRzXy1IV1ZDbVctVjVBWHgtc1FWX0tPVVlHdHFoM0lfd21pTWlzRkRSNHExZVZscVJKb1N6R2JWcHB3d1RsSGlkT1BJODlGM2Ro?oc=5"
+          "title": "特朗普一句话引爆全球市场！道指狂飙1150点、油价暴跌5%，黄金重上4100，比特币却逆势失守7.5万",
+          "source": "FX168财经",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RNDRqQ2sxc25TOG5CdkFnaU15NUZreEtvRGJOWUE1UTFSMlk3WGhSVnlIX0VSU21lYy14emNIRnd6SzdnZFlnV0l1NzM5TDg5ajlJbmd6MzExaG9pS0ozMFhjT3N5WVBxSUNhRDBKamI2aUpTS0l5dQ?oc=5"
         }
       ]
     },
     {
       "key": "currency",
       "label": "美元与人民币",
-      "headline_count": 3,
+      "headline_count": 2,
       "macro_path": "美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好",
       "a_share_lens": "外资敏感权重、航空造纸、出口链与离岸中国资产",
       "watch": [
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.21 / -0.16%",
+          "value": "106.26 / +0.08%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.7093 / -0.04%",
+          "value": "6.7115 / +0.04%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,681.92 / -0.20%",
+          "value": "12,698.61 / -0.07%",
           "state": "fresh"
         }
       ],
       "invalidation": "失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。",
       "headlines": [
         {
-          "title": "美联储重磅决议倒计时！美元、黄金、美股及比特币面临关键考验，八大品种最新技术分析",
-          "source": "FX168财经",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pSU83RUc5YUMtRllFdTdHWjhDOXJQUFAzb1lxQmNtdl91VzNFUUEzai1NNVh3WDZCOUxmZllIbmFTaVpvRFlWSWdrbWk0QmE1cVoycks0eDV1NGNxWXRYTENzWGtSOGlaTks4SkF4Y3VBcnNmVUlMTw?oc=5"
+          "title": "2927年前瞻：加息、强美元、战争三股力量撕扯，黄金原油会分道还是同归？",
+          "source": "Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JU1Foc0hpQ0RtRmRzTUpDNm13T2FaUlREN2g2NWRfMjdiSlhWMENRdmVyTXN0YUJhdC1uU09ua0JBa0JYMUhYbDc2c3lIT0d2S2ljYTNIMEUxdlFF?oc=5"
         },
         {
           "title": "明年一月，黄金将迎来38亿美元“被动买盘”",
@@ -230,11 +178,11 @@
       ]
     },
     {
-      "key": "inflation",
-      "label": "通胀与就业",
+      "key": "central_bank",
+      "label": "央行与利率",
       "headline_count": 1,
-      "macro_path": "通胀与就业数据 → 降息路径与实际利率 → 估值折现率",
-      "a_share_lens": "成长估值、可选消费、资源品与利率敏感板块",
+      "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
+      "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
       "watch": [
         {
           "code": "US10Y",
@@ -245,22 +193,57 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.21 / -0.16%",
+          "value": "106.26 / +0.08%",
           "state": "fresh"
         },
         {
-          "code": "NDX",
-          "label": "纳斯达克",
-          "value": "25,017.28 / +0.52%",
+          "code": "USDCNH",
+          "label": "USD/CNH",
+          "value": "6.7115 / +0.04%",
           "state": "fresh"
         }
       ],
-      "invalidation": "失效条件：若实际利率与美元反向运行，单条数据不应直接外推为持续风格切换。",
+      "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
       "headlines": [
         {
-          "title": "下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？",
-          "source": "yeeyi",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EZXZmWmVfUjRILU9ZZm1jMWpWcmp3MzcwVG1MQ3hHYWtud3VjMDNqT0x6VGp4RFQtbEVEdWx0dU8wNHU4WlMyRDJ1NVFMNjd1Z2JuSUhn?oc=5"
+          "title": "2927年前瞻：加息、强美元、战争三股力量撕扯，黄金原油会分道还是同归？",
+          "source": "Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JU1Foc0hpQ0RtRmRzTUpDNm13T2FaUlREN2g2NWRfMjdiSlhWMENRdmVyTXN0YUJhdC1uU09ua0JBa0JYMUhYbDc2c3lIT0d2S2ljYTNIMEUxdlFF?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "geopolitics",
+      "label": "地缘与贸易",
+      "headline_count": 1,
+      "macro_path": "地缘风险 → 油金与波动率 → 通胀预期和风险偏好",
+      "a_share_lens": "黄金、能源、军工、航运与出口链风险敞口",
+      "watch": [
+        {
+          "code": "VIX",
+          "label": "VIX",
+          "value": "15.44",
+          "state": "stale"
+        },
+        {
+          "code": "GOLD",
+          "label": "黄金",
+          "value": "3,637.85 / +0.05%",
+          "state": "fresh"
+        },
+        {
+          "code": "WTI",
+          "label": "原油",
+          "value": "81.45 / -0.27%",
+          "state": "fresh"
+        }
+      ],
+      "invalidation": "失效条件：若 VIX、黄金和原油没有共振，事件尚未形成可交易的跨资产冲击。",
+      "headlines": [
+        {
+          "title": "2927年前瞻：加息、强美元、战争三股力量撕扯，黄金原油会分道还是同归？",
+          "source": "Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JU1Foc0hpQ0RtRmRzTUpDNm13T2FaUlREN2g2NWRfMjdiSlhWMENRdmVyTXN0YUJhdC1uU09ua0JBa0JYMUhYbDc2c3lIT0d2S2ljYTNIMEUxdlFF?oc=5"
         }
       ]
     }
