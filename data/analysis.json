@@ -1,45 +1,45 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22 18:40",
-  "score": 19,
-  "stance": "谨慎偏多",
-  "color": "#e05a47",
+  "generated_at": "2026-12-22 22:57",
+  "score": -34,
+  "stance": "防守优先",
+  "color": "#08783e",
   "confidence": "中",
-  "summary": "风险偏好略占优，但信号并未形成全面共振。",
+  "summary": "内部市场与外围压力形成负向共振，先控制暴露并等待风险指标回落。",
   "signals": [
     {
       "label": "A股动量",
-      "value": "上证 +0.12%",
-      "contribution": 1.0,
+      "value": "上证 -0.58%",
+      "contribution": -4.6,
       "note": "反映本地市场价格强弱"
     },
     {
       "label": "市场宽度",
-      "value": "涨 4756 / 跌 798",
-      "contribution": 14.3,
+      "value": "涨 1093 / 跌 4458",
+      "contribution": -12.1,
       "note": "上涨家数占优时提高风险偏好"
     },
     {
       "label": "短线情绪",
-      "value": "涨停 86 / 跌停 10 / 炸板率 26.5%",
-      "contribution": 9.4,
+      "value": "涨停 32 / 跌停 22 / 炸板率 46.7%",
+      "contribution": -4.2,
       "note": "涨停扩散加分，炸板率过高扣分"
     },
     {
       "label": "外围股市",
-      "value": "6 个市场均值 +0.70%",
-      "contribution": 4.9,
+      "value": "6 个市场均值 -0.02%",
+      "contribution": -0.2,
       "note": "衡量隔夜风险偏好共振"
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 +0.00%",
-      "contribution": 0.0,
+      "value": "富时 A50 +0.10%",
+      "contribution": 0.6,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.7103 (+0.02%) / DXY 106.13 (-0.05%)",
+      "value": "USD/CNH 6.7119 (+0.04%) / DXY 106.07 (-0.11%)",
       "contribution": 0.0,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
@@ -57,18 +57,18 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 0 / 风险词 3",
-      "contribution": -6,
+      "value": "正向词 0 / 风险词 5",
+      "contribution": -8,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
   "advice": [
-    "保留进攻观察清单，同时以市场宽度和外围指数是否续强作为确认条件。"
+    "研究上优先压力测试与回撤控制，避免仅凭单条利好逆势下注。"
   ],
   "news_tone": {
     "positive_hits": 0,
-    "negative_hits": 3,
-    "score": -6
+    "negative_hits": 5,
+    "score": -8
   },
   "news": [
     {
@@ -76,6 +76,12 @@
       "source": "财联社",
       "published": "Tue, 22 Dec 2026 01:27:30 GMT",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBQVU5NZEJMdmg1UDN2YkhlU29ScDdscDduRW9uUmVCazNPTDcySjIwT19FNnkwWlI5OTJzTExIZ2tyeHVHUXFFSw?oc=5"
+    },
+    {
+      "title": "AI 资本开支已“传染”全市场，高盛警告：“卖铲子”交易正左右铜价、美元甚至美国通胀",
+      "source": "ChainCatcher",
+      "published": "Tue, 22 Dec 2026 14:12:28 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PR3VCTXRsbmtLdHZLZWJPcG5EallPdTMxWFJfcFN0QUtGN2FBbElBbjFubGdxR1R0U1F0OHprQ1dhczhYQWt2YTRvV3owMnU1dmVLMWxybw?oc=5"
     },
     {
       "title": "2027年全球央行迎来五重考验！通胀、债务、AI与网络安全齐施压",
@@ -107,13 +113,13 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.13 / -0.05%",
+          "value": "106.07 / -0.11%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.7103 / +0.02%",
+          "value": "6.7119 / +0.04%",
           "state": "fresh"
         }
       ],
@@ -134,7 +140,7 @@
     {
       "key": "inflation",
       "label": "通胀与就业",
-      "headline_count": 1,
+      "headline_count": 2,
       "macro_path": "通胀与就业数据 → 降息路径与实际利率 → 估值折现率",
       "a_share_lens": "成长估值、可选消费、资源品与利率敏感板块",
       "watch": [
@@ -147,22 +153,107 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.13 / -0.05%",
+          "value": "106.07 / -0.11%",
           "state": "fresh"
         },
         {
           "code": "NDX",
           "label": "纳斯达克",
-          "value": "25,017.28 / +0.52%",
+          "value": "24,707.53 / -1.24%",
           "state": "fresh"
         }
       ],
       "invalidation": "失效条件：若实际利率与美元反向运行，单条数据不应直接外推为持续风格切换。",
       "headlines": [
         {
+          "title": "AI 资本开支已“传染”全市场，高盛警告：“卖铲子”交易正左右铜价、美元甚至美国通胀",
+          "source": "ChainCatcher",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PR3VCTXRsbmtLdHZLZWJPcG5EallPdTMxWFJfcFN0QUtGN2FBbElBbjFubGdxR1R0U1F0OHprQ1dhczhYQWt2YTRvV3owMnU1dmVLMWxybw?oc=5"
+        },
+        {
           "title": "2027年全球央行迎来五重考验！通胀、债务、AI与网络安全齐施压",
           "source": "富途牛牛",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZmw5dk1VQ1BIZGJtLXBnU1lOSGxHNzZGREk0RTl2aUJlSVFJUXIxMmpuVUZiSE5qVnRYWGdJY2p0Wnp5LVllZGlWc1JzeENndFhKRFc3bTFyakNMTTBzQXp0Ny1pRlVLUEhncEQ5ZmpOMnlqZUdfaWo3UkRnTHNaaE1jd3ZIcTRjMVN5TTViWXNJZ254Z2lzaQ?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "commodities",
+      "label": "商品与成本",
+      "headline_count": 2,
+      "macro_path": "商品价格 → 输入成本与通胀预期 → 企业利润分配",
+      "a_share_lens": "能源、化工、有色、航空运输与中下游成本敏感行业",
+      "watch": [
+        {
+          "code": "WTI",
+          "label": "原油",
+          "value": "84.13 / +3.01%",
+          "state": "fresh"
+        },
+        {
+          "code": "GOLD",
+          "label": "黄金",
+          "value": "3,629.58 / -0.17%",
+          "state": "fresh"
+        },
+        {
+          "code": "US10Y",
+          "label": "美债10Y",
+          "value": "4.94%",
+          "state": "stale"
+        }
+      ],
+      "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
+      "headlines": [
+        {
+          "title": "AI 资本开支已“传染”全市场，高盛警告：“卖铲子”交易正左右铜价、美元甚至美国通胀",
+          "source": "ChainCatcher",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PR3VCTXRsbmtLdHZLZWJPcG5EallPdTMxWFJfcFN0QUtGN2FBbElBbjFubGdxR1R0U1F0OHprQ1dhczhYQWt2YTRvV3owMnU1dmVLMWxybw?oc=5"
+        },
+        {
+          "title": "2927年前瞻：加息、强美元、战争三股力量撕扯，黄金原油会分道还是同归？",
+          "source": "Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JU1Foc0hpQ0RtRmRzTUpDNm13T2FaUlREN2g2NWRfMjdiSlhWMENRdmVyTXN0YUJhdC1uU09ua0JBa0JYMUhYbDc2c3lIT0d2S2ljYTNIMEUxdlFF?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "currency",
+      "label": "美元与人民币",
+      "headline_count": 2,
+      "macro_path": "美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好",
+      "a_share_lens": "外资敏感权重、航空造纸、出口链与离岸中国资产",
+      "watch": [
+        {
+          "code": "DXY",
+          "label": "美元指数",
+          "value": "106.07 / -0.11%",
+          "state": "fresh"
+        },
+        {
+          "code": "USDCNH",
+          "label": "USD/CNH",
+          "value": "6.7119 / +0.04%",
+          "state": "fresh"
+        },
+        {
+          "code": "A50",
+          "label": "富时A50",
+          "value": "12,689.80 / +0.10%",
+          "state": "fresh"
+        }
+      ],
+      "invalidation": "失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。",
+      "headlines": [
+        {
+          "title": "AI 资本开支已“传染”全市场，高盛警告：“卖铲子”交易正左右铜价、美元甚至美国通胀",
+          "source": "ChainCatcher",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PR3VCTXRsbmtLdHZLZWJPcG5EallPdTMxWFJfcFN0QUtGN2FBbElBbjFubGdxR1R0U1F0OHprQ1dhczhYQWt2YTRvV3owMnU1dmVLMWxybw?oc=5"
+        },
+        {
+          "title": "2927年前瞻：加息、强美元、战争三股力量撕扯，黄金原油会分道还是同归？",
+          "source": "Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JU1Foc0hpQ0RtRmRzTUpDNm13T2FaUlREN2g2NWRfMjdiSlhWMENRdmVyTXN0YUJhdC1uU09ua0JBa0JYMUhYbDc2c3lIT0d2S2ljYTNIMEUxdlFF?oc=5"
         }
       ]
     },
@@ -182,87 +273,17 @@
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,606.20 / -0.82%",
+          "value": "3,629.58 / -0.17%",
           "state": "fresh"
         },
         {
           "code": "WTI",
           "label": "原油",
-          "value": "82.65 / +1.20%",
+          "value": "84.13 / +3.01%",
           "state": "fresh"
         }
       ],
       "invalidation": "失效条件：若 VIX、黄金和原油没有共振，事件尚未形成可交易的跨资产冲击。",
-      "headlines": [
-        {
-          "title": "2927年前瞻：加息、强美元、战争三股力量撕扯，黄金原油会分道还是同归？",
-          "source": "Moomoo",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JU1Foc0hpQ0RtRmRzTUpDNm13T2FaUlREN2g2NWRfMjdiSlhWMENRdmVyTXN0YUJhdC1uU09ua0JBa0JYMUhYbDc2c3lIT0d2S2ljYTNIMEUxdlFF?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "commodities",
-      "label": "商品与成本",
-      "headline_count": 1,
-      "macro_path": "商品价格 → 输入成本与通胀预期 → 企业利润分配",
-      "a_share_lens": "能源、化工、有色、航空运输与中下游成本敏感行业",
-      "watch": [
-        {
-          "code": "WTI",
-          "label": "原油",
-          "value": "82.65 / +1.20%",
-          "state": "fresh"
-        },
-        {
-          "code": "GOLD",
-          "label": "黄金",
-          "value": "3,606.20 / -0.82%",
-          "state": "fresh"
-        },
-        {
-          "code": "US10Y",
-          "label": "美债10Y",
-          "value": "4.94%",
-          "state": "stale"
-        }
-      ],
-      "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
-      "headlines": [
-        {
-          "title": "2927年前瞻：加息、强美元、战争三股力量撕扯，黄金原油会分道还是同归？",
-          "source": "Moomoo",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JU1Foc0hpQ0RtRmRzTUpDNm13T2FaUlREN2g2NWRfMjdiSlhWMENRdmVyTXN0YUJhdC1uU09ua0JBa0JYMUhYbDc2c3lIT0d2S2ljYTNIMEUxdlFF?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "currency",
-      "label": "美元与人民币",
-      "headline_count": 1,
-      "macro_path": "美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好",
-      "a_share_lens": "外资敏感权重、航空造纸、出口链与离岸中国资产",
-      "watch": [
-        {
-          "code": "DXY",
-          "label": "美元指数",
-          "value": "106.13 / -0.05%",
-          "state": "fresh"
-        },
-        {
-          "code": "USDCNH",
-          "label": "USD/CNH",
-          "value": "6.7103 / +0.02%",
-          "state": "fresh"
-        },
-        {
-          "code": "A50",
-          "label": "富时A50",
-          "value": "12,677.50 / +0.00%",
-          "state": "fresh"
-        }
-      ],
-      "invalidation": "失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。",
       "headlines": [
         {
           "title": "2927年前瞻：加息、强美元、战争三股力量撕扯，黄金原油会分道还是同归？",
