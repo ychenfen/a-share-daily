@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23 22:50",
+  "generated_at": "2026-12-24 03:08",
   "score": -30,
   "stance": "防守优先",
   "color": "#08783e",
@@ -27,20 +27,20 @@
     },
     {
       "label": "外围股市",
-      "value": "6 个市场均值 +0.81%",
-      "contribution": 5.7,
+      "value": "6 个市场均值 +0.93%",
+      "contribution": 6.5,
       "note": "衡量隔夜风险偏好共振"
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 +0.05%",
-      "contribution": 0.3,
+      "value": "富时 A50 +0.12%",
+      "contribution": 0.7,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.7116 (+0.02%) / DXY 106.44 (+0.28%)",
-      "contribution": -1.6,
+      "value": "USD/CNH 6.7102 (-0.00%) / DXY 106.35 (+0.19%)",
+      "contribution": -0.9,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -57,8 +57,8 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 0 / 风险词 3",
-      "contribution": -6,
+      "value": "正向词 0 / 风险词 4",
+      "contribution": -8,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
@@ -67,8 +67,8 @@
   ],
   "news_tone": {
     "positive_hits": 0,
-    "negative_hits": 3,
-    "score": -6
+    "negative_hits": 4,
+    "score": -8
   },
   "news": [
     {
@@ -76,6 +76,18 @@
       "source": "21财经",
       "published": "Wed, 23 Dec 2026 05:07:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSERobU1jQXV6b1lTd2tiZWQ4OEVCZGJUQTJrYWxUTFQzQ1VOTTBuYm9xRzdrUHAwOW93M2JucDBEOTVlM3hZSlVoWHd6c0t2SWgtQWw5T2pJanU0Q19WMzRqNFd3VjZjeEljUE8yUURnRzhYRGFXR3ZuR3ZuQnJpX01pWEo1YVNXZnpBQg?oc=5"
+    },
+    {
+      "title": "2027展望 | 美联储全年仅7次议息？OpenAI冲刺上市、英伟达GTC大会等重磅事件来袭！一图收藏投资大事日历港美股资讯",
+      "source": "华盛通",
+      "published": "Wed, 23 Dec 2026 12:24:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RbklrRWVFam9GUmJrbUZOWHJSQS10dzdJdG5fRUV3VUpUVjdzZ2lYcjFETS1wRFlVQUlXRktDeVRTdWdlT0hGeUZzbFJuQXp2WXRBV3NHS2hHSFNaRnNXNFRR?oc=5"
+    },
+    {
+      "title": "日元暴涨3.3%后，日本央行决议迎变数：干预之后，会否再度加息？-市场参考",
+      "source": "金十数据",
+      "published": "Wed, 23 Dec 2026 06:01:15 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBM25HTGJQWnUzaURoTXhJcS16NHJiM0tqbi16bXNvY0pjRnVqZmhOTk1VeVhuaDZ5R2s5UHBMOGZ0RkxnckFuQld4MUYxWWs?oc=5"
     },
     {
       "title": "回望2026美股震撼时刻：AI牛市迎大考 标普头号牛股花落生物医药赛道",
@@ -92,6 +104,46 @@
   ],
   "events": [
     {
+      "key": "central_bank",
+      "label": "央行与利率",
+      "headline_count": 2,
+      "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
+      "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
+      "watch": [
+        {
+          "code": "US10Y",
+          "label": "美债10Y",
+          "value": "4.94%",
+          "state": "stale"
+        },
+        {
+          "code": "DXY",
+          "label": "美元指数",
+          "value": "106.35 / +0.19%",
+          "state": "fresh"
+        },
+        {
+          "code": "USDCNH",
+          "label": "USD/CNH",
+          "value": "6.7102 / -0.00%",
+          "state": "fresh"
+        }
+      ],
+      "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
+      "headlines": [
+        {
+          "title": "2027展望 | 美联储全年仅7次议息？OpenAI冲刺上市、英伟达GTC大会等重磅事件来袭！一图收藏投资大事日历港美股资讯",
+          "source": "华盛通",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RbklrRWVFam9GUmJrbUZOWHJSQS10dzdJdG5fRUV3VUpUVjdzZ2lYcjFETS1wRFlVQUlXRktDeVRTdWdlT0hGeUZzbFJuQXp2WXRBV3NHS2hHSFNaRnNXNFRR?oc=5"
+        },
+        {
+          "title": "日元暴涨3.3%后，日本央行决议迎变数：干预之后，会否再度加息？-市场参考",
+          "source": "金十数据",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBM25HTGJQWnUzaURoTXhJcS16NHJiM0tqbi16bXNvY0pjRnVqZmhOTk1VeVhuaDZ5R2s5UHBMOGZ0RkxnckFuQld4MUYxWWs?oc=5"
+        }
+      ]
+    },
+    {
       "key": "inflation",
       "label": "通胀与就业",
       "headline_count": 1,
@@ -107,13 +159,13 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.44 / +0.28%",
+          "value": "106.35 / +0.19%",
           "state": "fresh"
         },
         {
           "code": "NDX",
           "label": "纳斯达克",
-          "value": "24,872.10 / +0.51%",
+          "value": "24,952.85 / +0.84%",
           "state": "fresh"
         }
       ],
@@ -127,6 +179,41 @@
       ]
     },
     {
+      "key": "technology",
+      "label": "科技与产业",
+      "headline_count": 1,
+      "macro_path": "科技盈利与估值 → 全球成长风格 → 风险偏好扩散",
+      "a_share_lens": "半导体、算力、通信与其他高估值成长方向",
+      "watch": [
+        {
+          "code": "NDX",
+          "label": "纳斯达克",
+          "value": "24,952.85 / +0.84%",
+          "state": "fresh"
+        },
+        {
+          "code": "A50",
+          "label": "富时A50",
+          "value": "12,747.16 / +0.12%",
+          "state": "fresh"
+        },
+        {
+          "code": "US10Y",
+          "label": "美债10Y",
+          "value": "4.94%",
+          "state": "stale"
+        }
+      ],
+      "invalidation": "失效条件：若纳指走弱、A50 不确认或长端利率继续上行，主题热度不等于趋势。",
+      "headlines": [
+        {
+          "title": "2027展望 | 美联储全年仅7次议息？OpenAI冲刺上市、英伟达GTC大会等重磅事件来袭！一图收藏投资大事日历港美股资讯",
+          "source": "华盛通",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RbklrRWVFam9GUmJrbUZOWHJSQS10dzdJdG5fRUV3VUpUVjdzZ2lYcjFETS1wRFlVQUlXRktDeVRTdWdlT0hGeUZzbFJuQXp2WXRBV3NHS2hHSFNaRnNXNFRR?oc=5"
+        }
+      ]
+    },
+    {
       "key": "commodities",
       "label": "商品与成本",
       "headline_count": 1,
@@ -136,13 +223,13 @@
         {
           "code": "WTI",
           "label": "原油",
-          "value": "81.14 / -3.79%",
+          "value": "80.85 / -4.14%",
           "state": "fresh"
         },
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,598.62 / -0.24%",
+          "value": "3,622.57 / +0.42%",
           "state": "fresh"
         },
         {
@@ -171,19 +258,19 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.44 / +0.28%",
+          "value": "106.35 / +0.19%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.7116 / +0.02%",
+          "value": "6.7102 / -0.00%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,738.10 / +0.05%",
+          "value": "12,747.16 / +0.12%",
           "state": "fresh"
         }
       ],
