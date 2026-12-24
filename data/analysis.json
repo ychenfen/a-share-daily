@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24 22:48",
-  "score": 12,
+  "generated_at": "2026-12-25 02:55",
+  "score": 15,
   "stance": "谨慎偏多",
   "color": "#e05a47",
   "confidence": "中",
@@ -27,20 +27,20 @@
     },
     {
       "label": "外围股市",
-      "value": "6 个市场均值 +0.70%",
-      "contribution": 4.9,
+      "value": "6 个市场均值 +0.86%",
+      "contribution": 6.1,
       "note": "衡量隔夜风险偏好共振"
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 +0.14%",
-      "contribution": 0.8,
+      "value": "富时 A50 +0.07%",
+      "contribution": 0.4,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6821 (-0.40%) / DXY 106.10 (-0.21%)",
-      "contribution": 5.9,
+      "value": "USD/CNH 6.6817 (-0.41%) / DXY 106.08 (-0.23%)",
+      "contribution": 6.1,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -57,8 +57,8 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 2 / 风险词 3",
-      "contribution": -2,
+      "value": "正向词 2 / 风险词 2",
+      "contribution": 0,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
@@ -67,8 +67,8 @@
   ],
   "news_tone": {
     "positive_hits": 2,
-    "negative_hits": 3,
-    "score": -2
+    "negative_hits": 2,
+    "score": 0
   },
   "news": [
     {
@@ -90,29 +90,17 @@
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zUElmVGFhMmlEaDN1aDZjUGNseU9RZzU2TE9ueENtNE51MTBTNDNSNnYtbnpHSnB4WnpQck1oZGdMaDllWUU0cU1IRGIxVmlDaFpLVGF2ZEQ0VHpo?oc=5"
     },
     {
-      "title": "全球市场2027年还有最后一场狂欢，2028年便是万丈悬崖？",
-      "source": "富途牛牛",
-      "published": "Thu, 24 Dec 2026 10:46:16 GMT",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWkVla3RYWHd5R2xyWHZSU1BvdnZueUpTZUtTTnd2UFpWdTFmX0w3UWx1TVFVZnJvNWloMU9CSmE2b2VJRUQ1VERodmxYSGlBVHd3TXpESjI3cEc0eFJQQnFuQ2gyTldocmVmSFF0bVF3TUU2SHRQUlY3alhvM2FCcEw2cldWX0ZtYTJmZw?oc=5"
-    },
-    {
       "title": "隔夜美股| 三大指数上涨Anthropic(ANT.US)涨10.9% 国际油价跌超3%_全球市场_财经",
       "source": "证券之星",
       "published": "Wed, 23 Dec 2026 22:00:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4ycTNuVXhVV3NaYUdnNTU5eVFTX2RIYThWVkZwNHJIbm51V01uTGZWSEs1OVkzVHE5a3MzQVJqUURmTm9Gb0dGczRIWGJTVVRWell5Qnc4TUhnMkVCZllKcA?oc=5"
-    },
-    {
-      "title": "一周展望：超级央行周来袭！美联储会否按下三年来首次加息的按钮？-市场参考",
-      "source": "金十数据",
-      "published": "Wed, 23 Dec 2026 15:16:36 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5oaWxxanRUUkhseWJVN1RnXzNZQm80a1V5akZSRVh5TTJMMlF1dE5ZZWoyZHZYdG55UThoX3p1Ml9TQ1YtalVHd3l4NmdnQkk?oc=5"
     }
   ],
   "events": [
     {
       "key": "central_bank",
       "label": "央行与利率",
-      "headline_count": 4,
+      "headline_count": 3,
       "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
       "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
       "watch": [
@@ -125,13 +113,13 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.10 / -0.21%",
+          "value": "106.08 / -0.23%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6821 / -0.40%",
+          "value": "6.6817 / -0.41%",
           "state": "fresh"
         }
       ],
@@ -159,13 +147,13 @@
         {
           "code": "WTI",
           "label": "原油",
-          "value": "80.61 / -0.84%",
+          "value": "80.60 / -0.85%",
           "state": "fresh"
         },
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,646.79 / +0.78%",
+          "value": "3,653.85 / +0.97%",
           "state": "fresh"
         },
         {
