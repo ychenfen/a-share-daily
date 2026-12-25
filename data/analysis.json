@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25 02:55",
-  "score": 15,
+  "generated_at": "2026-12-25 10:33",
+  "score": 10,
   "stance": "谨慎偏多",
   "color": "#e05a47",
   "confidence": "中",
@@ -33,14 +33,14 @@
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 +0.07%",
-      "contribution": 0.4,
+      "value": "富时 A50 +0.53%",
+      "contribution": 3.2,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6817 (-0.41%) / DXY 106.08 (-0.23%)",
-      "contribution": 6.1,
+      "value": "USD/CNH 6.6809 (+0.03%) / DXY 106.17 (+0.03%)",
+      "contribution": -0.6,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -57,8 +57,8 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 2 / 风险词 2",
-      "contribution": 0,
+      "value": "正向词 0 / 风险词 1",
+      "contribution": -2,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
@@ -66,9 +66,9 @@
     "保留进攻观察清单，同时以市场宽度和外围指数是否续强作为确认条件。"
   ],
   "news_tone": {
-    "positive_hits": 2,
-    "negative_hits": 2,
-    "score": 0
+    "positive_hits": 0,
+    "negative_hits": 1,
+    "score": -2
   },
   "news": [
     {
@@ -78,29 +78,23 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMQktKNmh4T3Q2TFBCWkNvSU5kcmJFM0RTQjFkRmZna2pQUDA0RWNpQVRjMkpUWjRTbGxicDBRdmtibkpzY2dmaVg5SG11WDhRcUdjX1N3aThHR2U2TjBXSg?oc=5"
     },
     {
-      "title": "【华西海外策略】重要央行加息落地，全球部分市场反弹",
-      "source": "新浪财经",
-      "published": "Wed, 23 Dec 2026 23:33:24 GMT",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GRTdHcmFYeXFzWWxOWkFIcjVnOUhsc0h3bnA5Mzl0U1lWRVZWdjQ1MTU2MWhEZjFQR2FKTVhtUHFfcHIzaDVTV21mc1JHM1Vld3hPaDZpZmtlNXlJOTJOVkVySDVCYXUxMTczcHNjaFljM09QYzZESA?oc=5"
+      "title": "日央行：AI是影响加息步伐及时机关键因素美股US Stocks Quote - 外围新闻内容Golbal News Content",
+      "source": "AASTOCKS.com",
+      "published": "Thu, 24 Dec 2026 06:22:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVFFVjlOb1pEQm43OHlJZE1oRGg3QUVIdGN1czByWmlGbXd1UnAtZHNZSXVCTlp3RkRJbklMWHBKWWJsdlpOY29XNlRZUVlIeDUxWkxfa1VyZmJldzc2Q0R2NzVWM0hnbWI4S0VmRGlpNXFoTWdlUnBVOTM0UVNMX1R0SHhHOVd5?oc=5"
     },
     {
-      "title": "暴跌30%后，2027黄金能否绝地反击？美联储、央行购金与亚洲买盘的三重博弈",
-      "source": "Moomoo",
-      "published": "Thu, 24 Dec 2026 02:55:37 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zUElmVGFhMmlEaDN1aDZjUGNseU9RZzU2TE9ueENtNE51MTBTNDNSNnYtbnpHSnB4WnpQck1oZGdMaDllWUU0cU1IRGIxVmlDaFpLVGF2ZEQ0VHpo?oc=5"
-    },
-    {
-      "title": "隔夜美股| 三大指数上涨Anthropic(ANT.US)涨10.9% 国际油价跌超3%_全球市场_财经",
-      "source": "证券之星",
-      "published": "Wed, 23 Dec 2026 22:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4ycTNuVXhVV3NaYUdnNTU5eVFTX2RIYThWVkZwNHJIbm51V01uTGZWSEs1OVkzVHE5a3MzQVJqUURmTm9Gb0dGczRIWGJTVVRWell5Qnc4TUhnMkVCZllKcA?oc=5"
+      "title": "全球市场 2027 年还有最后一场狂欢，2028 年便是万丈悬崖？",
+      "source": "深潮TechFlow",
+      "published": "Fri, 25 Dec 2026 01:39:44 GMT",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbENOSzliT1c5eXJJR3VXSzB4dDk5RUZ2V0NSaGl4S09lc3M3LUFEalk5YS01TVc2LTlEMnJSa2xiYlVaekJENVB1VFNlNS1NV1VFamVaZW42LXBFTEhsOXZSdk0zU2Z0UFJrTzRwbVFPU3R3Z0x2OUhObE1GZDQ3VmVXZWZsN1NqVUhqODFOWkVzM0tubkIxbVZmZUU?oc=5"
     }
   ],
   "events": [
     {
       "key": "central_bank",
       "label": "央行与利率",
-      "headline_count": 3,
+      "headline_count": 2,
       "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
       "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
       "watch": [
@@ -113,13 +107,13 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.08 / -0.23%",
+          "value": "106.17 / +0.03%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6817 / -0.41%",
+          "value": "6.6809 / +0.03%",
           "state": "fresh"
         }
       ],
@@ -131,49 +125,9 @@
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMQktKNmh4T3Q2TFBCWkNvSU5kcmJFM0RTQjFkRmZna2pQUDA0RWNpQVRjMkpUWjRTbGxicDBRdmtibkpzY2dmaVg5SG11WDhRcUdjX1N3aThHR2U2TjBXSg?oc=5"
         },
         {
-          "title": "【华西海外策略】重要央行加息落地，全球部分市场反弹",
-          "source": "新浪财经",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GRTdHcmFYeXFzWWxOWkFIcjVnOUhsc0h3bnA5Mzl0U1lWRVZWdjQ1MTU2MWhEZjFQR2FKTVhtUHFfcHIzaDVTV21mc1JHM1Vld3hPaDZpZmtlNXlJOTJOVkVySDVCYXUxMTczcHNjaFljM09QYzZESA?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "commodities",
-      "label": "商品与成本",
-      "headline_count": 2,
-      "macro_path": "商品价格 → 输入成本与通胀预期 → 企业利润分配",
-      "a_share_lens": "能源、化工、有色、航空运输与中下游成本敏感行业",
-      "watch": [
-        {
-          "code": "WTI",
-          "label": "原油",
-          "value": "80.60 / -0.85%",
-          "state": "fresh"
-        },
-        {
-          "code": "GOLD",
-          "label": "黄金",
-          "value": "3,653.85 / +0.97%",
-          "state": "fresh"
-        },
-        {
-          "code": "US10Y",
-          "label": "美债10Y",
-          "value": "4.94%",
-          "state": "stale"
-        }
-      ],
-      "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
-      "headlines": [
-        {
-          "title": "暴跌30%后，2027黄金能否绝地反击？美联储、央行购金与亚洲买盘的三重博弈",
-          "source": "Moomoo",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zUElmVGFhMmlEaDN1aDZjUGNseU9RZzU2TE9ueENtNE51MTBTNDNSNnYtbnpHSnB4WnpQck1oZGdMaDllWUU0cU1IRGIxVmlDaFpLVGF2ZEQ0VHpo?oc=5"
-        },
-        {
-          "title": "隔夜美股| 三大指数上涨Anthropic(ANT.US)涨10.9% 国际油价跌超3%_全球市场_财经",
-          "source": "证券之星",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4ycTNuVXhVV3NaYUdnNTU5eVFTX2RIYThWVkZwNHJIbm51V01uTGZWSEs1OVkzVHE5a3MzQVJqUURmTm9Gb0dGczRIWGJTVVRWell5Qnc4TUhnMkVCZllKcA?oc=5"
+          "title": "日央行：AI是影响加息步伐及时机关键因素美股US Stocks Quote - 外围新闻内容Golbal News Content",
+          "source": "AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVFFVjlOb1pEQm43OHlJZE1oRGg3QUVIdGN1czByWmlGbXd1UnAtZHNZSXVCTlp3RkRJbklMWHBKWWJsdlpOY29XNlRZUVlIeDUxWkxfa1VyZmJldzc2Q0R2NzVWM0hnbWI4S0VmRGlpNXFoTWdlUnBVOTM0UVNMX1R0SHhHOVd5?oc=5"
         }
       ]
     }
