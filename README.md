@@ -19,7 +19,7 @@
 <a href="https://ychenfen.github.io/a-share-daily/"><img alt="A-Share Pulse 市场天气台" src="assets/social-preview.png"></a>
 
 > [!NOTE]
-> **🔴 已收盘** · 收盘快照已更新 · 最后检查 `2026-12-25 22:42`（北京时间）
+> **⚪ 休市 / 未开盘** · 目标日未开市或尚未产生行情，最近交易日 2026-12-25 · 最后检查 `2026-12-26 02:49`（北京时间）
 
 [🌐 在线大屏](https://ychenfen.github.io/a-share-daily/) · [一键生成自己的版本](https://github.com/ychenfen/a-share-daily/generate) · [最新 JSON](data/latest.json) · [运行状态](data/status.json) · [完整历史](data/) · [数据字典](docs/DATA_SCHEMA.md) · [自动任务](https://github.com/ychenfen/a-share-daily/actions) · [讨论区](https://github.com/ychenfen/a-share-daily/discussions) · [路线图](ROADMAP.md) · [参与贡献](CONTRIBUTING.md)
 
@@ -66,8 +66,8 @@
 
 | 资产 | 角色 | 最新值 | 涨跌幅 | 状态 |
 | --- | --- | ---: | ---: | --- |
-| 富时中国 A50 期货 | 低权重计分 | 12,685.30 | +0.01% | 最新 |
-| 美元兑离岸人民币 | 低权重计分 | 6.6848 | +0.09% | 最新 |
+| 富时中国 A50 期货 | 低权重计分 | 12,684.36 | +0.00% | 最新 |
+| 美元兑离岸人民币 | 低权重计分 | 6.6844 | +0.09% | 最新 |
 | 美元指数 | 低权重计分 | 106.12 | -0.01% | 最新 |
 | COMEX 黄金 | 背景观察 | 3,653.85 | +0.97% | 最新 |
 | WTI 原油 | 背景观察 | 80.60 | -0.85% | 最新 |
@@ -82,11 +82,11 @@
 | 市场宽度 | 涨 747 / 跌 4846 | -14.7 | 上涨家数占优时提高风险偏好 |
 | 短线情绪 | 涨停 24 / 跌停 66 / 炸板率 38.5% | -11.8 | 涨停扩散加分，炸板率过高扣分 |
 | 外围股市 | 6 个市场均值 +0.86% | +6.1 | 衡量隔夜风险偏好共振 |
-| A50 先行 | 富时 A50 +0.01% | +0.1 | 离岸期货只作低权重先行确认，避免重复计算 A 股现货动量 |
-| 美元与人民币 | USD/CNH 6.6848 (+0.09%) / DXY 106.12 (-0.01%) | -1.0 | 美元走弱与人民币走强通常缓解外部流动性压力 |
+| A50 先行 | 富时 A50 +0.00% | +0.0 | 离岸期货只作低权重先行确认，避免重复计算 A 股现货动量 |
+| 美元与人民币 | USD/CNH 6.6844 (+0.09%) / DXY 106.12 (-0.01%) | -1.0 | 美元走弱与人民币走强通常缓解外部流动性压力 |
 | 波动压力 | VIX 15.44 | +0.0 | VIX 越高，全球避险需求通常越强 |
 | 利率压力 | 美债 10Y 4.94% | -5.0 | 长端利率偏高时压制高估值资产 |
-| 新闻语气 | 正向词 0 / 风险词 0 | +0.0 | 标题关键词只做低权重提示，不代替事实核验 |
+| 新闻语气 | 正向词 1 / 风险词 1 | +0.0 | 标题关键词只做低权重提示，不代替事实核验 |
 
 ### 事件传导链
 
@@ -94,7 +94,9 @@
 
 | 事件线索 | 宏观传导 | A 股映射 | 观察指标 | 失效条件 |
 | --- | --- | --- | --- | --- |
-| 央行与利率（1 条） | 政策利率预期 → 美债收益率与美元 → 全球流动性 | 高估值成长、券商、地产与人民币敏感资产 | 美债10Y 4.94%（最近有效值） / 美元指数 106.12 / -0.01%（最新） / USD/CNH 6.6848 / +0.09%（最新） | 失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。 |
+| 央行与利率（3 条） | 政策利率预期 → 美债收益率与美元 → 全球流动性 | 高估值成长、券商、地产与人民币敏感资产 | 美债10Y 4.94%（最近有效值） / 美元指数 106.12 / -0.01%（最新） / USD/CNH 6.6844 / +0.09%（最新） | 失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。 |
+| 商品与成本（2 条） | 商品价格 → 输入成本与通胀预期 → 企业利润分配 | 能源、化工、有色、航空运输与中下游成本敏感行业 | 原油 80.60 / -0.85%（最新） / 黄金 3,653.85 / +0.97%（最新） / 美债10Y 4.94%（最近有效值） | 失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。 |
+| 美元与人民币（1 条） | 美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好 | 外资敏感权重、航空造纸、出口链与离岸中国资产 | 美元指数 106.12 / -0.01%（最新） / USD/CNH 6.6844 / +0.09%（最新） / 富时A50 12,684.36 / +0.00%（最新） | 失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。 |
 
 ### 研究观察
 
@@ -102,9 +104,12 @@
 
 ### 新闻雷达
 
+- [2026盘点 \| 十大财经事件出炉！黄金见顶、油价飙升、美联储转向加息、黄仁勋回归...还有这些重磅大事港美股资讯](https://news.google.com/rss/articles/CBMiYkFVX3lxTE00YkVzY0lxc0xmQ2I4VGJRRFFCclRVbzJoWHJNQjlpZ0ZicDgwa3lNcHRmQVBPRi1CRk40QjZldVN6UHliOTJBVWJFVUZ4RVVhOUhqOEY0NUJGNFVpejZ2djZB?oc=5) · 华盛通
 - [2027年全球股市展望：美股、日股，谁更值得关注？](https://news.google.com/rss/articles/CBMiWEFVX3lxTE93RktSbFhseGRuSzItLW1HT3ExM1JaSndsOXluQlBLWm5OdlMtQ3BnWkZlcFFUd2dyWUIyLTJ5SldSaDJHdHY1c0N1cHRIMkR6TUtlaXFFVHY?oc=5) · EBC Financial Group
-- [美联储年终盘点：“沃什时代”大变革将至 2027年利率更难猜了？](https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1dVYzg1MmtFbmxpRm4tanVianRGMzBHVVhSN2ZfMC1GMHZwcWNzZEk2SmMyVUhxbkJmQTFfTkJOMm9lQTU4aHFpd1ZZeXptalJaRG50c2NDTHlPanpWMFFzT0EzakF5T2x1ZE13S3hxXzk0OW5RZGlxTUw5cHo2cTI3VmdoZERBdXJ4SzdQSlhsY21RbTNYbzJDZEZSQVE?oc=5) · 富途牛牛
+- [黄金势创13年来最差年度表现，华尔街押注明年反弹，多家大行看至5000美元](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMDdKMnhrYlp4SDUzQUQyc05oeHpzTEpFR2lURVdabU5fbHVjWUlyb3BCd3Nab3VUSE9tUDJjcEhwQWMyVVRPTS1JOVg2NmhZbThvZFg1LS1rVnJtMzVJQWM2d3RkZUYxWFRVeWI3UVVfUG5hYXV6Y0RzZHY2TEJMWWZlS3VsdTdkNjFvQnY5ZnU4SnBackYtd1Fsemc?oc=5) · 富途牛牛
 - [全球市场 2027 年还有最后一场狂欢，2028 年便是万丈悬崖？](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbENOSzliT1c5eXJJR3VXSzB4dDk5RUZ2V0NSaGl4S09lc3M3LUFEalk5YS01TVc2LTlEMnJSa2xiYlVaekJENVB1VFNlNS1NV1VFamVaZW42LXBFTEhsOXZSdk0zU2Z0UFJrTzRwbVFPU3R3Z0x2OUhObE1GZDQ3VmVXZWZsN1NqVUhqODFOWkVzM0tubkIxbVZmZUU?oc=5) · 深潮TechFlow
+- [AI泡沫、政府托市、美联储迷失方向！TS Lombard发布2027年最疯狂预测](https://news.google.com/rss/articles/CBMingFBVV95cUxPY2NWeHJCa180U0VqQW1uSEdMa0E4QmtPWk5nTjBMNFdSc25VNmhaQ1FDNlQ5MFFjR3V2VWNnQUNuVzdVTUd0Z0pxaUhJTUVQWmxSbnc5N2FqNnRKdk11NkxfS3pEVXVwNmxtUzI0UFlsNm8tX3hvMWxXUVAycHZJa2xCNDkzUjk0a240ZnNVcHhsTFZlaS1TWHJoT3Bydw?oc=5) · 富途牛牛
+- [美联储年终盘点：“沃什时代”大变革将至 2027年利率更难猜了？](https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1dVYzg1MmtFbmxpRm4tanVianRGMzBHVVhSN2ZfMC1GMHZwcWNzZEk2SmMyVUhxbkJmQTFfTkJOMm9lQTU4aHFpd1ZZeXptalJaRG50c2NDTHlPanpWMFFzT0EzakF5T2x1ZE13S3hxXzk0OW5RZGlxTUw5cHo2cTI3VmdoZERBdXJ4SzdQSlhsY21RbTNYbzJDZEZSQVE?oc=5) · 富途牛牛
 
 方法：透明规则评分：A股动量、市场宽度、短线情绪、外围股市、A50先行、美元与人民币、VIX、美债10Y和新闻标题低权重语气；黄金与原油只作背景，事件传导链不直接计分。
 

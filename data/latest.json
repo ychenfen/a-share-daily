@@ -1,23 +1,21 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25 22:43",
+  "generated_at": "2026-12-26 02:49",
   "status": {
     "schema_version": 1,
-    "checked_at": "2026-12-25 22:42",
-    "slot": "close",
-    "slot_label": "收盘快照",
-    "target_date": "2026-12-25",
+    "checked_at": "2026-12-26 02:49",
+    "slot": "night",
+    "slot_label": "夜间校验",
+    "target_date": "2026-12-26",
     "market_data_date": "2026-12-25",
-    "market_state": "closed",
-    "pulse_updated": true,
-    "daily_updated": true,
-    "pulse_file": "data/pulses/2026-12.csv",
-    "daily_file": "data/2026.csv",
-    "message": "收盘快照已更新"
+    "market_state": "non_trading",
+    "pulse_updated": false,
+    "daily_updated": false,
+    "message": "目标日未开市或尚未产生行情，最近交易日 2026-12-25"
   },
   "global": {
     "schema_version": 1,
-    "generated_at": "2026-12-25 22:43",
+    "generated_at": "2026-12-26 02:49",
     "markets": [
       {
         "code": "SPX",
@@ -99,11 +97,11 @@
         "region": "中国离岸",
         "kind": "future",
         "role": "scored",
-        "close": 12685.3,
-        "pct": 0.010249132765682845,
-        "change": 1.2999999999992724,
+        "close": 12684.36,
+        "pct": 0.0028382213812738755,
+        "change": 0.3600000000005821,
         "previous_close": 12684.0,
-        "quote_time": "2026-12-25 22:40:57",
+        "quote_time": "2026-12-26 01:49:55",
         "stale": false
       },
       {
@@ -112,11 +110,11 @@
         "region": "中国离岸",
         "kind": "fx",
         "role": "scored",
-        "close": 6.6848,
-        "pct": 0.09133514007217958,
-        "change": 0.006099999999999994,
+        "close": 6.6844,
+        "pct": 0.08534595055924576,
+        "change": 0.005700000000000038,
         "previous_close": 6.6787,
-        "quote_time": "2026-12-25 22:43:02",
+        "quote_time": "2026-12-26 02:49:24",
         "stale": false
       },
       {
@@ -129,7 +127,7 @@
         "pct": -0.012625608314065229,
         "change": -0.013400000000004297,
         "previous_close": 106.1335,
-        "quote_time": "2026-12-25 22:30:07",
+        "quote_time": "2026-12-26 02:24:07",
         "stale": false
       },
       {
@@ -197,7 +195,7 @@
   },
   "analysis": {
     "schema_version": 1,
-    "generated_at": "2026-12-25 22:43",
+    "generated_at": "2026-12-26 02:49",
     "score": -32,
     "stance": "防守优先",
     "color": "#08783e",
@@ -230,13 +228,13 @@
       },
       {
         "label": "A50 先行",
-        "value": "富时 A50 +0.01%",
-        "contribution": 0.1,
+        "value": "富时 A50 +0.00%",
+        "contribution": 0.0,
         "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
       },
       {
         "label": "美元与人民币",
-        "value": "USD/CNH 6.6848 (+0.09%) / DXY 106.12 (-0.01%)",
+        "value": "USD/CNH 6.6844 (+0.09%) / DXY 106.12 (-0.01%)",
         "contribution": -1.0,
         "note": "美元走弱与人民币走强通常缓解外部流动性压力"
       },
@@ -254,7 +252,7 @@
       },
       {
         "label": "新闻语气",
-        "value": "正向词 0 / 风险词 0",
+        "value": "正向词 1 / 风险词 1",
         "contribution": 0,
         "note": "标题关键词只做低权重提示，不代替事实核验"
       }
@@ -263,11 +261,17 @@
       "研究上优先压力测试与回撤控制，避免仅凭单条利好逆势下注。"
     ],
     "news_tone": {
-      "positive_hits": 0,
-      "negative_hits": 0,
+      "positive_hits": 1,
+      "negative_hits": 1,
       "score": 0
     },
     "news": [
+      {
+        "title": "2026盘点 | 十大财经事件出炉！黄金见顶、油价飙升、美联储转向加息、黄仁勋回归...还有这些重磅大事港美股资讯",
+        "source": "华盛通",
+        "published": "Fri, 25 Dec 2026 06:36:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00YkVzY0lxc0xmQ2I4VGJRRFFCclRVbzJoWHJNQjlpZ0ZicDgwa3lNcHRmQVBPRi1CRk40QjZldVN6UHliOTJBVWJFVUZ4RVVhOUhqOEY0NUJGNFVpejZ2djZB?oc=5"
+      },
       {
         "title": "2027年全球股市展望：美股、日股，谁更值得关注？",
         "source": "EBC Financial Group",
@@ -275,23 +279,35 @@
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93RktSbFhseGRuSzItLW1HT3ExM1JaSndsOXluQlBLWm5OdlMtQ3BnWkZlcFFUd2dyWUIyLTJ5SldSaDJHdHY1c0N1cHRIMkR6TUtlaXFFVHY?oc=5"
       },
       {
-        "title": "美联储年终盘点：“沃什时代”大变革将至 2027年利率更难猜了？",
+        "title": "黄金势创13年来最差年度表现，华尔街押注明年反弹，多家大行看至5000美元",
         "source": "富途牛牛",
-        "published": "Fri, 25 Dec 2026 03:56:54 GMT",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1dVYzg1MmtFbmxpRm4tanVianRGMzBHVVhSN2ZfMC1GMHZwcWNzZEk2SmMyVUhxbkJmQTFfTkJOMm9lQTU4aHFpd1ZZeXptalJaRG50c2NDTHlPanpWMFFzT0EzakF5T2x1ZE13S3hxXzk0OW5RZGlxTUw5cHo2cTI3VmdoZERBdXJ4SzdQSlhsY21RbTNYbzJDZEZSQVE?oc=5"
+        "published": "Fri, 25 Dec 2026 16:00:01 GMT",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMDdKMnhrYlp4SDUzQUQyc05oeHpzTEpFR2lURVdabU5fbHVjWUlyb3BCd3Nab3VUSE9tUDJjcEhwQWMyVVRPTS1JOVg2NmhZbThvZFg1LS1rVnJtMzVJQWM2d3RkZUYxWFRVeWI3UVVfUG5hYXV6Y0RzZHY2TEJMWWZlS3VsdTdkNjFvQnY5ZnU4SnBackYtd1Fsemc?oc=5"
       },
       {
         "title": "全球市场 2027 年还有最后一场狂欢，2028 年便是万丈悬崖？",
         "source": "深潮TechFlow",
         "published": "Fri, 25 Dec 2026 01:39:44 GMT",
         "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbENOSzliT1c5eXJJR3VXSzB4dDk5RUZ2V0NSaGl4S09lc3M3LUFEalk5YS01TVc2LTlEMnJSa2xiYlVaekJENVB1VFNlNS1NV1VFamVaZW42LXBFTEhsOXZSdk0zU2Z0UFJrTzRwbVFPU3R3Z0x2OUhObE1GZDQ3VmVXZWZsN1NqVUhqODFOWkVzM0tubkIxbVZmZUU?oc=5"
+      },
+      {
+        "title": "AI泡沫、政府托市、美联储迷失方向！TS Lombard发布2027年最疯狂预测",
+        "source": "富途牛牛",
+        "published": "Fri, 25 Dec 2026 13:55:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY2NWeHJCa180U0VqQW1uSEdMa0E4QmtPWk5nTjBMNFdSc25VNmhaQ1FDNlQ5MFFjR3V2VWNnQUNuVzdVTUd0Z0pxaUhJTUVQWmxSbnc5N2FqNnRKdk11NkxfS3pEVXVwNmxtUzI0UFlsNm8tX3hvMWxXUVAycHZJa2xCNDkzUjk0a240ZnNVcHhsTFZlaS1TWHJoT3Bydw?oc=5"
+      },
+      {
+        "title": "美联储年终盘点：“沃什时代”大变革将至 2027年利率更难猜了？",
+        "source": "富途牛牛",
+        "published": "Fri, 25 Dec 2026 03:56:54 GMT",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1dVYzg1MmtFbmxpRm4tanVianRGMzBHVVhSN2ZfMC1GMHZwcWNzZEk2SmMyVUhxbkJmQTFfTkJOMm9lQTU4aHFpd1ZZeXptalJaRG50c2NDTHlPanpWMFFzT0EzakF5T2x1ZE13S3hxXzk0OW5RZGlxTUw5cHo2cTI3VmdoZERBdXJ4SzdQSlhsY21RbTNYbzJDZEZSQVE?oc=5"
       }
     ],
     "events": [
       {
         "key": "central_bank",
         "label": "央行与利率",
-        "headline_count": 1,
+        "headline_count": 3,
         "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
         "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
         "watch": [
@@ -310,16 +326,96 @@
           {
             "code": "USDCNH",
             "label": "USD/CNH",
-            "value": "6.6848 / +0.09%",
+            "value": "6.6844 / +0.09%",
             "state": "fresh"
           }
         ],
         "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
         "headlines": [
           {
-            "title": "美联储年终盘点：“沃什时代”大变革将至 2027年利率更难猜了？",
+            "title": "2026盘点 | 十大财经事件出炉！黄金见顶、油价飙升、美联储转向加息、黄仁勋回归...还有这些重磅大事港美股资讯",
+            "source": "华盛通",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00YkVzY0lxc0xmQ2I4VGJRRFFCclRVbzJoWHJNQjlpZ0ZicDgwa3lNcHRmQVBPRi1CRk40QjZldVN6UHliOTJBVWJFVUZ4RVVhOUhqOEY0NUJGNFVpejZ2djZB?oc=5"
+          },
+          {
+            "title": "AI泡沫、政府托市、美联储迷失方向！TS Lombard发布2027年最疯狂预测",
             "source": "富途牛牛",
-            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1dVYzg1MmtFbmxpRm4tanVianRGMzBHVVhSN2ZfMC1GMHZwcWNzZEk2SmMyVUhxbkJmQTFfTkJOMm9lQTU4aHFpd1ZZeXptalJaRG50c2NDTHlPanpWMFFzT0EzakF5T2x1ZE13S3hxXzk0OW5RZGlxTUw5cHo2cTI3VmdoZERBdXJ4SzdQSlhsY21RbTNYbzJDZEZSQVE?oc=5"
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY2NWeHJCa180U0VqQW1uSEdMa0E4QmtPWk5nTjBMNFdSc25VNmhaQ1FDNlQ5MFFjR3V2VWNnQUNuVzdVTUd0Z0pxaUhJTUVQWmxSbnc5N2FqNnRKdk11NkxfS3pEVXVwNmxtUzI0UFlsNm8tX3hvMWxXUVAycHZJa2xCNDkzUjk0a240ZnNVcHhsTFZlaS1TWHJoT3Bydw?oc=5"
+          }
+        ]
+      },
+      {
+        "key": "commodities",
+        "label": "商品与成本",
+        "headline_count": 2,
+        "macro_path": "商品价格 → 输入成本与通胀预期 → 企业利润分配",
+        "a_share_lens": "能源、化工、有色、航空运输与中下游成本敏感行业",
+        "watch": [
+          {
+            "code": "WTI",
+            "label": "原油",
+            "value": "80.60 / -0.85%",
+            "state": "fresh"
+          },
+          {
+            "code": "GOLD",
+            "label": "黄金",
+            "value": "3,653.85 / +0.97%",
+            "state": "fresh"
+          },
+          {
+            "code": "US10Y",
+            "label": "美债10Y",
+            "value": "4.94%",
+            "state": "stale"
+          }
+        ],
+        "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
+        "headlines": [
+          {
+            "title": "2026盘点 | 十大财经事件出炉！黄金见顶、油价飙升、美联储转向加息、黄仁勋回归...还有这些重磅大事港美股资讯",
+            "source": "华盛通",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00YkVzY0lxc0xmQ2I4VGJRRFFCclRVbzJoWHJNQjlpZ0ZicDgwa3lNcHRmQVBPRi1CRk40QjZldVN6UHliOTJBVWJFVUZ4RVVhOUhqOEY0NUJGNFVpejZ2djZB?oc=5"
+          },
+          {
+            "title": "黄金势创13年来最差年度表现，华尔街押注明年反弹，多家大行看至5000美元",
+            "source": "富途牛牛",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMDdKMnhrYlp4SDUzQUQyc05oeHpzTEpFR2lURVdabU5fbHVjWUlyb3BCd3Nab3VUSE9tUDJjcEhwQWMyVVRPTS1JOVg2NmhZbThvZFg1LS1rVnJtMzVJQWM2d3RkZUYxWFRVeWI3UVVfUG5hYXV6Y0RzZHY2TEJMWWZlS3VsdTdkNjFvQnY5ZnU4SnBackYtd1Fsemc?oc=5"
+          }
+        ]
+      },
+      {
+        "key": "currency",
+        "label": "美元与人民币",
+        "headline_count": 1,
+        "macro_path": "美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好",
+        "a_share_lens": "外资敏感权重、航空造纸、出口链与离岸中国资产",
+        "watch": [
+          {
+            "code": "DXY",
+            "label": "美元指数",
+            "value": "106.12 / -0.01%",
+            "state": "fresh"
+          },
+          {
+            "code": "USDCNH",
+            "label": "USD/CNH",
+            "value": "6.6844 / +0.09%",
+            "state": "fresh"
+          },
+          {
+            "code": "A50",
+            "label": "富时A50",
+            "value": "12,684.36 / +0.00%",
+            "state": "fresh"
+          }
+        ],
+        "invalidation": "失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。",
+        "headlines": [
+          {
+            "title": "黄金势创13年来最差年度表现，华尔街押注明年反弹，多家大行看至5000美元",
+            "source": "富途牛牛",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMDdKMnhrYlp4SDUzQUQyc05oeHpzTEpFR2lURVdabU5fbHVjWUlyb3BCd3Nab3VUSE9tUDJjcEhwQWMyVVRPTS1JOVg2NmhZbThvZFg1LS1rVnJtMzVJQWM2d3RkZUYxWFRVeWI3UVVfUG5hYXV6Y0RzZHY2TEJMWWZlS3VsdTdkNjFvQnY5ZnU4SnBackYtd1Fsemc?oc=5"
           }
         ]
       }
@@ -329,11 +425,11 @@
   },
   "scorecard": {
     "schema_version": 1,
-    "generated_at": "2026-12-25 22:43",
+    "generated_at": "2026-12-26 02:49",
     "method": "真实运行信号的前向检验；不使用回填的全球与新闻数据伪造历史成绩。",
     "status": "ready",
     "minimum_samples": 20,
-    "signal_count": 483,
+    "signal_count": 484,
     "matured_1d": 481,
     "directional_1d": 421,
     "hit_rate_1d": 43.7,
@@ -370,14 +466,39 @@
       }
     ],
     "current": {
-      "captured_at": "2026-12-25 22:43",
-      "slot": "close",
+      "captured_at": "2026-12-26 02:49",
+      "slot": "night",
       "score": "-32",
       "stance": "防守优先",
       "confidence": "中",
       "health": "markets,us10y,vix"
     },
     "recent": [
+      {
+        "captured_at": "2026-12-26 02:49",
+        "slot": "night",
+        "signal_date": "2026-12-26",
+        "market_asof_date": "2026-12-25",
+        "score": "-32",
+        "stance": "防守优先",
+        "confidence": "中",
+        "sh_close": "3557.74",
+        "sh_pct": "-0.72",
+        "global_avg": "0.8644",
+        "a50_pct": "0.0028382213812738755",
+        "usdcnh": "6.6844",
+        "usdcnh_pct": "0.08534595055924576",
+        "dxy": "106.1201",
+        "dxy_pct": "-0.012625608314065229",
+        "vix": "15.44",
+        "us10y": "4.94",
+        "health": "markets,us10y,vix",
+        "return_1d": null,
+        "return_3d": null,
+        "return_5d": null,
+        "direction": -1,
+        "hit_1d": null
+      },
       {
         "captured_at": "2026-12-25 22:43",
         "slot": "close",
@@ -849,31 +970,6 @@
         "health": "markets,us10y,vix",
         "return_1d": -0.58,
         "return_3d": -1.117814,
-        "return_5d": null,
-        "direction": 1,
-        "hit_1d": false
-      },
-      {
-        "captured_at": "2026-12-22 05:09",
-        "slot": "night",
-        "signal_date": "2026-12-22",
-        "market_asof_date": "2026-12-21",
-        "score": "22",
-        "stance": "谨慎偏多",
-        "confidence": "中",
-        "sh_close": "3624.26",
-        "sh_pct": "0.12",
-        "global_avg": "0.841",
-        "a50_pct": "-0.19737152750451958",
-        "usdcnh": "6.7093",
-        "usdcnh_pct": "-0.043204910461547286",
-        "dxy": "106.2129",
-        "dxy_pct": "-0.16402318319650444",
-        "vix": "15.44",
-        "us10y": "4.94",
-        "health": "markets,us10y,vix",
-        "return_1d": -0.68,
-        "return_3d": -1.257057,
         "return_5d": null,
         "direction": 1,
         "hit_1d": false
