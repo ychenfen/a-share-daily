@@ -19,7 +19,7 @@
 <a href="https://ychenfen.github.io/a-share-daily/"><img alt="A-Share Pulse 市场天气台" src="assets/social-preview.png"></a>
 
 > [!NOTE]
-> **🟢 盘中** · 外围收盘已更新 · 最后检查 `2026-12-25 10:33`（北京时间）
+> **🟢 盘中** · 开盘脉搏已更新 · 最后检查 `2026-12-25 16:51`（北京时间）
 
 [🌐 在线大屏](https://ychenfen.github.io/a-share-daily/) · [一键生成自己的版本](https://github.com/ychenfen/a-share-daily/generate) · [最新 JSON](data/latest.json) · [运行状态](data/status.json) · [完整历史](data/) · [数据字典](docs/DATA_SCHEMA.md) · [自动任务](https://github.com/ychenfen/a-share-daily/actions) · [讨论区](https://github.com/ychenfen/a-share-daily/discussions) · [路线图](ROADMAP.md) · [参与贡献](CONTRIBUTING.md)
 
@@ -48,7 +48,7 @@
 
 ![全球市场与跨市场风险温度](charts/global_dashboard.svg)
 
-> **风险温度 +10 · 谨慎偏多**（置信度：中）
+> **风险温度 +7 · 谨慎偏多**（置信度：中）
 > 风险偏好略占优，但信号并未形成全面共振。
 
 | 市场 | 地区 | 收盘 | 涨跌幅 |
@@ -66,9 +66,9 @@
 
 | 资产 | 角色 | 最新值 | 涨跌幅 | 状态 |
 | --- | --- | ---: | ---: | --- |
-| 富时中国 A50 期货 | 低权重计分 | 12,756.88 | +0.53% | 最新 |
-| 美元兑离岸人民币 | 低权重计分 | 6.6809 | +0.03% | 最新 |
-| 美元指数 | 低权重计分 | 106.17 | +0.03% | 最新 |
+| 富时中国 A50 期货 | 低权重计分 | 12,679.72 | -0.08% | 最新 |
+| 美元兑离岸人民币 | 低权重计分 | 6.6844 | +0.09% | 最新 |
+| 美元指数 | 低权重计分 | 106.12 | -0.01% | 最新 |
 | COMEX 黄金 | 背景观察 | 3,653.85 | +0.97% | 最新 |
 | WTI 原油 | 背景观察 | 80.60 | -0.85% | 最新 |
 
@@ -82,11 +82,11 @@
 | 市场宽度 | 涨 2972 / 跌 2416 | +2.1 | 上涨家数占优时提高风险偏好 |
 | 短线情绪 | 涨停 62 / 跌停 14 / 炸板率 27.1% | +4.6 | 涨停扩散加分，炸板率过高扣分 |
 | 外围股市 | 6 个市场均值 +0.86% | +6.1 | 衡量隔夜风险偏好共振 |
-| A50 先行 | 富时 A50 +0.53% | +3.2 | 离岸期货只作低权重先行确认，避免重复计算 A 股现货动量 |
-| 美元与人民币 | USD/CNH 6.6809 (+0.03%) / DXY 106.17 (+0.03%) | -0.6 | 美元走弱与人民币走强通常缓解外部流动性压力 |
+| A50 先行 | 富时 A50 -0.08% | -0.5 | 离岸期货只作低权重先行确认，避免重复计算 A 股现货动量 |
+| 美元与人民币 | USD/CNH 6.6844 (+0.09%) / DXY 106.12 (-0.01%) | -1.0 | 美元走弱与人民币走强通常缓解外部流动性压力 |
 | 波动压力 | VIX 15.44 | +0.0 | VIX 越高，全球避险需求通常越强 |
 | 利率压力 | 美债 10Y 4.94% | -5.0 | 长端利率偏高时压制高估值资产 |
-| 新闻语气 | 正向词 0 / 风险词 1 | -2.0 | 标题关键词只做低权重提示，不代替事实核验 |
+| 新闻语气 | 正向词 0 / 风险词 0 | +0.0 | 标题关键词只做低权重提示，不代替事实核验 |
 
 ### 事件传导链
 
@@ -94,7 +94,7 @@
 
 | 事件线索 | 宏观传导 | A 股映射 | 观察指标 | 失效条件 |
 | --- | --- | --- | --- | --- |
-| 央行与利率（2 条） | 政策利率预期 → 美债收益率与美元 → 全球流动性 | 高估值成长、券商、地产与人民币敏感资产 | 美债10Y 4.94%（最近有效值） / 美元指数 106.17 / +0.03%（最新） / USD/CNH 6.6809 / +0.03%（最新） | 失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。 |
+| 央行与利率（1 条） | 政策利率预期 → 美债收益率与美元 → 全球流动性 | 高估值成长、券商、地产与人民币敏感资产 | 美债10Y 4.94%（最近有效值） / 美元指数 106.12 / -0.01%（最新） / USD/CNH 6.6844 / +0.09%（最新） | 失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。 |
 
 ### 研究观察
 
@@ -103,7 +103,6 @@
 ### 新闻雷达
 
 - [晚报丨央行证监会共议汇金“平准基金”；市场押注特朗普否决MATCH法案概率升至65%；美股提前3小时休市；俄乌48小时圣诞停火生效；小米7.79亿港元“抄底”中创新航](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMQktKNmh4T3Q2TFBCWkNvSU5kcmJFM0RTQjFkRmZna2pQUDA0RWNpQVRjMkpUWjRTbGxicDBRdmtibkpzY2dmaVg5SG11WDhRcUdjX1N3aThHR2U2TjBXSg?oc=5) · 东方财富
-- [日央行：AI是影响加息步伐及时机关键因素美股US Stocks Quote - 外围新闻内容Golbal News Content](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVFFVjlOb1pEQm43OHlJZE1oRGg3QUVIdGN1czByWmlGbXd1UnAtZHNZSXVCTlp3RkRJbklMWHBKWWJsdlpOY29XNlRZUVlIeDUxWkxfa1VyZmJldzc2Q0R2NzVWM0hnbWI4S0VmRGlpNXFoTWdlUnBVOTM0UVNMX1R0SHhHOVd5?oc=5) · AASTOCKS.com
 - [全球市场 2027 年还有最后一场狂欢，2028 年便是万丈悬崖？](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbENOSzliT1c5eXJJR3VXSzB4dDk5RUZ2V0NSaGl4S09lc3M3LUFEalk5YS01TVc2LTlEMnJSa2xiYlVaekJENVB1VFNlNS1NV1VFamVaZW42LXBFTEhsOXZSdk0zU2Z0UFJrTzRwbVFPU3R3Z0x2OUhObE1GZDQ3VmVXZWZsN1NqVUhqODFOWkVzM0tubkIxbVZmZUU?oc=5) · 深潮TechFlow
 
 方法：透明规则评分：A股动量、市场宽度、短线情绪、外围股市、A50先行、美元与人民币、VIX、美债10Y和新闻标题低权重语气；黄金与原油只作背景，事件传导链不直接计分。

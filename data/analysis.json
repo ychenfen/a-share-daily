@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25 10:33",
-  "score": 10,
+  "generated_at": "2026-12-25 16:51",
+  "score": 7,
   "stance": "谨慎偏多",
   "color": "#e05a47",
   "confidence": "中",
@@ -33,14 +33,14 @@
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 +0.53%",
-      "contribution": 3.2,
+      "value": "富时 A50 -0.08%",
+      "contribution": -0.5,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6809 (+0.03%) / DXY 106.17 (+0.03%)",
-      "contribution": -0.6,
+      "value": "USD/CNH 6.6844 (+0.09%) / DXY 106.12 (-0.01%)",
+      "contribution": -1.0,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -57,8 +57,8 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 0 / 风险词 1",
-      "contribution": -2,
+      "value": "正向词 0 / 风险词 0",
+      "contribution": 0,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
@@ -67,8 +67,8 @@
   ],
   "news_tone": {
     "positive_hits": 0,
-    "negative_hits": 1,
-    "score": -2
+    "negative_hits": 0,
+    "score": 0
   },
   "news": [
     {
@@ -76,12 +76,6 @@
       "source": "东方财富",
       "published": "Thu, 24 Dec 2026 10:36:51 GMT",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMQktKNmh4T3Q2TFBCWkNvSU5kcmJFM0RTQjFkRmZna2pQUDA0RWNpQVRjMkpUWjRTbGxicDBRdmtibkpzY2dmaVg5SG11WDhRcUdjX1N3aThHR2U2TjBXSg?oc=5"
-    },
-    {
-      "title": "日央行：AI是影响加息步伐及时机关键因素美股US Stocks Quote - 外围新闻内容Golbal News Content",
-      "source": "AASTOCKS.com",
-      "published": "Thu, 24 Dec 2026 06:22:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVFFVjlOb1pEQm43OHlJZE1oRGg3QUVIdGN1czByWmlGbXd1UnAtZHNZSXVCTlp3RkRJbklMWHBKWWJsdlpOY29XNlRZUVlIeDUxWkxfa1VyZmJldzc2Q0R2NzVWM0hnbWI4S0VmRGlpNXFoTWdlUnBVOTM0UVNMX1R0SHhHOVd5?oc=5"
     },
     {
       "title": "全球市场 2027 年还有最后一场狂欢，2028 年便是万丈悬崖？",
@@ -94,7 +88,7 @@
     {
       "key": "central_bank",
       "label": "央行与利率",
-      "headline_count": 2,
+      "headline_count": 1,
       "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
       "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
       "watch": [
@@ -107,13 +101,13 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.17 / +0.03%",
+          "value": "106.12 / -0.01%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6809 / +0.03%",
+          "value": "6.6844 / +0.09%",
           "state": "fresh"
         }
       ],
@@ -123,11 +117,6 @@
           "title": "晚报丨央行证监会共议汇金“平准基金”；市场押注特朗普否决MATCH法案概率升至65%；美股提前3小时休市；俄乌48小时圣诞停火生效；小米7.79亿港元“抄底”中创新航",
           "source": "东方财富",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMQktKNmh4T3Q2TFBCWkNvSU5kcmJFM0RTQjFkRmZna2pQUDA0RWNpQVRjMkpUWjRTbGxicDBRdmtibkpzY2dmaVg5SG11WDhRcUdjX1N3aThHR2U2TjBXSg?oc=5"
-        },
-        {
-          "title": "日央行：AI是影响加息步伐及时机关键因素美股US Stocks Quote - 外围新闻内容Golbal News Content",
-          "source": "AASTOCKS.com",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVFFVjlOb1pEQm43OHlJZE1oRGg3QUVIdGN1czByWmlGbXd1UnAtZHNZSXVCTlp3RkRJbklMWHBKWWJsdlpOY29XNlRZUVlIeDUxWkxfa1VyZmJldzc2Q0R2NzVWM0hnbWI4S0VmRGlpNXFoTWdlUnBVOTM0UVNMX1R0SHhHOVd5?oc=5"
         }
       ]
     }
