@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26 10:19",
-  "score": -32,
+  "generated_at": "2026-12-26 16:28",
+  "score": -30,
   "stance": "防守优先",
   "color": "#08783e",
   "confidence": "中",
@@ -57,8 +57,8 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 1 / 风险词 1",
-      "contribution": 0,
+      "value": "正向词 2 / 风险词 1",
+      "contribution": 2,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
@@ -66,22 +66,22 @@
     "研究上优先压力测试与回撤控制，避免仅凭单条利好逆势下注。"
   ],
   "news_tone": {
-    "positive_hits": 1,
+    "positive_hits": 2,
     "negative_hits": 1,
-    "score": 0
+    "score": 2
   },
   "news": [
     {
-      "title": "2026盘点 | 十大财经事件出炉！黄金见顶、油价飙升、美联储转向加息、黄仁勋回归...还有这些重磅大事港美股资讯",
-      "source": "华盛通",
-      "published": "Fri, 25 Dec 2026 06:36:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00YkVzY0lxc0xmQ2I4VGJRRFFCclRVbzJoWHJNQjlpZ0ZicDgwa3lNcHRmQVBPRi1CRk40QjZldVN6UHliOTJBVWJFVUZ4RVVhOUhqOEY0NUJGNFVpejZ2djZB?oc=5"
+      "title": "2026全球市场十大惊魂：暴跌、逼空、熔断、闪崩，反转比涨跌更刺激！",
+      "source": "富途牛牛",
+      "published": "Sat, 26 Dec 2026 07:42:26 GMT",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbEJxMlVmRXQ5SmpHay1DaGZUUUFRemtwMjlqd2gtMTVRcmZMUlZJOG43TFF6YjAyM0JrZlJTMXlOOWdkdWlwSWpSSEVBSjZSTE1MYlczTmk4OEpsdGpiT3F2bldpemtxZkNVMzVkeEg1NEZseVRyWTNlZGo1RE43UnZaNS1FWVNjY01PT3l4OHJ0cHlpWjI2dS1SNGpneGc?oc=5"
     },
     {
-      "title": "AI泡沫、政府托市、美联储迷失方向！TS Lombard发布2027年最疯狂预测",
+      "title": "黄金周评：金价逼近一个月低位！美联储“鹰爪”压顶、美债收益率破5%，2027年大反弹还有戏吗？",
       "source": "富途牛牛",
-      "published": "Fri, 25 Dec 2026 13:55:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY2NWeHJCa180U0VqQW1uSEdMa0E4QmtPWk5nTjBMNFdSc25VNmhaQ1FDNlQ5MFFjR3V2VWNnQUNuVzdVTUd0Z0pxaUhJTUVQWmxSbnc5N2FqNnRKdk11NkxfS3pEVXVwNmxtUzI0UFlsNm8tX3hvMWxXUVAycHZJa2xCNDkzUjk0a240ZnNVcHhsTFZlaS1TWHJoT3Bydw?oc=5"
+      "published": "Sat, 26 Dec 2026 04:13:53 GMT",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTlZxRElURnhDNV8yRTZNcWg5ZEp0ZVZIclhaQXBnLXZOdTAyRW9BaWxUN1FpNUtHa0JQeUZMUGVhcEx4ajBxeHFrcExuUFlOQjhKRVBaMlVsVGN5RlhpTjVjN1RHcmdOWWV3OUJWS2Z0MTQ2bGI1WUpqUlFsUl84TUdVYmFzM2dQWjlidzhITGpyOTBxY2s2ay1zZExfdw?oc=5"
     },
     {
       "title": "2027年全球股市展望：美股、日股，谁更值得关注？",
@@ -90,23 +90,23 @@
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93RktSbFhseGRuSzItLW1HT3ExM1JaSndsOXluQlBLWm5OdlMtQ3BnWkZlcFFUd2dyWUIyLTJ5SldSaDJHdHY1c0N1cHRIMkR6TUtlaXFFVHY?oc=5"
     },
     {
+      "title": "AI泡沫、政府托市、美联储迷失方向！TS Lombard发布2027年最疯狂预测",
+      "source": "富途牛牛",
+      "published": "Fri, 25 Dec 2026 13:55:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY2NWeHJCa180U0VqQW1uSEdMa0E4QmtPWk5nTjBMNFdSc25VNmhaQ1FDNlQ5MFFjR3V2VWNnQUNuVzdVTUd0Z0pxaUhJTUVQWmxSbnc5N2FqNnRKdk11NkxfS3pEVXVwNmxtUzI0UFlsNm8tX3hvMWxXUVAycHZJa2xCNDkzUjk0a240ZnNVcHhsTFZlaS1TWHJoT3Bydw?oc=5"
+    },
+    {
       "title": "黄金势创13年来最差年度表现，华尔街押注明年反弹，多家大行看至5000美元",
       "source": "富途牛牛",
       "published": "Fri, 25 Dec 2026 16:00:01 GMT",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMDdKMnhrYlp4SDUzQUQyc05oeHpzTEpFR2lURVdabU5fbHVjWUlyb3BCd3Nab3VUSE9tUDJjcEhwQWMyVVRPTS1JOVg2NmhZbThvZFg1LS1rVnJtMzVJQWM2d3RkZUYxWFRVeWI3UVVfUG5hYXV6Y0RzZHY2TEJMWWZlS3VsdTdkNjFvQnY5ZnU4SnBackYtd1Fsemc?oc=5"
-    },
-    {
-      "title": "美联储年终盘点：“沃什时代”大变革将至 2027年利率更难猜了？",
-      "source": "富途牛牛",
-      "published": "Fri, 25 Dec 2026 03:56:54 GMT",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1dVYzg1MmtFbmxpRm4tanVianRGMzBHVVhSN2ZfMC1GMHZwcWNzZEk2SmMyVUhxbkJmQTFfTkJOMm9lQTU4aHFpd1ZZeXptalJaRG50c2NDTHlPanpWMFFzT0EzakF5T2x1ZE13S3hxXzk0OW5RZGlxTUw5cHo2cTI3VmdoZERBdXJ4SzdQSlhsY21RbTNYbzJDZEZSQVE?oc=5"
     }
   ],
   "events": [
     {
       "key": "central_bank",
       "label": "央行与利率",
-      "headline_count": 3,
+      "headline_count": 2,
       "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
       "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
       "watch": [
@@ -132,9 +132,9 @@
       "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
       "headlines": [
         {
-          "title": "2026盘点 | 十大财经事件出炉！黄金见顶、油价飙升、美联储转向加息、黄仁勋回归...还有这些重磅大事港美股资讯",
-          "source": "华盛通",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00YkVzY0lxc0xmQ2I4VGJRRFFCclRVbzJoWHJNQjlpZ0ZicDgwa3lNcHRmQVBPRi1CRk40QjZldVN6UHliOTJBVWJFVUZ4RVVhOUhqOEY0NUJGNFVpejZ2djZB?oc=5"
+          "title": "黄金周评：金价逼近一个月低位！美联储“鹰爪”压顶、美债收益率破5%，2027年大反弹还有戏吗？",
+          "source": "富途牛牛",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTlZxRElURnhDNV8yRTZNcWg5ZEp0ZVZIclhaQXBnLXZOdTAyRW9BaWxUN1FpNUtHa0JQeUZMUGVhcEx4ajBxeHFrcExuUFlOQjhKRVBaMlVsVGN5RlhpTjVjN1RHcmdOWWV3OUJWS2Z0MTQ2bGI1WUpqUlFsUl84TUdVYmFzM2dQWjlidzhITGpyOTBxY2s2ay1zZExfdw?oc=5"
         },
         {
           "title": "AI泡沫、政府托市、美联储迷失方向！TS Lombard发布2027年最疯狂预测",
@@ -172,9 +172,9 @@
       "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
       "headlines": [
         {
-          "title": "2026盘点 | 十大财经事件出炉！黄金见顶、油价飙升、美联储转向加息、黄仁勋回归...还有这些重磅大事港美股资讯",
-          "source": "华盛通",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00YkVzY0lxc0xmQ2I4VGJRRFFCclRVbzJoWHJNQjlpZ0ZicDgwa3lNcHRmQVBPRi1CRk40QjZldVN6UHliOTJBVWJFVUZ4RVVhOUhqOEY0NUJGNFVpejZ2djZB?oc=5"
+          "title": "黄金周评：金价逼近一个月低位！美联储“鹰爪”压顶、美债收益率破5%，2027年大反弹还有戏吗？",
+          "source": "富途牛牛",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTlZxRElURnhDNV8yRTZNcWg5ZEp0ZVZIclhaQXBnLXZOdTAyRW9BaWxUN1FpNUtHa0JQeUZMUGVhcEx4ajBxeHFrcExuUFlOQjhKRVBaMlVsVGN5RlhpTjVjN1RHcmdOWWV3OUJWS2Z0MTQ2bGI1WUpqUlFsUl84TUdVYmFzM2dQWjlidzhITGpyOTBxY2s2ay1zZExfdw?oc=5"
         },
         {
           "title": "黄金势创13年来最差年度表现，华尔街押注明年反弹，多家大行看至5000美元",
@@ -215,6 +215,41 @@
           "title": "黄金势创13年来最差年度表现，华尔街押注明年反弹，多家大行看至5000美元",
           "source": "富途牛牛",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMDdKMnhrYlp4SDUzQUQyc05oeHpzTEpFR2lURVdabU5fbHVjWUlyb3BCd3Nab3VUSE9tUDJjcEhwQWMyVVRPTS1JOVg2NmhZbThvZFg1LS1rVnJtMzVJQWM2d3RkZUYxWFRVeWI3UVVfUG5hYXV6Y0RzZHY2TEJMWWZlS3VsdTdkNjFvQnY5ZnU4SnBackYtd1Fsemc?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "domestic_policy",
+      "label": "国内政策与需求",
+      "headline_count": 1,
+      "macro_path": "国内政策预期 → 信用与需求 → 盈利修复和风险溢价",
+      "a_share_lens": "金融地产、基建、消费与顺周期方向",
+      "watch": [
+        {
+          "code": "A50",
+          "label": "富时A50",
+          "value": "12,578.70 / -0.05%",
+          "state": "fresh"
+        },
+        {
+          "code": "HSI",
+          "label": "恒生指数",
+          "value": "22,697.41 / +0.46%",
+          "state": "fresh"
+        },
+        {
+          "code": "USDCNH",
+          "label": "USD/CNH",
+          "value": "6.6845 / +0.09%",
+          "state": "fresh"
+        }
+      ],
+      "invalidation": "失效条件：若 A50、港股与人民币均未改善，政策标题仍需等待价格和数据验证。",
+      "headlines": [
+        {
+          "title": "2026全球市场十大惊魂：暴跌、逼空、熔断、闪崩，反转比涨跌更刺激！",
+          "source": "富途牛牛",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbEJxMlVmRXQ5SmpHay1DaGZUUUFRemtwMjlqd2gtMTVRcmZMUlZJOG43TFF6YjAyM0JrZlJTMXlOOWdkdWlwSWpSSEVBSjZSTE1MYlczTmk4OEpsdGpiT3F2bldpemtxZkNVMzVkeEg1NEZseVRyWTNlZGo1RE43UnZaNS1FWVNjY01PT3l4OHJ0cHlpWjI2dS1SNGpneGc?oc=5"
         }
       ]
     }
