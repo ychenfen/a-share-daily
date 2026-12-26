@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26 02:49",
+  "generated_at": "2026-12-26 10:19",
   "status": {
     "schema_version": 1,
-    "checked_at": "2026-12-26 02:49",
-    "slot": "night",
-    "slot_label": "夜间校验",
+    "checked_at": "2026-12-26 10:19",
+    "slot": "overnight",
+    "slot_label": "外围收盘",
     "target_date": "2026-12-26",
     "market_data_date": "2026-12-25",
     "market_state": "non_trading",
@@ -15,7 +15,7 @@
   },
   "global": {
     "schema_version": 1,
-    "generated_at": "2026-12-26 02:49",
+    "generated_at": "2026-12-26 10:19",
     "markets": [
       {
         "code": "SPX",
@@ -97,11 +97,11 @@
         "region": "中国离岸",
         "kind": "future",
         "role": "scored",
-        "close": 12684.36,
-        "pct": 0.0028382213812738755,
-        "change": 0.3600000000005821,
-        "previous_close": 12684.0,
-        "quote_time": "2026-12-26 01:49:55",
+        "close": 12578.7,
+        "pct": -0.05005959475565813,
+        "change": -6.299999999999272,
+        "previous_close": 12585.0,
+        "quote_time": "2026-12-26 05:14:50",
         "stale": false
       },
       {
@@ -110,11 +110,11 @@
         "region": "中国离岸",
         "kind": "fx",
         "role": "scored",
-        "close": 6.6844,
-        "pct": 0.08534595055924576,
-        "change": 0.005700000000000038,
+        "close": 6.6845,
+        "pct": 0.08684324793746256,
+        "change": 0.005799999999999805,
         "previous_close": 6.6787,
-        "quote_time": "2026-12-26 02:49:24",
+        "quote_time": "2026-12-26 05:59:59",
         "stale": false
       },
       {
@@ -127,7 +127,7 @@
         "pct": -0.012625608314065229,
         "change": -0.013400000000004297,
         "previous_close": 106.1335,
-        "quote_time": "2026-12-26 02:24:07",
+        "quote_time": "2026-12-26 06:02:17",
         "stale": false
       },
       {
@@ -195,7 +195,7 @@
   },
   "analysis": {
     "schema_version": 1,
-    "generated_at": "2026-12-26 02:49",
+    "generated_at": "2026-12-26 10:19",
     "score": -32,
     "stance": "防守优先",
     "color": "#08783e",
@@ -228,13 +228,13 @@
       },
       {
         "label": "A50 先行",
-        "value": "富时 A50 +0.00%",
-        "contribution": 0.0,
+        "value": "富时 A50 -0.05%",
+        "contribution": -0.3,
         "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
       },
       {
         "label": "美元与人民币",
-        "value": "USD/CNH 6.6844 (+0.09%) / DXY 106.12 (-0.01%)",
+        "value": "USD/CNH 6.6845 (+0.09%) / DXY 106.12 (-0.01%)",
         "contribution": -1.0,
         "note": "美元走弱与人民币走强通常缓解外部流动性压力"
       },
@@ -273,6 +273,12 @@
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00YkVzY0lxc0xmQ2I4VGJRRFFCclRVbzJoWHJNQjlpZ0ZicDgwa3lNcHRmQVBPRi1CRk40QjZldVN6UHliOTJBVWJFVUZ4RVVhOUhqOEY0NUJGNFVpejZ2djZB?oc=5"
       },
       {
+        "title": "AI泡沫、政府托市、美联储迷失方向！TS Lombard发布2027年最疯狂预测",
+        "source": "富途牛牛",
+        "published": "Fri, 25 Dec 2026 13:55:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY2NWeHJCa180U0VqQW1uSEdMa0E4QmtPWk5nTjBMNFdSc25VNmhaQ1FDNlQ5MFFjR3V2VWNnQUNuVzdVTUd0Z0pxaUhJTUVQWmxSbnc5N2FqNnRKdk11NkxfS3pEVXVwNmxtUzI0UFlsNm8tX3hvMWxXUVAycHZJa2xCNDkzUjk0a240ZnNVcHhsTFZlaS1TWHJoT3Bydw?oc=5"
+      },
+      {
         "title": "2027年全球股市展望：美股、日股，谁更值得关注？",
         "source": "EBC Financial Group",
         "published": "Fri, 25 Dec 2026 09:25:00 GMT",
@@ -283,18 +289,6 @@
         "source": "富途牛牛",
         "published": "Fri, 25 Dec 2026 16:00:01 GMT",
         "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMDdKMnhrYlp4SDUzQUQyc05oeHpzTEpFR2lURVdabU5fbHVjWUlyb3BCd3Nab3VUSE9tUDJjcEhwQWMyVVRPTS1JOVg2NmhZbThvZFg1LS1rVnJtMzVJQWM2d3RkZUYxWFRVeWI3UVVfUG5hYXV6Y0RzZHY2TEJMWWZlS3VsdTdkNjFvQnY5ZnU4SnBackYtd1Fsemc?oc=5"
-      },
-      {
-        "title": "全球市场 2027 年还有最后一场狂欢，2028 年便是万丈悬崖？",
-        "source": "深潮TechFlow",
-        "published": "Fri, 25 Dec 2026 01:39:44 GMT",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbENOSzliT1c5eXJJR3VXSzB4dDk5RUZ2V0NSaGl4S09lc3M3LUFEalk5YS01TVc2LTlEMnJSa2xiYlVaekJENVB1VFNlNS1NV1VFamVaZW42LXBFTEhsOXZSdk0zU2Z0UFJrTzRwbVFPU3R3Z0x2OUhObE1GZDQ3VmVXZWZsN1NqVUhqODFOWkVzM0tubkIxbVZmZUU?oc=5"
-      },
-      {
-        "title": "AI泡沫、政府托市、美联储迷失方向！TS Lombard发布2027年最疯狂预测",
-        "source": "富途牛牛",
-        "published": "Fri, 25 Dec 2026 13:55:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY2NWeHJCa180U0VqQW1uSEdMa0E4QmtPWk5nTjBMNFdSc25VNmhaQ1FDNlQ5MFFjR3V2VWNnQUNuVzdVTUd0Z0pxaUhJTUVQWmxSbnc5N2FqNnRKdk11NkxfS3pEVXVwNmxtUzI0UFlsNm8tX3hvMWxXUVAycHZJa2xCNDkzUjk0a240ZnNVcHhsTFZlaS1TWHJoT3Bydw?oc=5"
       },
       {
         "title": "美联储年终盘点：“沃什时代”大变革将至 2027年利率更难猜了？",
@@ -326,7 +320,7 @@
           {
             "code": "USDCNH",
             "label": "USD/CNH",
-            "value": "6.6844 / +0.09%",
+            "value": "6.6845 / +0.09%",
             "state": "fresh"
           }
         ],
@@ -400,13 +394,13 @@
           {
             "code": "USDCNH",
             "label": "USD/CNH",
-            "value": "6.6844 / +0.09%",
+            "value": "6.6845 / +0.09%",
             "state": "fresh"
           },
           {
             "code": "A50",
             "label": "富时A50",
-            "value": "12,684.36 / +0.00%",
+            "value": "12,578.70 / -0.05%",
             "state": "fresh"
           }
         ],
@@ -425,11 +419,11 @@
   },
   "scorecard": {
     "schema_version": 1,
-    "generated_at": "2026-12-26 02:49",
+    "generated_at": "2026-12-26 10:19",
     "method": "真实运行信号的前向检验；不使用回填的全球与新闻数据伪造历史成绩。",
     "status": "ready",
     "minimum_samples": 20,
-    "signal_count": 484,
+    "signal_count": 485,
     "matured_1d": 481,
     "directional_1d": 421,
     "hit_rate_1d": 43.7,
@@ -466,14 +460,39 @@
       }
     ],
     "current": {
-      "captured_at": "2026-12-26 02:49",
-      "slot": "night",
+      "captured_at": "2026-12-26 10:19",
+      "slot": "overnight",
       "score": "-32",
       "stance": "防守优先",
       "confidence": "中",
       "health": "markets,us10y,vix"
     },
     "recent": [
+      {
+        "captured_at": "2026-12-26 10:19",
+        "slot": "overnight",
+        "signal_date": "2026-12-26",
+        "market_asof_date": "2026-12-25",
+        "score": "-32",
+        "stance": "防守优先",
+        "confidence": "中",
+        "sh_close": "3557.74",
+        "sh_pct": "-0.72",
+        "global_avg": "0.8644",
+        "a50_pct": "-0.05005959475565813",
+        "usdcnh": "6.6845",
+        "usdcnh_pct": "0.08684324793746256",
+        "dxy": "106.1201",
+        "dxy_pct": "-0.012625608314065229",
+        "vix": "15.44",
+        "us10y": "4.94",
+        "health": "markets,us10y,vix",
+        "return_1d": null,
+        "return_3d": null,
+        "return_5d": null,
+        "direction": -1,
+        "hit_1d": null
+      },
       {
         "captured_at": "2026-12-26 02:49",
         "slot": "night",
@@ -940,31 +959,6 @@
         "usdcnh_pct": "0.023848561633643683",
         "dxy": "106.132",
         "dxy_pct": "-0.04482970363420824",
-        "vix": "15.44",
-        "us10y": "4.94",
-        "health": "markets,us10y,vix",
-        "return_1d": -0.58,
-        "return_3d": -1.117814,
-        "return_5d": null,
-        "direction": 1,
-        "hit_1d": false
-      },
-      {
-        "captured_at": "2026-12-22 11:19",
-        "slot": "overnight",
-        "signal_date": "2026-12-22",
-        "market_asof_date": "2026-12-22",
-        "score": "18",
-        "stance": "谨慎偏多",
-        "confidence": "中",
-        "sh_close": "3624.26",
-        "sh_pct": "0.12",
-        "global_avg": "0.7377",
-        "a50_pct": "-0.06602659951207013",
-        "usdcnh": "6.7115",
-        "usdcnh_pct": "0.037263377552543275",
-        "dxy": "106.2634",
-        "dxy_pct": "0.07892288160815664",
         "vix": "15.44",
         "us10y": "4.94",
         "health": "markets,us10y,vix",
