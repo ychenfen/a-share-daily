@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27 18:39",
+  "generated_at": "2026-12-27 22:27",
   "status": {
     "schema_version": 1,
-    "checked_at": "2026-12-27 18:39",
-    "slot": "midday",
-    "slot_label": "午间脉搏",
+    "checked_at": "2026-12-27 22:27",
+    "slot": "close",
+    "slot_label": "收盘快照",
     "target_date": "2026-12-27",
     "market_data_date": "2026-12-25",
     "market_state": "non_trading",
@@ -15,7 +15,7 @@
   },
   "global": {
     "schema_version": 1,
-    "generated_at": "2026-12-27 18:39",
+    "generated_at": "2026-12-27 22:27",
     "markets": [
       {
         "code": "SPX",
@@ -195,7 +195,7 @@
   },
   "analysis": {
     "schema_version": 1,
-    "generated_at": "2026-12-27 18:39",
+    "generated_at": "2026-12-27 22:27",
     "score": -34,
     "stance": "防守优先",
     "color": "#08783e",
@@ -267,15 +267,15 @@
     },
     "news": [
       {
-        "title": "环球下周看点：全球市场迎年度收官，美联储会议纪要成焦点",
-        "source": "财联社",
-        "published": "Sat, 26 Dec 2026 19:38:43 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5hR2VWRmRySHlPUjBsT2hEZDZjQUxxR010b2FOT3d2V21YWTRfZk1NbGczNHh0TzI1MlYzTTc2MlhHTE1KcjhpUQ?oc=5"
+        "title": "下周大事提醒丨全球市场迎4天交易周，美联储纪要、中国PMI与特朗普芯片法案悬念待揭",
+        "source": "AASTOCKS.com",
+        "published": "Sun, 27 Dec 2026 12:11:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfa2t2VzFKQ3c3MWQ3aGxQZGctMldRdk9SNjFVdlJrYzNWZ2xzTGZDOXdzUnZwbDBodENUYVFYS1VCZ3k5UjQxNkhBbUlsc1hoeFVpT2Y1c2lHVmV5Q2RaMmRtQ2pfQWswcEZ5MlJjYw?oc=5"
       },
       {
         "title": "一周展望：美联储纪要聚焦加息分歧，俄乌停火窗口迎考验！跨年周暗藏大波动？-市场参考",
         "source": "金十数据",
-        "published": "Sun, 27 Dec 2026 05:16:16 GMT",
+        "published": "Sun, 27 Dec 2026 10:54:07 GMT",
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IaXBxdWpzN1lrTVNXLXlCcDI4b0R6eDI4SDBxLU9ScXlnTEdkc1VyMnRSMDN2SmFuTVRLS3FQdGVSMlNHcXg4UC02REVSNnM?oc=5"
       },
       {
@@ -285,10 +285,10 @@
         "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWkVla3RYWHd5R2xyWHZSU1BvdnZueUpTZUtTTnd2UFpWdTFmX0w3UWx1TVFVZnJvNWloMU9CSmE2b2VJRUQ1VERodmxYSGlBVHd3TXpESjI3cEc0eFJQQnFuQ2gyTldocmVmSFF0bVF3TUU2SHRQUlY3alhvM2FCcEw2cldWX0ZtYTJmZw?oc=5"
       },
       {
-        "title": "国际金价785 了，金饰却还在1090 以上，这差价你怎么看？|美联储|黄金|金价_新浪新闻",
-        "source": "新浪网",
-        "published": "Sat, 26 Dec 2026 11:32:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tSXE3UkFMZHRMU1FlZ1VqYW5CdjZHQzZNbzh2R0xaXzJET2Vqbk4zTWNxeHVZZFZNN3hzZmtXS2dIQmN1cGwtNHlwQ1g3aVdpNDhtSmlDdm5jbmprcVhIV0hvVQ?oc=5"
+        "title": "环球下周看点：全球市场迎年度收官，美联储会议纪要成焦点",
+        "source": "财联社",
+        "published": "Sat, 26 Dec 2026 19:38:43 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5hR2VWRmRySHlPUjBsT2hEZDZjQUxxR010b2FOT3d2V21YWTRfZk1NbGczNHh0TzI1MlYzTTc2MlhHTE1KcjhpUQ?oc=5"
       }
     ],
     "events": [
@@ -321,9 +321,9 @@
         "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
         "headlines": [
           {
-            "title": "环球下周看点：全球市场迎年度收官，美联储会议纪要成焦点",
-            "source": "财联社",
-            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5hR2VWRmRySHlPUjBsT2hEZDZjQUxxR010b2FOT3d2V21YWTRfZk1NbGczNHh0TzI1MlYzTTc2MlhHTE1KcjhpUQ?oc=5"
+            "title": "下周大事提醒丨全球市场迎4天交易周，美联储纪要、中国PMI与特朗普芯片法案悬念待揭",
+            "source": "AASTOCKS.com",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfa2t2VzFKQ3c3MWQ3aGxQZGctMldRdk9SNjFVdlJrYzNWZ2xzTGZDOXdzUnZwbDBodENUYVFYS1VCZ3k5UjQxNkhBbUlsc1hoeFVpT2Y1c2lHVmV5Q2RaMmRtQ2pfQWswcEZ5MlJjYw?oc=5"
           },
           {
             "title": "一周展望：美联储纪要聚焦加息分歧，俄乌停火窗口迎考验！跨年周暗藏大波动？-市场参考",
@@ -333,22 +333,22 @@
         ]
       },
       {
-        "key": "commodities",
-        "label": "商品与成本",
+        "key": "technology",
+        "label": "科技与产业",
         "headline_count": 1,
-        "macro_path": "商品价格 → 输入成本与通胀预期 → 企业利润分配",
-        "a_share_lens": "能源、化工、有色、航空运输与中下游成本敏感行业",
+        "macro_path": "科技盈利与估值 → 全球成长风格 → 风险偏好扩散",
+        "a_share_lens": "半导体、算力、通信与其他高估值成长方向",
         "watch": [
           {
-            "code": "WTI",
-            "label": "原油",
-            "value": "80.60 / -0.85%",
+            "code": "NDX",
+            "label": "纳斯达克",
+            "value": "25,187.15 / +0.63%",
             "state": "fresh"
           },
           {
-            "code": "GOLD",
-            "label": "黄金",
-            "value": "3,653.85 / +0.97%",
+            "code": "A50",
+            "label": "富时A50",
+            "value": "12,578.70 / -0.05%",
             "state": "fresh"
           },
           {
@@ -358,12 +358,12 @@
             "state": "stale"
           }
         ],
-        "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
+        "invalidation": "失效条件：若纳指走弱、A50 不确认或长端利率继续上行，主题热度不等于趋势。",
         "headlines": [
           {
-            "title": "国际金价785 了，金饰却还在1090 以上，这差价你怎么看？|美联储|黄金|金价_新浪新闻",
-            "source": "新浪网",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tSXE3UkFMZHRMU1FlZ1VqYW5CdjZHQzZNbzh2R0xaXzJET2Vqbk4zTWNxeHVZZFZNN3hzZmtXS2dIQmN1cGwtNHlwQ1g3aVdpNDhtSmlDdm5jbmprcVhIV0hvVQ?oc=5"
+            "title": "下周大事提醒丨全球市场迎4天交易周，美联储纪要、中国PMI与特朗普芯片法案悬念待揭",
+            "source": "AASTOCKS.com",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfa2t2VzFKQ3c3MWQ3aGxQZGctMldRdk9SNjFVdlJrYzNWZ2xzTGZDOXdzUnZwbDBodENUYVFYS1VCZ3k5UjQxNkhBbUlsc1hoeFVpT2Y1c2lHVmV5Q2RaMmRtQ2pfQWswcEZ5MlJjYw?oc=5"
           }
         ]
       }
@@ -373,11 +373,11 @@
   },
   "scorecard": {
     "schema_version": 1,
-    "generated_at": "2026-12-27 18:39",
+    "generated_at": "2026-12-27 22:27",
     "method": "真实运行信号的前向检验；不使用回填的全球与新闻数据伪造历史成绩。",
     "status": "ready",
     "minimum_samples": 20,
-    "signal_count": 492,
+    "signal_count": 493,
     "matured_1d": 481,
     "directional_1d": 421,
     "hit_rate_1d": 43.7,
@@ -414,14 +414,39 @@
       }
     ],
     "current": {
-      "captured_at": "2026-12-27 18:39",
-      "slot": "midday",
+      "captured_at": "2026-12-27 22:27",
+      "slot": "close",
       "score": "-34",
       "stance": "防守优先",
       "confidence": "中",
       "health": "markets,us10y,vix"
     },
     "recent": [
+      {
+        "captured_at": "2026-12-27 22:27",
+        "slot": "close",
+        "signal_date": "2026-12-27",
+        "market_asof_date": "2026-12-25",
+        "score": "-34",
+        "stance": "防守优先",
+        "confidence": "中",
+        "sh_close": "3557.74",
+        "sh_pct": "-0.72",
+        "global_avg": "0.8644",
+        "a50_pct": "-0.05005959475565813",
+        "usdcnh": "6.6845",
+        "usdcnh_pct": "0.08684324793746256",
+        "dxy": "106.1201",
+        "dxy_pct": "-0.012625608314065229",
+        "vix": "15.44",
+        "us10y": "4.94",
+        "health": "markets,us10y,vix",
+        "return_1d": null,
+        "return_3d": null,
+        "return_5d": null,
+        "direction": -1,
+        "hit_1d": null
+      },
       {
         "captured_at": "2026-12-27 18:39",
         "slot": "midday",
@@ -896,31 +921,6 @@
         "return_5d": null,
         "direction": -1,
         "hit_1d": true
-      },
-      {
-        "captured_at": "2026-12-23 22:50",
-        "slot": "close",
-        "signal_date": "2026-12-23",
-        "market_asof_date": "2026-12-23",
-        "score": "-30",
-        "stance": "防守优先",
-        "confidence": "中",
-        "sh_close": "3578.63",
-        "sh_pct": "-0.68",
-        "global_avg": "0.8077",
-        "a50_pct": "0.047910775997483945",
-        "usdcnh": "6.7116",
-        "usdcnh_pct": "0.019373202390360333",
-        "dxy": "106.4437",
-        "dxy_pct": "0.2797069718540879",
-        "vix": "15.44",
-        "us10y": "4.94",
-        "health": "markets,us10y,vix",
-        "return_1d": 0.14,
-        "return_3d": null,
-        "return_5d": null,
-        "direction": -1,
-        "hit_1d": false
       }
     ],
     "disclaimer": "样本量不足时不展示结论；历史表现不代表未来收益。"
