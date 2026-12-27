@@ -19,7 +19,7 @@
 <a href="https://ychenfen.github.io/a-share-daily/"><img alt="A-Share Pulse 市场天气台" src="assets/social-preview.png"></a>
 
 > [!NOTE]
-> **⚪ 休市 / 未开盘** · 目标日未开市或尚未产生行情，最近交易日 2026-12-25 · 最后检查 `2026-12-27 22:27`（北京时间）
+> **⚪ 休市 / 未开盘** · 目标日未开市或尚未产生行情，最近交易日 2026-12-25 · 最后检查 `2026-12-28 02:07`（北京时间）
 
 [🌐 在线大屏](https://ychenfen.github.io/a-share-daily/) · [一键生成自己的版本](https://github.com/ychenfen/a-share-daily/generate) · [最新 JSON](data/latest.json) · [运行状态](data/status.json) · [完整历史](data/) · [数据字典](docs/DATA_SCHEMA.md) · [自动任务](https://github.com/ychenfen/a-share-daily/actions) · [讨论区](https://github.com/ychenfen/a-share-daily/discussions) · [路线图](ROADMAP.md) · [参与贡献](CONTRIBUTING.md)
 
@@ -94,8 +94,8 @@
 
 | 事件线索 | 宏观传导 | A 股映射 | 观察指标 | 失效条件 |
 | --- | --- | --- | --- | --- |
-| 央行与利率（3 条） | 政策利率预期 → 美债收益率与美元 → 全球流动性 | 高估值成长、券商、地产与人民币敏感资产 | 美债10Y 4.94%（最近有效值） / 美元指数 106.12 / -0.01%（最新） / USD/CNH 6.6845 / +0.09%（最新） | 失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。 |
-| 科技与产业（1 条） | 科技盈利与估值 → 全球成长风格 → 风险偏好扩散 | 半导体、算力、通信与其他高估值成长方向 | 纳斯达克 25,187.15 / +0.63%（最新） / 富时A50 12,578.70 / -0.05%（最新） / 美债10Y 4.94%（最近有效值） | 失效条件：若纳指走弱、A50 不确认或长端利率继续上行，主题热度不等于趋势。 |
+| 央行与利率（6 条） | 政策利率预期 → 美债收益率与美元 → 全球流动性 | 高估值成长、券商、地产与人民币敏感资产 | 美债10Y 4.94%（最近有效值） / 美元指数 106.12 / -0.01%（最新） / USD/CNH 6.6845 / +0.09%（最新） | 失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。 |
+| 科技与产业（3 条） | 科技盈利与估值 → 全球成长风格 → 风险偏好扩散 | 半导体、算力、通信与其他高估值成长方向 | 纳斯达克 25,187.15 / +0.63%（最新） / 富时A50 12,578.70 / -0.05%（最新） / 美债10Y 4.94%（最近有效值） | 失效条件：若纳指走弱、A50 不确认或长端利率继续上行，主题热度不等于趋势。 |
 
 ### 研究观察
 
@@ -103,8 +103,10 @@
 
 ### 新闻雷达
 
-- [下周大事提醒丨全球市场迎4天交易周，美联储纪要、中国PMI与特朗普芯片法案悬念待揭](https://news.google.com/rss/articles/CBMib0FVX3lxTFBfa2t2VzFKQ3c3MWQ3aGxQZGctMldRdk9SNjFVdlJrYzNWZ2xzTGZDOXdzUnZwbDBodENUYVFYS1VCZ3k5UjQxNkhBbUlsc1hoeFVpT2Y1c2lHVmV5Q2RaMmRtQ2pfQWswcEZ5MlJjYw?oc=5) · AASTOCKS.com
+- [下周大事提醒丨全球市场迎4天交易周，美联储纪要、中国PMI与特朗普芯片法案悬念待揭财经新闻Financial News](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTWRXZzBYTlQyRVUyVnJVbmktU0RXbjVXVG5YUHdxdEZHcjQxSW9HX3ZGNk93RUVxclluQ3doMzE4dG5CeTVvVk83Vm5SYkplQzNwYUc2TjRoU0dTeUhOZEpnQXNreHJkUzMwX1pmc0ZYRXM2Y284S0N5a0I3c3g1d0Vuc18?oc=5) · AASTOCKS.com
+- [高利率压顶、盈利增速换挡，2027年美股面临“业绩兑现”与AI商业化大考](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FeWFaN0ZDTnlxNWdFZGFGVWJYUVFNNDZBNjc2cEFFQ2tlTnNFNWdJYmRKMm9lenJOX3lLNWxrazJ6X1ljczRlZ3BUWDd5T3Z4dWVhYUtoQWgwVl8tTkxyb2RnNFNNdw?oc=5) · 每日经济新闻
 - [一周展望：美联储纪要聚焦加息分歧，俄乌停火窗口迎考验！跨年周暗藏大波动？-市场参考](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IaXBxdWpzN1lrTVNXLXlCcDI4b0R6eDI4SDBxLU9ScXlnTEdkc1VyMnRSMDN2SmFuTVRLS3FQdGVSMlNHcXg4UC02REVSNnM?oc=5) · 金十数据
+- [下周大事提醒丨全球市场迎4天交易周，美联储纪要、中国PMI与特朗普芯片法案悬念待揭](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQnprV0Y1ZUE5dzNNbHRsU0ZiTzZ2cVlDdjlNdzc0WWNVYjUxQnN2bGJySld4RS16OXJieVJtdFlWTnVNOHc3djRHYi1Vd0JLT2NfOU53bjhmN09IZ3VueWVTNkY0LUZRWlpweFFYVVN3UUo3RndHa2JGNmMyZXhEM2NQSzNwalU?oc=5) · AASTOCKS.com
 - [全球市场2027年还有最后一场狂欢，2028年便是万丈悬崖？](https://news.google.com/rss/articles/CBMijAFBVV95cUxNWkVla3RYWHd5R2xyWHZSU1BvdnZueUpTZUtTTnd2UFpWdTFmX0w3UWx1TVFVZnJvNWloMU9CSmE2b2VJRUQ1VERodmxYSGlBVHd3TXpESjI3cEc0eFJQQnFuQ2gyTldocmVmSFF0bVF3TUU2SHRQUlY3alhvM2FCcEw2cldWX0ZtYTJmZw?oc=5) · 富途牛牛
 - [环球下周看点：全球市场迎年度收官，美联储会议纪要成焦点](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5hR2VWRmRySHlPUjBsT2hEZDZjQUxxR010b2FOT3d2V21YWTRfZk1NbGczNHh0TzI1MlYzTTc2MlhHTE1KcjhpUQ?oc=5) · 财联社
 
