@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27 01:44",
+  "generated_at": "2026-12-27 09:29",
   "status": {
     "schema_version": 1,
-    "checked_at": "2026-12-27 01:44",
-    "slot": "night",
-    "slot_label": "夜间校验",
+    "checked_at": "2026-12-27 09:29",
+    "slot": "overnight",
+    "slot_label": "外围收盘",
     "target_date": "2026-12-27",
     "market_data_date": "2026-12-25",
     "market_state": "non_trading",
@@ -15,7 +15,7 @@
   },
   "global": {
     "schema_version": 1,
-    "generated_at": "2026-12-27 01:44",
+    "generated_at": "2026-12-27 09:29",
     "markets": [
       {
         "code": "SPX",
@@ -195,7 +195,7 @@
   },
   "analysis": {
     "schema_version": 1,
-    "generated_at": "2026-12-27 01:44",
+    "generated_at": "2026-12-27 09:29",
     "score": -32,
     "stance": "防守优先",
     "color": "#08783e",
@@ -267,28 +267,28 @@
     },
     "news": [
       {
-        "title": "国际金价785 了，金饰却还在1090 以上，这差价你怎么看？|美联储|黄金|金价_新浪新闻",
-        "source": "新浪网",
-        "published": "Sat, 26 Dec 2026 11:32:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tSXE3UkFMZHRMU1FlZ1VqYW5CdjZHQzZNbzh2R0xaXzJET2Vqbk4zTWNxeHVZZFZNN3hzZmtXS2dIQmN1cGwtNHlwQ1g3aVdpNDhtSmlDdm5jbmprcVhIV0hvVQ?oc=5"
-      },
-      {
         "title": "大佬们激辩：黄金明年能不能投！",
         "source": "TradingView",
         "published": "Sat, 26 Dec 2026 08:40:34 GMT",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40SERSRDhwYkVSd0lUeDlmWmZET1pWYXB5NjFtU1lWMklqTC13V2ZjRGJzOTRvVlhnVDB5dzNqbDhWVlhuMk1ORmRyZW5yejZ6UDVSZU5XWGd3MzJtRXZQSDdyaEtEeW9LSWtR?oc=5"
       },
       {
-        "title": "2026全球市场十大惊魂：暴跌、逼空、熔断、闪崩，反转比涨跌更刺激！",
-        "source": "富途牛牛",
-        "published": "Sat, 26 Dec 2026 07:42:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbEJxMlVmRXQ5SmpHay1DaGZUUUFRemtwMjlqd2gtMTVRcmZMUlZJOG43TFF6YjAyM0JrZlJTMXlOOWdkdWlwSWpSSEVBSjZSTE1MYlczTmk4OEpsdGpiT3F2bldpemtxZkNVMzVkeEg1NEZseVRyWTNlZGo1RE43UnZaNS1FWVNjY01PT3l4OHJ0cHlpWjI2dS1SNGpneGc?oc=5"
+        "title": "国际金价785 了，金饰却还在1090 以上，这差价你怎么看？|美联储|黄金|金价_新浪新闻",
+        "source": "新浪网",
+        "published": "Sat, 26 Dec 2026 11:32:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tSXE3UkFMZHRMU1FlZ1VqYW5CdjZHQzZNbzh2R0xaXzJET2Vqbk4zTWNxeHVZZFZNN3hzZmtXS2dIQmN1cGwtNHlwQ1g3aVdpNDhtSmlDdm5jbmprcVhIV0hvVQ?oc=5"
       },
       {
         "title": "黄金周评：金价逼近一个月低位！美联储“鹰爪”压顶、美债收益率破5%，2027年大反弹还有戏吗？",
         "source": "富途牛牛",
         "published": "Sat, 26 Dec 2026 04:13:53 GMT",
         "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTlZxRElURnhDNV8yRTZNcWg5ZEp0ZVZIclhaQXBnLXZOdTAyRW9BaWxUN1FpNUtHa0JQeUZMUGVhcEx4ajBxeHFrcExuUFlOQjhKRVBaMlVsVGN5RlhpTjVjN1RHcmdOWWV3OUJWS2Z0MTQ2bGI1WUpqUlFsUl84TUdVYmFzM2dQWjlidzhITGpyOTBxY2s2ay1zZExfdw?oc=5"
+      },
+      {
+        "title": "2026全球市场十大惊魂：暴跌、逼空、熔断、闪崩，反转比涨跌更刺激！",
+        "source": "富途牛牛",
+        "published": "Sat, 26 Dec 2026 07:42:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbEJxMlVmRXQ5SmpHay1DaGZUUUFRemtwMjlqd2gtMTVRcmZMUlZJOG43TFF6YjAyM0JrZlJTMXlOOWdkdWlwSWpSSEVBSjZSTE1MYlczTmk4OEpsdGpiT3F2bldpemtxZkNVMzVkeEg1NEZseVRyWTNlZGo1RE43UnZaNS1FWVNjY01PT3l4OHJ0cHlpWjI2dS1SNGpneGc?oc=5"
       }
     ],
     "events": [
@@ -321,14 +321,14 @@
         "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
         "headlines": [
           {
-            "title": "国际金价785 了，金饰却还在1090 以上，这差价你怎么看？|美联储|黄金|金价_新浪新闻",
-            "source": "新浪网",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tSXE3UkFMZHRMU1FlZ1VqYW5CdjZHQzZNbzh2R0xaXzJET2Vqbk4zTWNxeHVZZFZNN3hzZmtXS2dIQmN1cGwtNHlwQ1g3aVdpNDhtSmlDdm5jbmprcVhIV0hvVQ?oc=5"
-          },
-          {
             "title": "大佬们激辩：黄金明年能不能投！",
             "source": "TradingView",
             "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40SERSRDhwYkVSd0lUeDlmWmZET1pWYXB5NjFtU1lWMklqTC13V2ZjRGJzOTRvVlhnVDB5dzNqbDhWVlhuMk1ORmRyZW5yejZ6UDVSZU5XWGd3MzJtRXZQSDdyaEtEeW9LSWtR?oc=5"
+          },
+          {
+            "title": "国际金价785 了，金饰却还在1090 以上，这差价你怎么看？|美联储|黄金|金价_新浪新闻",
+            "source": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tSXE3UkFMZHRMU1FlZ1VqYW5CdjZHQzZNbzh2R0xaXzJET2Vqbk4zTWNxeHVZZFZNN3hzZmtXS2dIQmN1cGwtNHlwQ1g3aVdpNDhtSmlDdm5jbmprcVhIV0hvVQ?oc=5"
           }
         ]
       },
@@ -413,11 +413,11 @@
   },
   "scorecard": {
     "schema_version": 1,
-    "generated_at": "2026-12-27 01:44",
+    "generated_at": "2026-12-27 09:29",
     "method": "真实运行信号的前向检验；不使用回填的全球与新闻数据伪造历史成绩。",
     "status": "ready",
     "minimum_samples": 20,
-    "signal_count": 489,
+    "signal_count": 490,
     "matured_1d": 481,
     "directional_1d": 421,
     "hit_rate_1d": 43.7,
@@ -454,14 +454,39 @@
       }
     ],
     "current": {
-      "captured_at": "2026-12-27 01:44",
-      "slot": "night",
+      "captured_at": "2026-12-27 09:29",
+      "slot": "overnight",
       "score": "-32",
       "stance": "防守优先",
       "confidence": "中",
       "health": "markets,us10y,vix"
     },
     "recent": [
+      {
+        "captured_at": "2026-12-27 09:29",
+        "slot": "overnight",
+        "signal_date": "2026-12-27",
+        "market_asof_date": "2026-12-25",
+        "score": "-32",
+        "stance": "防守优先",
+        "confidence": "中",
+        "sh_close": "3557.74",
+        "sh_pct": "-0.72",
+        "global_avg": "0.8644",
+        "a50_pct": "-0.05005959475565813",
+        "usdcnh": "6.6845",
+        "usdcnh_pct": "0.08684324793746256",
+        "dxy": "106.1201",
+        "dxy_pct": "-0.012625608314065229",
+        "vix": "15.44",
+        "us10y": "4.94",
+        "health": "markets,us10y,vix",
+        "return_1d": null,
+        "return_3d": null,
+        "return_5d": null,
+        "direction": -1,
+        "hit_1d": null
+      },
       {
         "captured_at": "2026-12-27 01:44",
         "slot": "night",
@@ -928,31 +953,6 @@
         "usdcnh_pct": "-0.013412217039487917",
         "dxy": "106.3373",
         "dxy_pct": "0.1794684342815822",
-        "vix": "15.44",
-        "us10y": "4.94",
-        "health": "markets,us10y,vix",
-        "return_1d": -0.68,
-        "return_3d": -1.257057,
-        "return_5d": null,
-        "direction": -1,
-        "hit_1d": true
-      },
-      {
-        "captured_at": "2026-12-23 10:17",
-        "slot": "overnight",
-        "signal_date": "2026-12-23",
-        "market_asof_date": "2026-12-23",
-        "score": "-27",
-        "stance": "防守优先",
-        "confidence": "中",
-        "sh_close": "3603.06",
-        "sh_pct": "-0.58",
-        "global_avg": "0.351",
-        "a50_pct": "0.7091583182140759",
-        "usdcnh": "6.7089",
-        "usdcnh_pct": "-0.020863448728081213",
-        "dxy": "106.1649",
-        "dxy_pct": "0.01705185648555041",
         "vix": "15.44",
         "us10y": "4.94",
         "health": "markets,us10y,vix",

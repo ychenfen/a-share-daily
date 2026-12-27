@@ -19,7 +19,7 @@
 <a href="https://ychenfen.github.io/a-share-daily/"><img alt="A-Share Pulse 市场天气台" src="assets/social-preview.png"></a>
 
 > [!NOTE]
-> **⚪ 休市 / 未开盘** · 目标日未开市或尚未产生行情，最近交易日 2026-12-25 · 最后检查 `2026-12-27 01:44`（北京时间）
+> **⚪ 休市 / 未开盘** · 目标日未开市或尚未产生行情，最近交易日 2026-12-25 · 最后检查 `2026-12-27 09:29`（北京时间）
 
 [🌐 在线大屏](https://ychenfen.github.io/a-share-daily/) · [一键生成自己的版本](https://github.com/ychenfen/a-share-daily/generate) · [最新 JSON](data/latest.json) · [运行状态](data/status.json) · [完整历史](data/) · [数据字典](docs/DATA_SCHEMA.md) · [自动任务](https://github.com/ychenfen/a-share-daily/actions) · [讨论区](https://github.com/ychenfen/a-share-daily/discussions) · [路线图](ROADMAP.md) · [参与贡献](CONTRIBUTING.md)
 
@@ -104,10 +104,10 @@
 
 ### 新闻雷达
 
-- [国际金价785 了，金饰却还在1090 以上，这差价你怎么看？\|美联储\|黄金\|金价_新浪新闻](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tSXE3UkFMZHRMU1FlZ1VqYW5CdjZHQzZNbzh2R0xaXzJET2Vqbk4zTWNxeHVZZFZNN3hzZmtXS2dIQmN1cGwtNHlwQ1g3aVdpNDhtSmlDdm5jbmprcVhIV0hvVQ?oc=5) · 新浪网
 - [大佬们激辩：黄金明年能不能投！](https://news.google.com/rss/articles/CBMia0FVX3lxTE40SERSRDhwYkVSd0lUeDlmWmZET1pWYXB5NjFtU1lWMklqTC13V2ZjRGJzOTRvVlhnVDB5dzNqbDhWVlhuMk1ORmRyZW5yejZ6UDVSZU5XWGd3MzJtRXZQSDdyaEtEeW9LSWtR?oc=5) · TradingView
-- [2026全球市场十大惊魂：暴跌、逼空、熔断、闪崩，反转比涨跌更刺激！](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbEJxMlVmRXQ5SmpHay1DaGZUUUFRemtwMjlqd2gtMTVRcmZMUlZJOG43TFF6YjAyM0JrZlJTMXlOOWdkdWlwSWpSSEVBSjZSTE1MYlczTmk4OEpsdGpiT3F2bldpemtxZkNVMzVkeEg1NEZseVRyWTNlZGo1RE43UnZaNS1FWVNjY01PT3l4OHJ0cHlpWjI2dS1SNGpneGc?oc=5) · 富途牛牛
+- [国际金价785 了，金饰却还在1090 以上，这差价你怎么看？\|美联储\|黄金\|金价_新浪新闻](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tSXE3UkFMZHRMU1FlZ1VqYW5CdjZHQzZNbzh2R0xaXzJET2Vqbk4zTWNxeHVZZFZNN3hzZmtXS2dIQmN1cGwtNHlwQ1g3aVdpNDhtSmlDdm5jbmprcVhIV0hvVQ?oc=5) · 新浪网
 - [黄金周评：金价逼近一个月低位！美联储“鹰爪”压顶、美债收益率破5%，2027年大反弹还有戏吗？](https://news.google.com/rss/articles/CBMingFBVV95cUxQTlZxRElURnhDNV8yRTZNcWg5ZEp0ZVZIclhaQXBnLXZOdTAyRW9BaWxUN1FpNUtHa0JQeUZMUGVhcEx4ajBxeHFrcExuUFlOQjhKRVBaMlVsVGN5RlhpTjVjN1RHcmdOWWV3OUJWS2Z0MTQ2bGI1WUpqUlFsUl84TUdVYmFzM2dQWjlidzhITGpyOTBxY2s2ay1zZExfdw?oc=5) · 富途牛牛
+- [2026全球市场十大惊魂：暴跌、逼空、熔断、闪崩，反转比涨跌更刺激！](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbEJxMlVmRXQ5SmpHay1DaGZUUUFRemtwMjlqd2gtMTVRcmZMUlZJOG43TFF6YjAyM0JrZlJTMXlOOWdkdWlwSWpSSEVBSjZSTE1MYlczTmk4OEpsdGpiT3F2bldpemtxZkNVMzVkeEg1NEZseVRyWTNlZGo1RE43UnZaNS1FWVNjY01PT3l4OHJ0cHlpWjI2dS1SNGpneGc?oc=5) · 富途牛牛
 
 方法：透明规则评分：A股动量、市场宽度、短线情绪、外围股市、A50先行、美元与人民币、VIX、美债10Y和新闻标题低权重语气；黄金与原油只作背景，事件传导链不直接计分。
 
