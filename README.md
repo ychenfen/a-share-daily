@@ -19,7 +19,7 @@
 <a href="https://ychenfen.github.io/a-share-daily/"><img alt="A-Share Pulse 市场天气台" src="assets/social-preview.png"></a>
 
 > [!NOTE]
-> **⚪ 休市 / 未开盘** · 目标日未开市或尚未产生行情，最近交易日 2026-12-25 · 最后检查 `2026-12-27 09:29`（北京时间）
+> **⚪ 休市 / 未开盘** · 目标日未开市或尚未产生行情，最近交易日 2026-12-25 · 最后检查 `2026-12-27 16:35`（北京时间）
 
 [🌐 在线大屏](https://ychenfen.github.io/a-share-daily/) · [一键生成自己的版本](https://github.com/ychenfen/a-share-daily/generate) · [最新 JSON](data/latest.json) · [运行状态](data/status.json) · [完整历史](data/) · [数据字典](docs/DATA_SCHEMA.md) · [自动任务](https://github.com/ychenfen/a-share-daily/actions) · [讨论区](https://github.com/ychenfen/a-share-daily/discussions) · [路线图](ROADMAP.md) · [参与贡献](CONTRIBUTING.md)
 
@@ -48,7 +48,7 @@
 
 ![全球市场与跨市场风险温度](charts/global_dashboard.svg)
 
-> **风险温度 -32 · 防守优先**（置信度：中）
+> **风险温度 -34 · 防守优先**（置信度：中）
 > 内部市场与外围压力形成负向共振，先控制暴露并等待风险指标回落。
 
 | 市场 | 地区 | 收盘 | 涨跌幅 |
@@ -86,7 +86,7 @@
 | 美元与人民币 | USD/CNH 6.6845 (+0.09%) / DXY 106.12 (-0.01%) | -1.0 | 美元走弱与人民币走强通常缓解外部流动性压力 |
 | 波动压力 | VIX 15.44 | +0.0 | VIX 越高，全球避险需求通常越强 |
 | 利率压力 | 美债 10Y 4.94% | -5.0 | 长端利率偏高时压制高估值资产 |
-| 新闻语气 | 正向词 1 / 风险词 1 | +0.0 | 标题关键词只做低权重提示，不代替事实核验 |
+| 新闻语气 | 正向词 0 / 风险词 1 | -2.0 | 标题关键词只做低权重提示，不代替事实核验 |
 
 ### 事件传导链
 
@@ -94,9 +94,8 @@
 
 | 事件线索 | 宏观传导 | A 股映射 | 观察指标 | 失效条件 |
 | --- | --- | --- | --- | --- |
-| 商品与成本（3 条） | 商品价格 → 输入成本与通胀预期 → 企业利润分配 | 能源、化工、有色、航空运输与中下游成本敏感行业 | 原油 80.60 / -0.85%（最新） / 黄金 3,653.85 / +0.97%（最新） / 美债10Y 4.94%（最近有效值） | 失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。 |
-| 央行与利率（2 条） | 政策利率预期 → 美债收益率与美元 → 全球流动性 | 高估值成长、券商、地产与人民币敏感资产 | 美债10Y 4.94%（最近有效值） / 美元指数 106.12 / -0.01%（最新） / USD/CNH 6.6845 / +0.09%（最新） | 失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。 |
-| 国内政策与需求（1 条） | 国内政策预期 → 信用与需求 → 盈利修复和风险溢价 | 金融地产、基建、消费与顺周期方向 | 富时A50 12,578.70 / -0.05%（最新） / 恒生指数 22,697.41 / +0.46%（最新） / USD/CNH 6.6845 / +0.09%（最新） | 失效条件：若 A50、港股与人民币均未改善，政策标题仍需等待价格和数据验证。 |
+| 央行与利率（3 条） | 政策利率预期 → 美债收益率与美元 → 全球流动性 | 高估值成长、券商、地产与人民币敏感资产 | 美债10Y 4.94%（最近有效值） / 美元指数 106.12 / -0.01%（最新） / USD/CNH 6.6845 / +0.09%（最新） | 失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。 |
+| 商品与成本（2 条） | 商品价格 → 输入成本与通胀预期 → 企业利润分配 | 能源、化工、有色、航空运输与中下游成本敏感行业 | 原油 80.60 / -0.85%（最新） / 黄金 3,653.85 / +0.97%（最新） / 美债10Y 4.94%（最近有效值） | 失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。 |
 
 ### 研究观察
 
@@ -104,10 +103,11 @@
 
 ### 新闻雷达
 
-- [大佬们激辩：黄金明年能不能投！](https://news.google.com/rss/articles/CBMia0FVX3lxTE40SERSRDhwYkVSd0lUeDlmWmZET1pWYXB5NjFtU1lWMklqTC13V2ZjRGJzOTRvVlhnVDB5dzNqbDhWVlhuMk1ORmRyZW5yejZ6UDVSZU5XWGd3MzJtRXZQSDdyaEtEeW9LSWtR?oc=5) · TradingView
+- [一周展望：美联储纪要聚焦加息分歧，俄乌停火窗口迎考验！跨年周暗藏大波动？-市场参考](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IaXBxdWpzN1lrTVNXLXlCcDI4b0R6eDI4SDBxLU9ScXlnTEdkc1VyMnRSMDN2SmFuTVRLS3FQdGVSMlNHcXg4UC02REVSNnM?oc=5) · 金十数据
+- [全球市场2027年还有最后一场狂欢，2028年便是万丈悬崖？](https://news.google.com/rss/articles/CBMijAFBVV95cUxNWkVla3RYWHd5R2xyWHZSU1BvdnZueUpTZUtTTnd2UFpWdTFmX0w3UWx1TVFVZnJvNWloMU9CSmE2b2VJRUQ1VERodmxYSGlBVHd3TXpESjI3cEc0eFJQQnFuQ2gyTldocmVmSFF0bVF3TUU2SHRQUlY3alhvM2FCcEw2cldWX0ZtYTJmZw?oc=5) · 富途牛牛
 - [国际金价785 了，金饰却还在1090 以上，这差价你怎么看？\|美联储\|黄金\|金价_新浪新闻](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tSXE3UkFMZHRMU1FlZ1VqYW5CdjZHQzZNbzh2R0xaXzJET2Vqbk4zTWNxeHVZZFZNN3hzZmtXS2dIQmN1cGwtNHlwQ1g3aVdpNDhtSmlDdm5jbmprcVhIV0hvVQ?oc=5) · 新浪网
-- [黄金周评：金价逼近一个月低位！美联储“鹰爪”压顶、美债收益率破5%，2027年大反弹还有戏吗？](https://news.google.com/rss/articles/CBMingFBVV95cUxQTlZxRElURnhDNV8yRTZNcWg5ZEp0ZVZIclhaQXBnLXZOdTAyRW9BaWxUN1FpNUtHa0JQeUZMUGVhcEx4ajBxeHFrcExuUFlOQjhKRVBaMlVsVGN5RlhpTjVjN1RHcmdOWWV3OUJWS2Z0MTQ2bGI1WUpqUlFsUl84TUdVYmFzM2dQWjlidzhITGpyOTBxY2s2ay1zZExfdw?oc=5) · 富途牛牛
-- [2026全球市场十大惊魂：暴跌、逼空、熔断、闪崩，反转比涨跌更刺激！](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbEJxMlVmRXQ5SmpHay1DaGZUUUFRemtwMjlqd2gtMTVRcmZMUlZJOG43TFF6YjAyM0JrZlJTMXlOOWdkdWlwSWpSSEVBSjZSTE1MYlczTmk4OEpsdGpiT3F2bldpemtxZkNVMzVkeEg1NEZseVRyWTNlZGo1RE43UnZaNS1FWVNjY01PT3l4OHJ0cHlpWjI2dS1SNGpneGc?oc=5) · 富途牛牛
+- [大佬们激辩：黄金明年能不能投！](https://news.google.com/rss/articles/CBMia0FVX3lxTE40SERSRDhwYkVSd0lUeDlmWmZET1pWYXB5NjFtU1lWMklqTC13V2ZjRGJzOTRvVlhnVDB5dzNqbDhWVlhuMk1ORmRyZW5yejZ6UDVSZU5XWGd3MzJtRXZQSDdyaEtEeW9LSWtR?oc=5) · TradingView
+- [环球下周看点：全球市场迎年度收官，美联储会议纪要成焦点](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5hR2VWRmRySHlPUjBsT2hEZDZjQUxxR010b2FOT3d2V21YWTRfZk1NbGczNHh0TzI1MlYzTTc2MlhHTE1KcjhpUQ?oc=5) · 财联社
 
 方法：透明规则评分：A股动量、市场宽度、短线情绪、外围股市、A50先行、美元与人民币、VIX、美债10Y和新闻标题低权重语气；黄金与原油只作背景，事件传导链不直接计分。
 
