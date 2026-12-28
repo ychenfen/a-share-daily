@@ -1,46 +1,46 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28 20:16",
-  "score": -36,
-  "stance": "防守优先",
-  "color": "#08783e",
+  "generated_at": "2026-12-29 01:41",
+  "score": -20,
+  "stance": "谨慎防守",
+  "color": "#3b9b68",
   "confidence": "中",
-  "summary": "内部市场与外围压力形成负向共振，先控制暴露并等待风险指标回落。",
+  "summary": "外部或内部风险信号偏多，短期更适合提高验证门槛。",
   "signals": [
     {
       "label": "A股动量",
-      "value": "上证 -0.72%",
-      "contribution": -5.8,
+      "value": "上证 -0.11%",
+      "contribution": -0.9,
       "note": "反映本地市场价格强弱"
     },
     {
       "label": "市场宽度",
-      "value": "涨 747 / 跌 4846",
-      "contribution": -14.7,
+      "value": "涨 2047 / 跌 3400",
+      "contribution": -5.0,
       "note": "上涨家数占优时提高风险偏好"
     },
     {
       "label": "短线情绪",
-      "value": "涨停 24 / 跌停 66 / 炸板率 38.5%",
-      "contribution": -11.8,
+      "value": "涨停 44 / 跌停 46 / 炸板率 26.7%",
+      "contribution": -3.7,
       "note": "涨停扩散加分，炸板率过高扣分"
     },
     {
       "label": "外围股市",
-      "value": "6 个市场均值 +0.56%",
-      "contribution": 3.9,
+      "value": "6 个市场均值 -0.30%",
+      "contribution": -2.1,
       "note": "衡量隔夜风险偏好共振"
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 +0.13%",
-      "contribution": 0.8,
+      "value": "富时 A50 +0.39%",
+      "contribution": 2.3,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6839 (-0.01%) / DXY 106.46 (+0.31%)",
-      "contribution": -1.5,
+      "value": "USD/CNH 6.6827 (-0.03%) / DXY 106.47 (+0.32%)",
+      "contribution": -1.3,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -57,31 +57,31 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 1 / 风险词 2",
-      "contribution": -2,
+      "value": "正向词 1 / 风险词 3",
+      "contribution": -4,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
   "advice": [
-    "研究上优先压力测试与回撤控制，避免仅凭单条利好逆势下注。"
+    "降低追涨优先级，重点观察 VIX、长端利率和跌停扩散是否继续恶化。"
   ],
   "news_tone": {
     "positive_hits": 1,
-    "negative_hits": 2,
-    "score": -2
+    "negative_hits": 3,
+    "score": -4
   },
   "news": [
-    {
-      "title": "美股前瞻| 三大股指期货齐跌美军打击古巴引发避险OpenAI被曝营收增速已放缓_全球市场_财经",
-      "source": "证券之星",
-      "published": "Mon, 28 Dec 2026 12:02:05 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jcHJCUmVmb3c5SzNjUTNSbGtaRHl4bFc5TDBHUmFxa1hKdkdqcV82cnBLR2ZkVk45bHNmSThyTml3V2R3Q0lZZWJzckFQa0lvM1VNeFdHYnVkdU1mNE5Oeg?oc=5"
-    },
     {
       "title": "2027年全球利率格局变了：美联储、欧洲央行和英国央行走向分化",
       "source": "汇通财经",
       "published": "Mon, 28 Dec 2026 10:09:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VWkdSaDB5RnBKQ3ExOV9Gdk9rWFlxY1I1Y0RhY3NIaVh1N21Ra0xBdmJwekdINWMyUC1iR2hZQ0sydW5BQmpiMDJSMFNGbnNKRVNPUU1LQ3U5ZEU?oc=5"
+    },
+    {
+      "title": "美股前瞻| 三大股指期货齐跌美军打击古巴引发避险OpenAI被曝营收增速已放缓_全球市场_财经",
+      "source": "证券之星",
+      "published": "Mon, 28 Dec 2026 12:02:05 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jcHJCUmVmb3c5SzNjUTNSbGtaRHl4bFc5TDBHUmFxa1hKdkdqcV82cnBLR2ZkVk45bHNmSThyTml3V2R3Q0lZZWJzckFQa0lvM1VNeFdHYnVkdU1mNE5Oeg?oc=5"
     },
     {
       "title": "海外研选日报1228 | 高盛预计美联储明年1月加息，11月重启降息",
@@ -90,10 +90,16 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUJhNi14cGVtT0NFaFkwaW1MTGtHYTdxUTVOTDRkeGppdjM0YU5zLTdXbDNrWVNnajVHdzU2QXhqY0o2WVdVVzZqU1BfQVQ0a09GeGludTBYWnhfRnVSRGY2Y2Q0WGcyZ1F3YmVqWG44UWFQQlFoWElwaHhHN3E2eVZJdmNxUHJaY2VfYUNkQldIcDlyWTFPbGdEWjI5S1dXMVpB?oc=5"
     },
     {
-      "title": "高利率压顶、盈利增速换挡，2027年美股面临“业绩兑现”与AI商业化大考",
-      "source": "每日经济新闻",
-      "published": "Sun, 27 Dec 2026 16:08:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FeWFaN0ZDTnlxNWdFZGFGVWJYUVFNNDZBNjc2cEFFQ2tlTnNFNWdJYmRKMm9lenJOX3lLNWxrazJ6X1ljczRlZ3BUWDd5T3Z4dWVhYUtoQWgwVl8tTkxyb2RnNFNNdw?oc=5"
+      "title": "美联储纪要分歧与全球休市潮：跨年周宏观博弈",
+      "source": "凤凰网",
+      "published": "Mon, 28 Dec 2026 00:27:55 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE11TEIwdDZINlVIVFNqc1lwVk1DdnBTV0dLMkpwSjNHZDFPaTVYcldKWFRxT01Da05LTkpEZ1dKRnVXY0dvbFNDVGJjTGM?oc=5"
+    },
+    {
+      "title": "美股年度收官战打响！标普500冲刺连续四年两位数涨幅 美联储12月纪要及1830亿美元美债拍卖重磅来袭",
+      "source": "证券之星",
+      "published": "Mon, 28 Dec 2026 00:00:45 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93cTh1dmdJVUxhMXBQd2ZGS0IyYTdOQWJmXzFWOHRleFFyZExPLVQtZUxYU09VSVFWMFAwSE1XWE5pLXdaUFhsRXBJVHlYN2JlNUlWMjRjTDh5LV8xcHpUOA?oc=5"
     },
     {
       "title": "波场TRON行业周报：圣诞行情暂缓市场跌势，量子威胁下降BTC冲击5万美元大关",
@@ -108,23 +114,17 @@
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pNy1QZnpSQ3AzZE83TVpXZW1xUXdOaDR5Mnp6c3J4NHhoTkpSZHh0azN0Z0FwMGZHMng1Z2pzb2F1OUpkcGozQ1lyanhxRC1aOFM5el93?oc=5"
     },
     {
-      "title": "本周重要事件与数据预告：美联储会议纪要、经济数据及元旦全球休市安排| EBC金融集团",
-      "source": "EBC Financial Group",
-      "published": "Mon, 28 Dec 2026 02:05:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPX1hTMnlXR0xndFhCcWoyU0RpUl9QWlBRYTRqLTFRSmdqaFdOWHZiZEFjZzBzQ19oa0YtUmFONnlVZzZTQkFYVFpMN01OVDluczFfOHk3bHI?oc=5"
-    },
-    {
-      "title": "美股年度收官战打响！标普500冲刺连续四年两位数涨幅 美联储12月纪要及1830亿美元美债拍卖重磅来袭",
-      "source": "证券之星",
-      "published": "Mon, 28 Dec 2026 00:00:45 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93cTh1dmdJVUxhMXBQd2ZGS0IyYTdOQWJmXzFWOHRleFFyZExPLVQtZUxYU09VSVFWMFAwSE1XWE5pLXdaUFhsRXBJVHlYN2JlNUlWMjRjTDh5LV8xcHpUOA?oc=5"
+      "title": "2027年十大黑天鹅：市场都在防加息，真正的雷却藏在这10处",
+      "source": "富途牛牛",
+      "published": "Mon, 28 Dec 2026 06:24:01 GMT",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVFZPc3Jjd3lsY0EzeHJzM0RlWURuM0pTdjREbXpKbWp5Y0FPTU9ta0xSYVlPRnpvQ3ZrSktVel9EZG9tVU90bE1sa0t6Q1BzN3BRYUl4cjdDaVUzWFN1YVpzNVFyUmxRZ1lMMU1QVFNKU1d3emZKMHQ0aldFWHZ3d2NScnFtNlBZY2duOVc3Q0szb3BncVBN?oc=5"
     }
   ],
   "events": [
     {
       "key": "central_bank",
       "label": "央行与利率",
-      "headline_count": 5,
+      "headline_count": 6,
       "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
       "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
       "watch": [
@@ -137,13 +137,13 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.46 / +0.31%",
+          "value": "106.47 / +0.32%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6839 / -0.01%",
+          "value": "6.6827 / -0.03%",
           "state": "fresh"
         }
       ],
@@ -171,33 +171,33 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.46 / +0.31%",
+          "value": "106.47 / +0.32%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6839 / -0.01%",
+          "value": "6.6827 / -0.03%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,533.68 / +0.13%",
+          "value": "12,566.30 / +0.39%",
           "state": "fresh"
         }
       ],
       "invalidation": "失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。",
       "headlines": [
         {
-          "title": "波场TRON行业周报：圣诞行情暂缓市场跌势，量子威胁下降BTC冲击5万美元大关",
-          "source": "PANews",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vSDFqZGlhZ3NNN0VRcG1DME42RWM2ajFUWUNfbkxSMzM5LTNDbEtLYkVrZERjZjJkQzIycVQtX1R5REdsdnNNdFlnNVVVd19tQkhVcGwtQXp1WE1OSWQ0RlVpOEJZcEFyWjNSdHZoOVFlclVoVUMxTzVFdFA4RFE?oc=5"
-        },
-        {
           "title": "美股年度收官战打响！标普500冲刺连续四年两位数涨幅 美联储12月纪要及1830亿美元美债拍卖重磅来袭",
           "source": "证券之星",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93cTh1dmdJVUxhMXBQd2ZGS0IyYTdOQWJmXzFWOHRleFFyZExPLVQtZUxYU09VSVFWMFAwSE1XWE5pLXdaUFhsRXBJVHlYN2JlNUlWMjRjTDh5LV8xcHpUOA?oc=5"
+        },
+        {
+          "title": "波场TRON行业周报：圣诞行情暂缓市场跌势，量子威胁下降BTC冲击5万美元大关",
+          "source": "PANews",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vSDFqZGlhZ3NNN0VRcG1DME42RWM2ajFUWUNfbkxSMzM5LTNDbEtLYkVrZERjZjJkQzIycVQtX1R5REdsdnNNdFlnNVVVd19tQkhVcGwtQXp1WE1OSWQ0RlVpOEJZcEFyWjNSdHZoOVFlclVoVUMxTzVFdFA4RFE?oc=5"
         }
       ]
     },
@@ -217,13 +217,13 @@
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,604.12 / -1.17%",
+          "value": "3,598.73 / -1.32%",
           "state": "fresh"
         },
         {
           "code": "WTI",
           "label": "原油",
-          "value": "80.85 / -0.10%",
+          "value": "79.54 / -1.72%",
           "state": "fresh"
         }
       ],
