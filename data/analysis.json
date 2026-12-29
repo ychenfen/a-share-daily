@@ -1,51 +1,51 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29 12:13",
-  "score": -16,
-  "stance": "谨慎防守",
-  "color": "#3b9b68",
+  "generated_at": "2026-12-29 17:22",
+  "score": 7,
+  "stance": "谨慎偏多",
+  "color": "#e05a47",
   "confidence": "高",
-  "summary": "外部或内部风险信号偏多，短期更适合提高验证门槛。",
+  "summary": "风险偏好略占优，但信号并未形成全面共振。",
   "signals": [
     {
       "label": "A股动量",
-      "value": "上证 -0.11%",
-      "contribution": -0.9,
+      "value": "上证 +0.25%",
+      "contribution": 2.0,
       "note": "反映本地市场价格强弱"
     },
     {
       "label": "市场宽度",
-      "value": "涨 2047 / 跌 3400",
-      "contribution": -5.0,
+      "value": "涨 3505 / 跌 1985",
+      "contribution": 5.5,
       "note": "上涨家数占优时提高风险偏好"
     },
     {
       "label": "短线情绪",
-      "value": "涨停 44 / 跌停 46 / 炸板率 26.7%",
-      "contribution": -3.7,
+      "value": "涨停 60 / 跌停 15 / 炸板率 20.0%",
+      "contribution": 5.0,
       "note": "涨停扩散加分，炸板率过高扣分"
     },
     {
       "label": "外围股市",
-      "value": "6 个市场均值 +0.13%",
+      "value": "6 个市场均值 +0.12%",
       "contribution": 0.9,
       "note": "衡量隔夜风险偏好共振"
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 +0.56%",
-      "contribution": 3.4,
+      "value": "富时 A50 -0.05%",
+      "contribution": -0.3,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6752 (-0.11%) / DXY 106.44 (+0.01%)",
-      "contribution": 1.2,
+      "value": "USD/CNH 6.6725 (-0.15%) / DXY 106.36 (-0.07%)",
+      "contribution": 2.1,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
       "label": "波动压力",
-      "value": "VIX 15.44",
+      "value": "VIX 15.81",
       "contribution": 0,
       "note": "VIX 越高，全球避险需求通常越强"
     },
@@ -57,20 +57,26 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 1 / 风险词 3",
-      "contribution": -4,
+      "value": "正向词 0 / 风险词 0",
+      "contribution": 0,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
   "advice": [
-    "降低追涨优先级，重点观察 VIX、长端利率和跌停扩散是否继续恶化。"
+    "保留进攻观察清单，同时以市场宽度和外围指数是否续强作为确认条件。"
   ],
   "news_tone": {
-    "positive_hits": 1,
-    "negative_hits": 3,
-    "score": -4
+    "positive_hits": 0,
+    "negative_hits": 0,
+    "score": 0
   },
   "news": [
+    {
+      "title": "反常的2026年！黄金避险光环褪色，走势越来越像股票-市场参考",
+      "source": "金十数据",
+      "published": "Tue, 29 Dec 2026 05:37:52 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYMS1RaUF4MGd0b2htX3lEWHhUWGJpcVZUemJfZmQteWlIN1ZoLUtRWGpPRGZST0tCZFlPWGNHVXZ5UjM3ajZucXJSTDZJenM?oc=5"
+    },
     {
       "title": "美股前瞻| 三大股指期货齐跌美军打击古巴引发避险OpenAI被曝营收增速已放缓_全球市场_财经",
       "source": "证券之星",
@@ -88,31 +94,13 @@
       "source": "PANews",
       "published": "Tue, 29 Dec 2026 01:59:22 GMT",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vSDFqZGlhZ3NNN0VRcG1DME42RWM2ajFUWUNfbkxSMzM5LTNDbEtLYkVrZERjZjJkQzIycVQtX1R5REdsdnNNdFlnNVVVd19tQkhVcGwtQXp1WE1OSWQ0RlVpOEJZcEFyWjNSdHZoOVFlclVoVUMxTzVFdFA4RFE?oc=5"
-    },
-    {
-      "title": "海外研选日报1228 | 高盛预计美联储明年1月加息，11月重启降息",
-      "source": "富途牛牛",
-      "published": "Mon, 28 Dec 2026 08:49:18 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUJhNi14cGVtT0NFaFkwaW1MTGtHYTdxUTVOTDRkeGppdjM0YU5zLTdXbDNrWVNnajVHdzU2QXhqY0o2WVdVVzZqU1BfQVQ0a09GeGludTBYWnhfRnVSRGY2Y2Q0WGcyZ1F3YmVqWG44UWFQQlFoWElwaHhHN3E2eVZJdmNxUHJaY2VfYUNkQldIcDlyWTFPbGdEWjI5S1dXMVpB?oc=5"
-    },
-    {
-      "title": "2027年十大黑天鹅：市场都在防加息，真正的雷却藏在这10处",
-      "source": "富途牛牛",
-      "published": "Mon, 28 Dec 2026 06:24:01 GMT",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVFZPc3Jjd3lsY0EzeHJzM0RlWURuM0pTdjREbXpKbWp5Y0FPTU9ta0xSYVlPRnpvQ3ZrSktVel9EZG9tVU90bE1sa0t6Q1BzN3BRYUl4cjdDaVUzWFN1YVpzNVFyUmxRZ1lMMU1QVFNKU1d3emZKMHQ0aldFWHZ3d2NScnFtNlBZY2duOVc3Q0szb3BncVBN?oc=5"
-    },
-    {
-      "title": "下周前瞻：美联储会议纪要与原油供应风险主导年末交易走势",
-      "source": "VT Markets",
-      "published": "Mon, 28 Dec 2026 08:16:43 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT3pTcC1zNFN4UjRhbFlmTUtDYi1mLTlNRlFoVUZOMWQ3YkpxSDhVRFJNVEVPOUtiNFZyMGZtTWZtR08xTVZWVWFON1poWXR1bmw2SlFhck1BMXBUb0h2clY1cjBYc1A1OGdTV1dyOTkwd0RZV3ZKbUtGcklDYUd1emptSUNTM195Y1JCTW5MalJBVTBtcktlbTZkcXlCTEdRbmV6WXJ1QWk?oc=5"
     }
   ],
   "events": [
     {
       "key": "central_bank",
       "label": "央行与利率",
-      "headline_count": 4,
+      "headline_count": 1,
       "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
       "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
       "watch": [
@@ -125,13 +113,13 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.44 / +0.01%",
+          "value": "106.36 / -0.07%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6752 / -0.11%",
+          "value": "6.6725 / -0.15%",
           "state": "fresh"
         }
       ],
@@ -141,11 +129,6 @@
           "title": "2027年全球利率格局变了：美联储、欧洲央行和英国央行走向分化",
           "source": "汇通财经",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VWkdSaDB5RnBKQ3ExOV9Gdk9rWFlxY1I1Y0RhY3NIaVh1N21Ra0xBdmJwekdINWMyUC1iR2hZQ0sydW5BQmpiMDJSMFNGbnNKRVNPUU1LQ3U5ZEU?oc=5"
-        },
-        {
-          "title": "海外研选日报1228 | 高盛预计美联储明年1月加息，11月重启降息",
-          "source": "富途牛牛",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUJhNi14cGVtT0NFaFkwaW1MTGtHYTdxUTVOTDRkeGppdjM0YU5zLTdXbDNrWVNnajVHdzU2QXhqY0o2WVdVVzZqU1BfQVQ0a09GeGludTBYWnhfRnVSRGY2Y2Q0WGcyZ1F3YmVqWG44UWFQQlFoWElwaHhHN3E2eVZJdmNxUHJaY2VfYUNkQldIcDlyWTFPbGdEWjI5S1dXMVpB?oc=5"
         }
       ]
     },
@@ -159,13 +142,13 @@
         {
           "code": "WTI",
           "label": "原油",
-          "value": "80.93 / +1.31%",
+          "value": "80.95 / +1.33%",
           "state": "fresh"
         },
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,625.56 / +0.62%",
+          "value": "3,627.44 / +0.68%",
           "state": "fresh"
         },
         {
@@ -178,9 +161,9 @@
       "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
       "headlines": [
         {
-          "title": "下周前瞻：美联储会议纪要与原油供应风险主导年末交易走势",
-          "source": "VT Markets",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT3pTcC1zNFN4UjRhbFlmTUtDYi1mLTlNRlFoVUZOMWQ3YkpxSDhVRFJNVEVPOUtiNFZyMGZtTWZtR08xTVZWVWFON1poWXR1bmw2SlFhck1BMXBUb0h2clY1cjBYc1A1OGdTV1dyOTkwd0RZV3ZKbUtGcklDYUd1emptSUNTM195Y1JCTW5MalJBVTBtcktlbTZkcXlCTEdRbmV6WXJ1QWk?oc=5"
+          "title": "反常的2026年！黄金避险光环褪色，走势越来越像股票-市场参考",
+          "source": "金十数据",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYMS1RaUF4MGd0b2htX3lEWHhUWGJpcVZUemJfZmQteWlIN1ZoLUtRWGpPRGZST0tCZFlPWGNHVXZ5UjM3ajZucXJSTDZJenM?oc=5"
         }
       ]
     },
@@ -194,19 +177,19 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.44 / +0.01%",
+          "value": "106.36 / -0.07%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6752 / -0.11%",
+          "value": "6.6725 / -0.15%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,587.97 / +0.56%",
+          "value": "12,613.60 / -0.05%",
           "state": "fresh"
         }
       ],
