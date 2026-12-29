@@ -77,7 +77,13 @@
 | `ticks_core_日期.csv.gz` | 当天最活跃约 100—150 只的逐笔，含竞价 |
 | `*.manifest.json` | 条数、来源、缺了哪些、校验和 |
 
-清单里的 `qq_fallback_codes` 是改用腾讯分时的股票：没有竞价，每分钟的开高低都等于收。
+1 分钟线各列：`code,time,open,price,high,low,vol,amount,avg_price`。`price` 是这一分钟的收盘价，
+`vol` 单位是手，`amount` 是元，`avg_price` 是当天到此刻的均价。
+
+清单里的 `qq_fallback_codes` 是改用腾讯分时的股票（更早的清单没有这一项，凡是没有 9:15—9:24 行的就是）：
+没有竞价；每分钟的开高低都等于收；多出 15:01—15:30 的盘后分钟，创业板、科创板的盘后定价成交记在里面；
+科创板的 `vol` 由股换算，会带小数。11-30—12-28 的包里这部分 `vol` 记的是股（大 100 倍），
+读的时候用 `scripts/fenshi_reader.py`，见 [`CORRECTIONS.md`](CORRECTIONS.md)。
 
 ## `data/sectors.csv`
 

@@ -57,6 +57,23 @@ class RecordFenshiFullTests(unittest.TestCase):
         self.assertEqual(qq_rows[1]["vol"], "200")
         self.assertEqual(qq_rows[1]["avg_price"], "10.133")
 
+    def test_tencent_volume_is_always_in_lots(self):
+        # 科创板给的是股（12,850 股 = 128.5 手），主板给的是手
+        star = rff._parse_qq_minute_lines(
+            "688981", ["0930 110.00 12850 1413500.00", "0931 110.10 32850 3615500.00"])
+        self.assertEqual([row["vol"] for row in star], ["128.5", "200"])
+        self.assertEqual([row["avg_price"] for row in star], ["110.000", "110.061"])
+        main = rff._parse_qq_minute_lines(
+            "600519", ["0930 1500.00 200 30000000.00", "0931 1501.00 500 75030000.00"])
+        self.assertEqual([row["vol"] for row in main], ["200", "300"])
+        self.assertEqual(main[1]["avg_price"], "1500.600")
+        # 全天没有成交：不除零，价格照记
+        idle = rff._parse_qq_minute_lines("600001", ["0930 5.00 0 0.00", "0931 5.00 0 0.00"])
+        self.assertEqual([(row["vol"], row["avg_price"]) for row in idle], [("0", "5.00")] * 2)
+        # 指数：3600 点 × 量 和成交额没有关系，不能拿来判断单位
+        index = rff._parse_qq_minute_lines("SH000001", ["0930 3600.00 5000000 6000000000.00"])
+        self.assertEqual((index[0]["vol"], index[0]["avg_price"]), ("5000000", ""))
+
     def test_shard_fetch_and_merge_pipeline_with_integrity_gate(self):
         symbols_path = self.root / "symbols.json"
         symbols_path.write_text(

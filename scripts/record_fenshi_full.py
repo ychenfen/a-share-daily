@@ -368,8 +368,27 @@ def fetch_fenshi_eastmoney(secid, code, date_str, is_latest_day=True):
     return []
 
 
+def qq_volume_unit(lines):
+    """腾讯累计成交量的单位折合多少股：科创板给的是股（1），其余给的是手（100）。
+
+    用“成交额 ÷（量 × 价）”判断，不靠代码前缀。2026-12-29 以前没分，
+    11-30—12-28 的包里腾讯来源的科创板成交量大了 100 倍（旧包用 fenshi_reader.py 读，见 docs/CORRECTIONS.md）。
+    """
+    for line in reversed(lines):
+        try:
+            price, volume, amount = (float(part) for part in line.split()[1:4])
+        except ValueError:
+            continue
+        if price > 0 and volume > 0 and amount > 0:
+            return 1 if amount / (volume * price) < 10 else 100
+    return 100
+
+
 def _parse_qq_minute_lines(code, lines):
     rows = []
+    # 指数的点位不是价格，单位判断和均价都没有意义：量照抄（手），均价留空
+    is_index = not code.isdigit()
+    unit = 100 if is_index else qq_volume_unit(lines)
     prev_vol = 0.0
     prev_amt = 0.0
     for line in lines:
@@ -387,7 +406,8 @@ def _parse_qq_minute_lines(code, lines):
             bar_vol = max(0.0, cum_vol - prev_vol)
             bar_amt = max(0.0, cum_amt - prev_amt)
             prev_vol, prev_amt = cum_vol, cum_amt
-            avg_p = f"{cum_amt / (cum_vol * 100.0):.3f}" if cum_vol > 0 else price
+            avg_p = f"{cum_amt / (cum_vol * unit):.3f}" if cum_vol > 0 else price
+            avg_p = "" if is_index else avg_p
         except ValueError:
             continue
         rows.append({
@@ -397,7 +417,8 @@ def _parse_qq_minute_lines(code, lines):
             "price": price,
             "high": price,
             "low": price,
-            "vol": f"{int(bar_vol)}",
+            # 统一成手；按股给的会有零头，留两位小数，不丢数
+            "vol": f"{bar_vol * unit / 100:.2f}".rstrip("0").rstrip("."),
             "amount": f"{bar_amt:.2f}",
             "avg_price": avg_p,
         })

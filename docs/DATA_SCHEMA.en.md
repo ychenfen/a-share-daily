@@ -81,8 +81,15 @@ and tick symbols. `note` explains what cannot be recovered.
 | `ticks_core_DATE.csv.gz` | Ticks of the 100–150 most active names, including the call auction |
 | `*.manifest.json` | Row counts, providers, gaps, and checksums |
 
-`qq_fallback_codes` lists the stocks taken from Tencent instead: no auction minutes, and open,
-high, and low equal the close of each minute.
+Minute columns are `code,time,open,price,high,low,vol,amount,avg_price`: `price` is the close of
+the minute, `vol` is in lots of 100 shares, `amount` is in CNY, and `avg_price` is the running
+session average.
+
+`qq_fallback_codes` lists the stocks taken from Tencent instead (older manifests lack the field:
+any stock without 09:15–09:24 rows). They have no auction minutes; open, high, and low equal the
+close of each minute; 15:01–15:30 rows carry after-hours fixed-price trading; and `vol` of STAR
+Market stocks is converted from shares, so it may have decimals. In the packages of 11-30 through
+12-28 that `vol` was still in shares (100 times too large): read them with `scripts/fenshi_reader.py`.
 
 ## `data/sectors.csv`
 
