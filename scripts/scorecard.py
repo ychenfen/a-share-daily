@@ -4,12 +4,19 @@
 The scorecard is deliberately forward-only: it starts from the moment the
 feature is enabled and never invents a historical hit rate from unavailable
 global/news inputs.
+
+One signal per trading day: the last one captured before 09:15 that morning,
+judged against that day's close. Whether a signal is a forecast is decided by
+the time it was captured, never by which timer fired. Until 2026-12-28 signals
+labelled "open" or "midday" were judged against the same day even when a late
+runner had captured them after the close, which made them look better than
+they were.
 """
 
 import csv
 import json
+import math
 import sys
-from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -131,23 +138,32 @@ def compounded_return(rows):
     return round((value - 1) * 100, 6)
 
 
-def settle_signals(signals, daily_rows):
-    dated = [
-        (datetime.strptime(row["date"], "%Y-%m-%d").date(), row)
-        for row in daily_rows
-        if row.get("date")
-    ]
-    settled = []
+def premarket_signals(signals, daily_rows):
+    """每个交易日挑一条：上一交易日收盘后、当天 9:15 之前最后记下的那条。
+
+    返回 [(信号, 它对应的交易日在年表里的位置)]；还没等到答案的那条位置是年表长度。
+    """
+    dates = [row["date"] for row in daily_rows if row.get("date")]
+    chosen = {}
     for signal in signals:
-        signal_date = datetime.strptime(signal["signal_date"], "%Y-%m-%d").date()
-        same_day_slots = {"overnight", "open", "midday"}
-        include_same_day = signal.get("slot") in same_day_slots
-        candidates = [
-            row
-            for date, row in dated
-            if (date >= signal_date if include_same_day else date > signal_date)
-        ]
+        captured = signal["captured_at"]
+        # 第一个“9:15 还没到”的交易日，就是这条信号能预测的那一天
+        index = next(
+            (i for i, date in enumerate(dates) if captured < f"{date} 09:15"), len(dates)
+        )
+        opened_after = f"{dates[index - 1]} 15:00" if index else ""
+        if captured >= opened_after:
+            chosen[index] = signal
+    return [(chosen[index], index) for index in sorted(chosen)]
+
+
+def settle_signals(signals, daily_rows):
+    daily_rows = [row for row in daily_rows if row.get("date")]
+    settled = []
+    for signal, index in premarket_signals(signals, daily_rows):
+        candidates = daily_rows[index:]
         item = dict(signal)
+        item["for_date"] = candidates[0]["date"] if candidates else None
         for horizon in (1, 3, 5):
             item[f"return_{horizon}d"] = (
                 compounded_return(candidates[:horizon])
@@ -168,6 +184,20 @@ def settle_signals(signals, daily_rows):
 def average(values):
     values = [value for value in values if value is not None]
     return round(sum(values) / len(values), 3) if values else None
+
+
+def verdict(hits, total):
+    """用大白话说这个分数到底有没有预测力。"""
+    if total < MIN_DIRECTIONAL_SAMPLES:
+        return f"有方向的交易日才 {total} 个，不到 {MIN_DIRECTIONAL_SAMPLES} 个，不下结论。"
+    rate = 100 * hits / total
+    z = (hits - total / 2) / math.sqrt(total / 4)
+    head = f"{total} 个有方向的交易日猜对 {hits} 个（{rate:.1f}%）"
+    if z >= 2:
+        return f"{head}，比抛硬币好；样本仍然不多，继续看。"
+    if z <= -2:
+        return f"{head}，比抛硬币还差，不能当预测用。"
+    return f"{head}，和抛硬币分不开：这个分数只描述当下，不能当预测用。"
 
 
 def summarize(settled, generated_at):
@@ -196,7 +226,9 @@ def summarize(settled, generated_at):
     return {
         "schema_version": 1,
         "generated_at": generated_at,
-        "method": "真实运行信号的前向检验；不使用回填的全球与新闻数据伪造历史成绩。",
+        "method": "每个交易日只取当天 9:15 以前最后记下的一条，和当天上证涨跌对答案；"
+                  "收盘后才记下的不算预测，也不使用回填的全球与新闻数据。",
+        "verdict": verdict(len(hits), len(directional)),
         "status": "ready" if len(directional) >= MIN_DIRECTIONAL_SAMPLES else "collecting",
         "minimum_samples": MIN_DIRECTIONAL_SAMPLES,
         "signal_count": len(settled),
@@ -210,7 +242,8 @@ def summarize(settled, generated_at):
         "buckets": buckets,
         "current": {
             key: current.get(key)
-            for key in ("captured_at", "slot", "score", "stance", "confidence", "health")
+            for key in ("captured_at", "slot", "for_date", "score", "stance",
+                        "confidence", "health")
         } if current else None,
         "recent": settled[-20:][::-1],
         "disclaimer": "样本量不足时不展示结论；历史表现不代表未来收益。",
@@ -248,7 +281,7 @@ def build_svg(scorecard):
         f'<text x="650" y="134" font-size="18" fill="#f5f0e8">{directional} / {minimum}</text>',
         '<line x1="34" y1="178" x2="950" y2="178" stroke="#293138"/>',
         '<text x="34" y="217" font-size="16" font-weight="600" fill="#f5f0e8">从现在开始记录，拒绝回填假胜率。</text>',
-        '<text x="34" y="249" font-size="12" fill="#9aa5ad">达到 20 个方向性样本后才展示稳定结论；每条信号都可在 Git 历史中审计。</text>',
+        f'<text x="34" y="249" font-size="12" fill="#9aa5ad">{esc(scorecard.get("verdict", ""))}</text>',
         '<text x="34" y="278" font-size="11" fill="#68737b">历史表现不代表未来收益，本项目只提供研究记录。</text>',
         '</svg>',
     ])
