@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30 05:52",
-  "score": 5,
-  "stance": "谨慎偏多",
-  "color": "#e05a47",
+  "generated_at": "2026-12-30 06:48",
+  "score": 4,
+  "stance": "中性等待",
+  "color": "#8c959f",
   "confidence": "高",
-  "summary": "风险偏好略占优，但信号并未形成全面共振。",
+  "summary": "多空线索接近平衡，等待价格、宽度或宏观压力出现更清晰方向。",
   "signals": [
     {
       "label": "A股动量",
@@ -39,8 +39,8 @@
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6706 (-0.18%) / DXY 106.80 (+0.34%)",
-      "contribution": 0.4,
+      "value": "USD/CNH 6.6702 (-0.02%) / DXY 106.79 (-0.01%)",
+      "contribution": 0.3,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -63,7 +63,7 @@
     }
   ],
   "advice": [
-    "保留进攻观察清单，同时以市场宽度和外围指数是否续强作为确认条件。"
+    "减少方向性预判，优先记录关键阈值被突破后的跟随信号。"
   ],
   "news_tone": {
     "positive_hits": 0,
@@ -89,13 +89,13 @@
         {
           "code": "WTI",
           "label": "原油",
-          "value": "78.73 / -1.45%",
+          "value": "78.74 / -1.44%",
           "state": "fresh"
         },
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,554.75 / -1.34%",
+          "value": "3,555.60 / -1.32%",
           "state": "fresh"
         },
         {

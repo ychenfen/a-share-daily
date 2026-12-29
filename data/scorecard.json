@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30 05:52",
+  "generated_at": "2026-12-30 06:48",
   "method": "每个交易日只取当天 9:15 以前最后记下的一条，和当天上证涨跌对答案；收盘后才记下的不算预测，也不使用回填的全球与新闻数据。",
   "verdict": "59 个有方向的交易日猜对 26 个（44.1%），和抛硬币分不开：这个分数只描述当下，不能当预测用。",
   "status": "ready",
@@ -42,31 +42,31 @@
     }
   ],
   "current": {
-    "captured_at": "2026-12-30 05:52",
+    "captured_at": "2026-12-30 06:48",
     "slot": "overnight",
     "for_date": null,
-    "score": "5",
-    "stance": "谨慎偏多",
+    "score": "4",
+    "stance": "中性等待",
     "confidence": "高",
     "health": "fresh"
   },
   "recent": [
     {
-      "captured_at": "2026-12-30 05:52",
+      "captured_at": "2026-12-30 06:48",
       "slot": "overnight",
       "signal_date": "2026-12-30",
       "market_asof_date": "2026-12-29",
-      "score": "5",
-      "stance": "谨慎偏多",
+      "score": "4",
+      "stance": "中性等待",
       "confidence": "高",
       "sh_close": "3562.50",
       "sh_pct": "0.25",
       "global_avg": "0.0464",
       "a50_pct": "-0.10618066561014494",
-      "usdcnh": "6.6706",
-      "usdcnh_pct": "-0.17508941532106137",
-      "dxy": "106.7951",
-      "dxy_pct": "0.3417224616043768",
+      "usdcnh": "6.6702",
+      "usdcnh_pct": "-0.020984471491092282",
+      "dxy": "106.7851",
+      "dxy_pct": "-0.013670450385161459",
       "vix": "15.56",
       "us10y": "5.03",
       "health": "fresh",
@@ -74,7 +74,7 @@
       "return_1d": null,
       "return_3d": null,
       "return_5d": null,
-      "direction": 1,
+      "direction": 0,
       "hit_1d": null
     },
     {
