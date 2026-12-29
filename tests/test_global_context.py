@@ -1,6 +1,8 @@
 import sys
 import unittest
+from datetime import datetime
 from pathlib import Path
+from unittest.mock import patch
 
 
 SCRIPTS = Path(__file__).resolve().parents[1] / "scripts"
@@ -39,6 +41,79 @@ def cross_assets(a50_pct=0.5, cnh_pct=-0.2, dxy_pct=-0.1):
         {"code": "GOLD", "close": 4400.0, "pct": 0.8, "stale": False},
         {"code": "WTI", "close": 95.0, "pct": -1.2, "stale": False},
     ]
+
+
+SINA_MACRO = (
+    'var hq_str_znb_VIX="VIX恐慌指数,15.4400,0.61,4.11,,,2026-12-29,05:13:16,'
+    '17.1400,14.8300,17.2900,15.4200,0";\n'
+    'var hq_str_znb_NKY="日经225,60391.3000,444.03,0.74,2:12 AM,1759126320,2026-12-29,09:08:10,'
+    '60295.2100,59947.2700,60587.7100,60290.5700,0";\n'
+    'var hq_str_globalbd_us10yt="美国10年期国债,5.030,5.032,5.027,5.030,5.024,0,-0.1032,-0.0052,'
+    '0,0,1798506487,2026-12-28,20:08:07,2036-11-15";\n'
+)
+
+
+class MacroSourceTests(unittest.TestCase):
+    NOW = datetime(2026, 12, 29, 9, 30)
+
+    def fetch(self, answers):
+        """按网址里的关键字给假回答；没列出来的来源当成连不上。"""
+        def fake(url, **kwargs):
+            for key, answer in answers.items():
+                if key in url:
+                    return answer
+            raise OSError("连不上")
+
+        return patch.object(global_context, "fetch", side_effect=fake)
+
+    def test_sina_quotes_carry_their_own_dates(self):
+        with self.fetch({"sinajs": SINA_MACRO}):
+            macro = global_context.fetch_macro(self.NOW)
+            nikkei = global_context.fetch_nikkei(self.NOW)
+        self.assertEqual(macro["vix"], {"date": "2026-12-29", "value": 15.44, "source": "新浪"})
+        self.assertEqual(macro["us10y"], {"date": "2026-12-28", "value": 5.03, "source": "新浪"})
+        self.assertEqual(nikkei["close"], 60391.3)
+        self.assertAlmostEqual(nikkei["pct"], 0.7407, places=3)
+
+    def test_a_frozen_source_is_skipped_for_the_next_one(self):
+        # 2026-09-17 到 12-28，VIX 和美债一直停在同一天，却当成最新值参与评分
+        frozen = SINA_MACRO.replace("2026-12-29,05:13:16", "2026-09-17,05:13:16").replace(
+            "2026-12-28,20:08:07", "2026-09-17,20:08:07"
+        )
+        answers = {
+            "sinajs": frozen,
+            "cboe": "DATE,OPEN,HIGH,LOW,CLOSE\n12/23/2026,15.1,15.9,14.6,15.0\n"
+                    "12/24/2026,14.9,15.3,14.5,14.82\n",
+            "treasury.gov": 'Date,"1 Mo","10 Yr","30 Yr"\n12/28/2026,4.0,5.04,5.4\n'
+                            '12/24/2026,4.0,5.01,5.4\n',
+        }
+        with self.fetch(answers):
+            macro = global_context.fetch_macro(self.NOW)
+        self.assertEqual(macro["vix"], {"date": "2026-12-24", "value": 14.82, "source": "CBOE"})
+        self.assertEqual(macro["us10y"],
+                         {"date": "2026-12-28", "value": 5.04, "source": "美国财政部"})
+
+    def test_all_sources_down_means_nothing_not_an_old_number(self):
+        with self.fetch({}):
+            self.assertEqual(global_context.fetch_macro(self.NOW), {"vix": None, "us10y": None})
+            self.assertIsNone(global_context.fetch_nikkei(self.NOW))
+
+    def test_stale_numbers_are_shown_but_not_scored(self):
+        def contribution(stale):
+            analysis = global_context.analyze(
+                markets(0.0),
+                {"vix": {"value": 35.0, "stale": stale}, "us10y": {"value": 5.2, "stale": stale}},
+                None, [], "2026-12-29 09:30",
+            )
+            return {
+                item["label"]: item["contribution"] for item in analysis["signals"]
+                if item["label"] in ("波动压力", "利率压力")
+            }
+
+        fresh, stale = contribution(False), contribution(True)
+        self.assertEqual(len(fresh), 2)
+        self.assertTrue(all(score < 0 for score in fresh.values()))
+        self.assertEqual(set(stale.values()), {0})
 
 
 class GlobalContextTests(unittest.TestCase):

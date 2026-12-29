@@ -85,6 +85,14 @@ SINA_CROSS_ASSETS = {
 }
 CROSS_ASSET_ORDER = [meta["code"] for meta in SINA_CROSS_ASSETS.values()]
 
+# 新浪的 VIX、日经是同一种排列：名称,现价,涨跌,涨跌幅,,,日期,时间,今开,昨收,…
+SINA_INDEX_CODES = {"vix": "znb_VIX", "nikkei": "znb_NKY"}
+SINA_US10Y = "globalbd_us10yt"
+# 圣诞、元旦连着周末时，最近一个交易日最多隔 5 天；再久就是没更新
+MACRO_MAX_AGE_DAYS = 5
+# FRED 会把浏览器样子的请求晾到超时，用 Python 自己的标识就正常返回
+FRED_HEADERS = {"User-Agent": f"Python-urllib/{sys.version_info.major}.{sys.version_info.minor}"}
+
 NEWS_QUERY = "A股 美股 日股 全球市场 美联储 央行 when:1d"
 NEWS_RELEVANT = (
     "a股", "美股", "日股", "股市", "市场", "美联储", "央行", "利率", "通胀",
@@ -209,25 +217,134 @@ def fetch_global_markets(now):
         except (IndexError, ValueError):
             continue
 
-    try:
-        nikkei = fetch_fred_values("NIKKEI225", now)
-        if len(nikkei) >= 2:
-            date, close = nikkei[-1]
-            previous = nikkei[-2][1]
-            out.append({
-                "code": "N225",
-                "name": "日经 225",
-                "region": "日本",
-                "kind": "index",
-                "close": close,
-                "pct": (close / previous - 1) * 100,
-                "change": close - previous,
-                "previous_close": previous,
-                "quote_time": date,
-            })
-    except Exception as e:
-        print(f"NIKKEI225 获取失败: {e}", file=sys.stderr)
+    nikkei = fetch_nikkei(now)
+    if nikkei:
+        out.append({"code": "N225", "name": "日经 225", "region": "日本", "kind": "index", **nikkei})
     return out
+
+
+def fetch_sina(codes):
+    return fetch(
+        f"https://hq.sinajs.cn/list={codes}",
+        decode="gb18030",
+        headers={"Referer": "https://finance.sina.com.cn/"},
+    )
+
+
+def sina_fields(raw, code):
+    match = re.search(rf'hq_str_{re.escape(code)}="([^"]*)"', raw)
+    fields = match.group(1).split(",") if match else []
+    if len(fields) < 10:
+        raise ValueError(f"新浪没有返回 {code}")
+    return fields
+
+
+def parse_sina_index(raw, code):
+    """VIX、日经：现价、昨收和行情日期（北京时间）。"""
+    fields = sina_fields(raw, code)
+    close, previous = float(fields[1]), float(fields[9])
+    if close <= 0 or previous <= 0:
+        raise ValueError(f"新浪 {code} 价格异常")
+    return {
+        "close": close,
+        "pct": (close / previous - 1) * 100,
+        "change": close - previous,
+        "previous_close": previous,
+        "quote_time": f"{fields[6]} {fields[7]}",
+    }
+
+
+def parse_sina_us10y(raw):
+    """美债 10 年期收益率；第 13 列是美国东部日期。"""
+    fields = sina_fields(raw, SINA_US10Y)
+    value = float(fields[1])
+    if not 0 < value < 20:
+        raise ValueError("新浪美债收益率异常")
+    return {"date": fields[12], "value": value}
+
+
+def parse_cboe_vix(raw):
+    """CBOE 官方历史表，最后一行：月/日/年,开,高,低,收。"""
+    last = [line for line in raw.splitlines() if line.strip()][-1].split(",")
+    month, day, year = last[0].split("/")
+    return {"date": f"{year}-{month}-{day}", "value": float(last[4])}
+
+
+def parse_treasury_10y(raw):
+    """美国财政部每日收益率表，第一行就是最新一天。"""
+    row = next(csv.DictReader(io.StringIO(raw)))
+    month, day, year = row["Date"].split("/")
+    return {"date": f"{year}-{month}-{day}", "value": float(row["10 Yr"])}
+
+
+def fetch_treasury_10y(now):
+    month = now.strftime("%Y%m")
+    return parse_treasury_10y(fetch(
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/"
+        f"daily-treasury-rates.csv/all/{month}?type=daily_treasury_yield_curve"
+        f"&field_tdr_date_value_month={month}&page&_format=csv"
+    ))
+
+
+def fetch_sina_vix():
+    quote = parse_sina_index(fetch_sina(SINA_INDEX_CODES["vix"]), SINA_INDEX_CODES["vix"])
+    return {"date": quote["quote_time"][:10], "value": quote["close"]}
+
+
+def fetch_fred_quote(series, now):
+    values = fetch_fred_values(series, now)
+    date, close = values[-1]
+    previous = values[-2][1]
+    return {
+        "close": close,
+        "pct": (close / previous - 1) * 100,
+        "change": close - previous,
+        "previous_close": previous,
+        "quote_time": date,
+    }
+
+
+def first_fresh(name, sources, now, date_of):
+    """按顺序试几个来源，第一个取得到、又不过期的就用。都不行返回 None。"""
+    for source, load in sources:
+        try:
+            item = load()
+            age = (now.date() - datetime.strptime(date_of(item)[:10], "%Y-%m-%d").date()).days
+            if age > MACRO_MAX_AGE_DAYS:
+                raise ValueError(f"停在 {date_of(item)[:10]}，已经 {age} 天没更新")
+            return {**item, "source": source}
+        except Exception as e:
+            print(f"{name}（{source}）不可用: {e}", file=sys.stderr)
+    return None
+
+
+def fetch_nikkei(now):
+    code = SINA_INDEX_CODES["nikkei"]
+    return first_fresh("日经 225", (
+        ("新浪", lambda: parse_sina_index(fetch_sina(code), code)),
+        ("FRED", lambda: fetch_fred_quote("NIKKEI225", now)),
+    ), now, lambda item: item["quote_time"])
+
+
+def fetch_macro(now):
+    """VIX 和美债 10 年期，各有三个来源。"""
+    sources = {
+        "vix": (
+            ("新浪", fetch_sina_vix),
+            ("CBOE", lambda: parse_cboe_vix(fetch(
+                "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"))),
+            ("FRED", lambda: fetch_fred_latest("VIXCLS", now)),
+        ),
+        "us10y": (
+            ("新浪", lambda: parse_sina_us10y(fetch_sina(SINA_US10Y))),
+            ("美国财政部", lambda: fetch_treasury_10y(now)),
+            ("FRED", lambda: fetch_fred_latest("DGS10", now)),
+        ),
+    }
+    return {
+        key: first_fresh(key.upper(), options, now, lambda item: item["date"])
+        for key, options in sources.items()
+    }
 
 
 def _float_or_none(value):
@@ -282,12 +399,7 @@ def parse_sina_cross_assets(raw):
 
 def fetch_cross_assets():
     codes = ",".join(SINA_CROSS_ASSETS)
-    raw = fetch(
-        f"https://hq.sinajs.cn/list={codes}",
-        decode="gb18030",
-        headers={"Referer": "https://finance.sina.com.cn/"},
-    )
-    return parse_sina_cross_assets(raw)
+    return parse_sina_cross_assets(fetch_sina(codes))
 
 
 def merge_market_snapshots(current, previous):
@@ -325,7 +437,8 @@ def merge_cross_asset_snapshots(current, previous):
 def fetch_fred_values(series, now):
     start = (now.date() - timedelta(days=40)).isoformat()
     raw = fetch(
-        f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series}&cosd={start}"
+        f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series}&cosd={start}",
+        headers=FRED_HEADERS,
     )
     values = []
     for row in csv.DictReader(io.StringIO(raw)):
@@ -482,6 +595,12 @@ def news_tone(news):
     }
 
 
+def fresh_value(macro, key):
+    """陈旧的宏观数只展示、不计分。2026-09 到 12 月，9 月 17 日的 VIX 曾被当成最新用了三个多月。"""
+    item = (macro or {}).get(key) or {}
+    return None if item.get("stale") else item.get("value")
+
+
 def analyze(markets, macro, daily, news, generated_at, health=None, cross_assets=None):
     signals = []
 
@@ -514,7 +633,10 @@ def analyze(markets, macro, daily, news, generated_at, health=None, cross_assets
         "涨停扩散加分，炸板率过高扣分",
     )
 
-    equity_values = [m["pct"] for m in markets if m.get("pct") is not None]
+    # 没刷新的旧报价不能当成“今天的外围”
+    equity_values = [
+        m["pct"] for m in markets if m.get("pct") is not None and not m.get("stale")
+    ]
     global_average = sum(equity_values) / len(equity_values) if equity_values else 0
     global_score = clamp(global_average * 7, -20, 20)
     add(
@@ -555,19 +677,19 @@ def analyze(markets, macro, daily, news, generated_at, health=None, cross_assets
         "美元走弱与人民币走强通常缓解外部流动性压力",
     )
 
-    vix = (macro.get("vix") or {}).get("value")
+    vix = fresh_value(macro, "vix")
     if vix is None:
         vix_score = 0
-        vix_text = "缺失"
+        vix_text = "缺失或陈旧，不计分"
     else:
         vix_score = 5 if vix < 15 else (-15 if vix >= 30 else -10 if vix >= 25 else -5 if vix >= 20 else 0)
         vix_text = f"{vix:.2f}"
     add("波动压力", f"VIX {vix_text}", vix_score, "VIX 越高，全球避险需求通常越强")
 
-    yield_10y = (macro.get("us10y") or {}).get("value")
+    yield_10y = fresh_value(macro, "us10y")
     if yield_10y is None:
         yield_score = 0
-        yield_text = "缺失"
+        yield_text = "缺失或陈旧，不计分"
     else:
         yield_score = -8 if yield_10y >= 5 else -5 if yield_10y >= 4.5 else 3 if yield_10y < 3.5 else 0
         yield_text = f"{yield_10y:.2f}%"
@@ -791,21 +913,16 @@ def main():
 
     macro = {}
     previous_macro = previous_global_data.get("macro") or {}
-    for key, series in (("vix", "VIXCLS"), ("us10y", "DGS10")):
-        try:
-            latest = fetch_fred_latest(series, now)
-            if not latest:
-                raise ValueError("没有可用观测值")
+    for key, latest in fetch_macro(now).items():
+        fallback = previous_macro.get(key)
+        if latest:
             macro[key] = {**latest, "stale": False}
             health[key] = {"status": "fresh"}
-        except Exception as e:
-            print(f"{series} 获取失败: {e}", file=sys.stderr)
-            fallback = previous_macro.get(key)
-            if fallback:
-                macro[key] = {**fallback, "stale": True}
-                health[key] = {"status": "stale"}
-            else:
-                health[key] = {"status": "missing"}
+        elif fallback:
+            macro[key] = {**fallback, "stale": True}
+            health[key] = {"status": "stale"}
+        else:
+            health[key] = {"status": "missing"}
 
     try:
         news = fetch_news()
@@ -825,9 +942,9 @@ def main():
         "macro": macro,
         "health": health,
         "sources": {
-            "markets": "腾讯全球行情公开接口 + FRED（日经225）",
+            "markets": "腾讯全球行情公开接口 + 新浪财经（日经225，备用 FRED）",
             "cross_assets": "新浪财经公开行情（A50、汇率、美元、黄金、原油）",
-            "macro": "Federal Reserve Economic Data (FRED)",
+            "macro": "新浪财经；备用 CBOE（VIX）、美国财政部（美债10Y）、FRED",
             "news": "Google News RSS（仅标题、来源和链接）",
         },
     }
