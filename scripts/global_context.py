@@ -809,7 +809,7 @@ def build_dashboard(global_data, analysis):
         '<text x="610" y="137" font-size="10" fill="#57606a">-100 防守</text>',
         '<text x="930" y="137" font-size="10" fill="#57606a" text-anchor="end">+100 积极</text>',
         f'<text x="610" y="175" font-size="20" font-weight="700" fill="{color}">{esc(analysis.get("stance", "等待数据"))}</text>',
-        f'<text x="610" y="200" font-size="11" fill="#57606a">置信度：{esc(analysis.get("confidence", "低"))}</text>',
+        f'<text x="610" y="200" font-size="11" fill="#57606a">数据齐全度：{esc(analysis.get("confidence", "低"))}</text>',
     ]
 
     macro = global_data.get("macro") or {}

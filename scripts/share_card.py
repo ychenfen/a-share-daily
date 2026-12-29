@@ -109,7 +109,7 @@ def build_svg(analysis, global_data, latest):
         '<text x="58" y="132" fill="#9aa5ad" font-size="13" letter-spacing="2">CROSS-MARKET RISK TEMPERATURE</text>',
         f'<text x="52" y="286" fill="{accent}" font-size="168" font-weight="800" letter-spacing="-12">{score:+d}</text>',
         f'<text x="58" y="336" fill="#f2ede4" font-size="38" font-weight="700">{xml(stance)}</text>',
-        f'<text x="58" y="370" fill="#9aa5ad" font-size="14">CONFIDENCE / {xml(confidence)}　UPDATED / {xml(generated_at)} CST</text>',
+        f'<text x="58" y="370" fill="#9aa5ad" font-size="14">DATA COVERAGE / {xml(confidence)}　UPDATED / {xml(generated_at)} CST</text>',
         '<line x1="446" y1="118" x2="446" y2="382" stroke="#273037"/>',
         '<text x="486" y="134" fill="#9aa5ad" font-size="12" letter-spacing="2">A-SHARE CLOSE</text>',
         f'<text x="486" y="184" fill="#f2ede4" font-size="39" font-weight="700">{xml(numeric(shanghai.get("close")))}</text>',

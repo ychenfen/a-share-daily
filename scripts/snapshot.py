@@ -797,6 +797,16 @@ def md_escape(value):
     )
 
 
+def radar_verdict():
+    """温度下面直接带上它的历史成绩，免得只看见分数。"""
+    try:
+        scorecard = json.loads((DATA_DIR / "scorecard.json").read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return []
+    verdict = scorecard.get("verdict")
+    return [">", f"> 历史成绩：{md_escape(verdict)}"] if verdict else []
+
+
 def render_global_section():
     """全球市场、规则分析与新闻雷达。"""
     global_path = DATA_DIR / "global.json"
@@ -817,8 +827,9 @@ def render_global_section():
     score = int(analysis.get("score") or 0)
     lines += [
         f"> **风险温度 {score:+d} · {md_escape(analysis.get('stance', '等待数据'))}**"
-        f"（置信度：{md_escape(analysis.get('confidence', '低'))}）",
+        f"（数据齐全度：{md_escape(analysis.get('confidence', '低'))}，说的是数取得齐不齐，不是准不准）",
         f"> {md_escape(analysis.get('summary', ''))}",
+        *radar_verdict(),
         "",
         "| 市场 | 地区 | 收盘 | 涨跌幅 |",
         "| --- | --- | ---: | ---: |",

@@ -77,6 +77,12 @@ class DataBoundaryTests(unittest.TestCase):
         self.assertEqual(readme.count("| 2026-09-18 |"), 1)
         self.assertIn("3911.87", readme)
 
+    def test_track_record_is_shown_under_the_temperature(self):
+        with patch.object(snapshot, "DATA_DIR", self.data):
+            self.assertEqual(snapshot.radar_verdict(), [])
+            (self.data / "scorecard.json").write_text('{"verdict": "猜对一半"}', encoding="utf-8")
+            self.assertEqual(snapshot.radar_verdict(), [">", "> 历史成绩：猜对一半"])
+
     def test_backfill_does_not_replace_daily_row_with_sector_row(self):
         with (
             patch.object(snapshot, "DATA_DIR", self.data),

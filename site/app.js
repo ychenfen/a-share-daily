@@ -24,7 +24,7 @@ function renderScore(analysis) {
   const score = Math.max(-100, Math.min(100, Number(analysis.score) || 0));
   text("#score", `${score >= 0 ? "+" : ""}${score}`);
   text("#stance", analysis.stance);
-  text("#confidence", `CONFIDENCE / ${analysis.confidence || "低"}`);
+  text("#confidence", `数据齐全度 / ${analysis.confidence || "低"}`);
   text("#summary", analysis.summary);
   text("#updated-at", analysis.generated_at);
   text("#methodology", analysis.methodology);

@@ -145,7 +145,7 @@ directly alter the risk score.
 ## `data/signals/YYYY.csv`
 
 An append-only ledger of the evidence visible at each automated run. It records
-the slot, score, confidence, Shanghai Composite reference, average global move,
+the slot, score, `confidence` (how complete the inputs were, not how accurate the signal is), Shanghai Composite reference, average global move,
 A50 change, USD/CNH, DXY, VIX, US 10Y, and degraded source names. Rows are unique
 and sorted by `captured_at`. The ledger stores real run-time observations only;
 it does not backfill signals with information that became available later.
