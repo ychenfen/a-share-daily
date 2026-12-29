@@ -148,7 +148,11 @@ function renderScorecard(scorecard) {
   text("#sample-progress", `${directional} / ${minimum}`);
   text("#hit-rate", scorecard.hit_rate_1d == null ? "待验证" : `${Number(scorecard.hit_rate_1d).toFixed(1)}%`);
   text("#proof-status", String(scorecard.status || "collecting").toUpperCase());
-  if (scorecard.verdict) text("#verdict", scorecard.verdict);
+  if (scorecard.verdict) {
+    text("#verdict", scorecard.verdict);
+    text("#score-record", `历史成绩：${scorecard.verdict}`);
+    $("#score-record").hidden = false;
+  }
   $("#sample-fill").style.width = `${Math.min(100, directional / minimum * 100)}%`;
 }
 

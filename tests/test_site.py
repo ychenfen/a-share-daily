@@ -31,6 +31,7 @@ class SiteBuildTests(unittest.TestCase):
             self.assertIn("renderEventChains", script)
             self.assertIn('id="coverage-list"', html)
             self.assertIn('id="verdict"', html)
+            self.assertIn('id="score-record"', html)
             self.assertIn("renderCoverage", script)
             self.assertIn("/a-share-daily/generate", html)
             self.assertIn("/a-share-daily/discussions/categories/ideas", html)
