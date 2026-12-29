@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29 09:54",
-  "score": -15,
+  "generated_at": "2026-12-29 12:13",
+  "score": -16,
   "stance": "谨慎防守",
   "color": "#3b9b68",
   "confidence": "高",
@@ -27,20 +27,20 @@
     },
     {
       "label": "外围股市",
-      "value": "6 个市场均值 +0.07%",
-      "contribution": 0.5,
+      "value": "6 个市场均值 +0.13%",
+      "contribution": 0.9,
       "note": "衡量隔夜风险偏好共振"
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 +0.78%",
-      "contribution": 4.7,
+      "value": "富时 A50 +0.56%",
+      "contribution": 3.4,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6755 (-0.10%) / DXY 106.37 (-0.06%)",
-      "contribution": 1.5,
+      "value": "USD/CNH 6.6752 (-0.11%) / DXY 106.44 (+0.01%)",
+      "contribution": 1.2,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -86,8 +86,8 @@
     {
       "title": "波场TRON行业周报：圣诞行情暂缓市场跌势，量子威胁下降BTC冲击5万美元大关",
       "source": "PANews",
-      "published": "Mon, 28 Dec 2026 16:17:54 GMT",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95Vkx4MWdpVkxoWFk3QnRwdXJrMEI2dVh1LVhvNllOelZmRVpZQTBwanJnU2x3SDRsSVF6Uko1WjdlTFd5UEk5TEpQMDA1b0VDSXlCT0R3U1Q2RjBMRXFTTFVPLV9yTm1sYWZRQy1Id040TEhsaVpxcWNILTg2cDg?oc=5"
+      "published": "Tue, 29 Dec 2026 01:59:22 GMT",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vSDFqZGlhZ3NNN0VRcG1DME42RWM2ajFUWUNfbkxSMzM5LTNDbEtLYkVrZERjZjJkQzIycVQtX1R5REdsdnNNdFlnNVVVd19tQkhVcGwtQXp1WE1OSWQ0RlVpOEJZcEFyWjNSdHZoOVFlclVoVUMxTzVFdFA4RFE?oc=5"
     },
     {
       "title": "海外研选日报1228 | 高盛预计美联储明年1月加息，11月重启降息",
@@ -102,12 +102,6 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVFZPc3Jjd3lsY0EzeHJzM0RlWURuM0pTdjREbXpKbWp5Y0FPTU9ta0xSYVlPRnpvQ3ZrSktVel9EZG9tVU90bE1sa0t6Q1BzN3BRYUl4cjdDaVUzWFN1YVpzNVFyUmxRZ1lMMU1QVFNKU1d3emZKMHQ0aldFWHZ3d2NScnFtNlBZY2duOVc3Q0szb3BncVBN?oc=5"
     },
     {
-      "title": "本周重要事件与数据预告：美联储会议纪要、经济数据及元旦全球休市安排| EBC金融集团",
-      "source": "EBC Financial Group",
-      "published": "Mon, 28 Dec 2026 02:05:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPX1hTMnlXR0xndFhCcWoyU0RpUl9QWlBRYTRqLTFRSmdqaFdOWHZiZEFjZzBzQ19oa0YtUmFONnlVZzZTQkFYVFpMN01OVDluczFfOHk3bHI?oc=5"
-    },
-    {
       "title": "下周前瞻：美联储会议纪要与原油供应风险主导年末交易走势",
       "source": "VT Markets",
       "published": "Mon, 28 Dec 2026 08:16:43 GMT",
@@ -118,7 +112,7 @@
     {
       "key": "central_bank",
       "label": "央行与利率",
-      "headline_count": 5,
+      "headline_count": 4,
       "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
       "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
       "watch": [
@@ -131,13 +125,13 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.37 / -0.06%",
+          "value": "106.44 / +0.01%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6755 / -0.10%",
+          "value": "6.6752 / -0.11%",
           "state": "fresh"
         }
       ],
@@ -165,13 +159,13 @@
         {
           "code": "WTI",
           "label": "原油",
-          "value": "80.58 / +0.86%",
+          "value": "80.93 / +1.31%",
           "state": "fresh"
         },
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,613.33 / +0.28%",
+          "value": "3,625.56 / +0.62%",
           "state": "fresh"
         },
         {
@@ -200,19 +194,19 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.37 / -0.06%",
+          "value": "106.44 / +0.01%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6755 / -0.10%",
+          "value": "6.6752 / -0.11%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,615.95 / +0.78%",
+          "value": "12,587.97 / +0.56%",
           "state": "fresh"
         }
       ],
@@ -221,7 +215,7 @@
         {
           "title": "波场TRON行业周报：圣诞行情暂缓市场跌势，量子威胁下降BTC冲击5万美元大关",
           "source": "PANews",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95Vkx4MWdpVkxoWFk3QnRwdXJrMEI2dVh1LVhvNllOelZmRVpZQTBwanJnU2x3SDRsSVF6Uko1WjdlTFd5UEk5TEpQMDA1b0VDSXlCT0R3U1Q2RjBMRXFTTFVPLV9yTm1sYWZRQy1Id040TEhsaVpxcWNILTg2cDg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vSDFqZGlhZ3NNN0VRcG1DME42RWM2ajFUWUNfbkxSMzM5LTNDbEtLYkVrZERjZjJkQzIycVQtX1R5REdsdnNNdFlnNVVVd19tQkhVcGwtQXp1WE1OSWQ0RlVpOEJZcEFyWjNSdHZoOVFlclVoVUMxTzVFdFA4RFE?oc=5"
         }
       ]
     }
