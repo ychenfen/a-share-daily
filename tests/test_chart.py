@@ -1,3 +1,4 @@
+import re
 import sys
 import unittest
 from pathlib import Path
@@ -26,6 +27,14 @@ class MarketCalendarTests(unittest.TestCase):
         self.assertIn("fill=\"#f29a9a\"", svg)
         self.assertIn(">跌</text>", svg)
         self.assertIn(">涨</text>", svg)
+
+    def test_month_labels_do_not_overlap_at_the_left_edge(self):
+        # 2025-12-29 是周一：12 月只占第一列，1 月从第二列开始
+        svg = chart.build_market_calendar([{"date": "2026-12-28", "上证指数_pct": "-0.11"}])
+        labels = re.findall(r'<text x="(\d+)" y="26"[^>]*>(\d+)月</text>', svg)
+        self.assertEqual(labels[0][1], "1")
+        positions = [int(x) for x, _ in labels]
+        self.assertGreaterEqual(min(b - a for a, b in zip(positions, positions[1:])), 24)
 
 
 if __name__ == "__main__":

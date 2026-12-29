@@ -44,6 +44,23 @@ function renderHealth(globalData) {
   });
 }
 
+// 最近若干个交易日，每一项记全了几天；缺的写出是哪天
+function renderCoverage(latest) {
+  const items = latest.coverage || [];
+  const list = $("#coverage-list");
+  list.replaceChildren();
+  if (!items.length) return;
+  text("#coverage-title", `最近 ${items[0].days} 个交易日记全了几天`);
+  items.forEach((item) => {
+    const chip = document.createElement("span");
+    const state = item.done === item.days ? "fresh" : item.done > 0 ? "partial" : "missing";
+    chip.className = `health-chip ${state}`;
+    chip.textContent = `${item.label} · ${item.done}/${item.days}`;
+    if (item.missing?.length) chip.title = `缺：${item.missing.join("、")}`;
+    list.append(chip);
+  });
+}
+
 function renderCrossAssets(globalData) {
   const grid = $("#cross-asset-grid");
   grid.replaceChildren();
@@ -131,6 +148,7 @@ function renderScorecard(scorecard) {
   text("#sample-progress", `${directional} / ${minimum}`);
   text("#hit-rate", scorecard.hit_rate_1d == null ? "待验证" : `${Number(scorecard.hit_rate_1d).toFixed(1)}%`);
   text("#proof-status", String(scorecard.status || "collecting").toUpperCase());
+  if (scorecard.verdict) text("#verdict", scorecard.verdict);
   $("#sample-fill").style.width = `${Math.min(100, directional / minimum * 100)}%`;
 }
 
@@ -268,7 +286,7 @@ function setupShare(analysis) {
 async function init() {
   try {
     const [analysis, globalData, latest, scorecard] = await Promise.all(Object.values(DATA).map(loadJson));
-    renderScore(analysis); renderHealth(globalData); renderMarkets(globalData); renderCrossAssets(globalData);
+    renderScore(analysis); renderHealth(globalData); renderCoverage(latest); renderMarkets(globalData); renderCrossAssets(globalData);
     renderSignals(analysis); renderScorecard(scorecard); renderEventChains(analysis); renderNews(analysis);
     setupShare(analysis);
     const sh = latest.latest_daily?.indices?.sh000001;

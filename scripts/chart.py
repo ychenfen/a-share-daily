@@ -209,16 +209,19 @@ def build_market_calendar(rows):
     ]
 
     # 月份标签按每周的周一定位，避免跨月日期挤在一起。
-    previous_month = None
+    # 开头那个月只露出一列时不写，不然会和下个月的字叠在一起。
+    starts = []
     for week in range(weeks):
-        monday = grid_start + timedelta(days=week * 7)
-        if monday.month != previous_month:
-            x = CAL_LEFT + week * step
-            out.append(
-                f'<text x="{x}" y="26" font-size="10" fill="{INK}">'
-                f'{monday.month}月</text>'
-            )
-            previous_month = monday.month
+        month = (grid_start + timedelta(days=week * 7)).month
+        if not starts or month != starts[-1][1]:
+            starts.append((week, month))
+    if len(starts) > 1 and starts[1][0] < 2:
+        starts.pop(0)
+    for week, month in starts:
+        out.append(
+            f'<text x="{CAL_LEFT + week * step}" y="26" font-size="10" fill="{INK}">'
+            f'{month}月</text>'
+        )
 
     for label, weekday in (("一", 0), ("三", 2), ("五", 4)):
         y = CAL_TOP + weekday * step + CAL_CELL - 1

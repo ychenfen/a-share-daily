@@ -86,6 +86,7 @@ h1 em { color: var(--red); font-style: normal; }
 .health-chip::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 8px; background: var(--green); }
 .health-chip.stale::before, .health-chip.partial::before { background: var(--amber); }
 .health-chip.missing::before { background: var(--red); }
+.coverage-title { margin: 22px 0 9px; color: var(--dim); font: 11px var(--data); }
 .updated-block { border-left: 1px solid var(--line); padding-left: 25px; }
 .updated-block span, .updated-block small { display: block; color: var(--dim); font: 10px var(--data); }
 .updated-block strong { display: block; font: 700 16px var(--data); margin: 8px 0; }

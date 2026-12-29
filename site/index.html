@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#0a0d0f">
   <meta name="description" content="A-Share Pulse：联动全球市场、新闻与 A 股情绪的可审计风险雷达。">
   <meta property="og:title" content="A-Share Pulse · 全球市场风险雷达">
-  <meta property="og:description" content="五段市场脉搏、透明风险评分和真实前向验证。">
+  <meta property="og:description" content="A 股每日记录：迟到不记错、漏了自己补，风险评分准不准也照实写。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ychenfen.github.io/a-share-daily/">
   <meta property="og:image" content="https://raw.githubusercontent.com/ychenfen/a-share-daily/main/assets/social-preview.png">
@@ -67,12 +67,12 @@
           <p class="score-summary" id="summary">正在读取可审计分析结果……</p>
         </aside>
       </div>
-      <div class="session-strip" aria-label="每日自动更新时段">
-        <span><b>06:15</b> 外围收盘</span>
-        <span><b>10:05</b> 开盘脉搏</span>
-        <span><b>11:35</b> 午间观察</span>
-        <span><b>15:10</b> 正式收盘</span>
-        <span><b>20:20</b> 夜间复核</span>
+      <div class="session-strip" aria-label="每个交易日记什么">
+        <span><b>10:05</b> 开盘点位</span>
+        <span><b>11:30</b> 午间点位</span>
+        <span><b>15:00</b> 收盘定稿</span>
+        <span><b>入夜</b> 名单与龙虎榜</span>
+        <span><b>清晨</b> 外围收盘</span>
       </div>
     </section>
 
@@ -82,7 +82,11 @@
         <p class="overline">SOURCE HEALTH</p>
         <h2>知道数据是否新鲜，<br>比假装一切正常更重要。</h2>
       </div>
-      <div class="health-list" id="health-list" aria-live="polite"></div>
+      <div>
+        <div class="health-list" id="health-list" aria-live="polite"></div>
+        <p class="coverage-title" id="coverage-title"></p>
+        <div class="health-list" id="coverage-list" aria-live="polite"></div>
+      </div>
       <div class="updated-block">
         <span>最后分析</span>
         <strong id="updated-at">--</strong>
@@ -133,7 +137,7 @@
         <div><span class="section-index">04</span><p class="overline">FORWARD CHECK</p></div>
         <div>
           <h2>先记录，再谈准确。</h2>
-          <p>拒绝用事后数据回填一个漂亮胜率。达到可信样本门槛之前，只展示收集进度。</p>
+          <p id="verdict">拒绝用事后数据回填一个漂亮胜率。达到可信样本门槛之前，只展示收集进度。</p>
         </div>
       </header>
       <div class="scorecard-grid">
@@ -145,7 +149,7 @@
         <article class="proof-card">
           <span>1 日方向命中率</span>
           <strong id="hit-rate">待验证</strong>
-          <small>样本不足不下结论</small>
+          <small>每天只算开盘前记下的那一条</small>
         </article>
         <article class="proof-card accent">
           <span>验证状态</span>
