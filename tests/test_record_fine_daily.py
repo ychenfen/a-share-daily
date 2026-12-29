@@ -99,6 +99,7 @@ class RecordFineDailyTests(unittest.TestCase):
         self.assertEqual(rc, 0)
         manifest = json.loads((self.out / "fine_2026-11-27.manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["changes"]["rows"], 1)
+        self.assertTrue(manifest["changes"]["complete"])
         self.assertEqual(manifest["ticks_core"]["recorded_symbols"], 1)
         with gzip.open(self.out / "ticks_core_2026-11-27.csv.gz", "rt", encoding="utf-8") as f:
             self.assertEqual(len(list(csv.DictReader(f))), 1)

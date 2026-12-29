@@ -7,6 +7,7 @@
                  - 主源：东财 trends2 (ndays=1&iscr=1 含 09:15-09:25 竞价轨迹与均价 VWAP；
                          历史回补近 5 日自动切 ndays=5&iscr=1)
                  - 兜底：腾讯 web.ifzq.gtimg.cn 分钟分时接口（单股失败自动补齐）
+                 - 首轮走了腾讯的，放慢速度再向东财要一遍：腾讯没有竞价，也没有每分钟的高低价
 3. merge:        合并全部分片为一个压缩文件 fenshi_all_YYYY-MM-DD.csv.gz（约 17 MB/天），
                  校验完整率并生成带 SHA-256 校验码的 manifest.json，供上传 GitHub Releases
                  以及后续按月批量转存 Google Drive 后清理旧 Release。
@@ -50,6 +51,10 @@ _SSL_CTX = ssl.create_default_context()
 _EM_CB_LOCK = threading.Lock()
 _EM_FAIL_STREAK = 0
 _EM_SKIP_UNTIL = 0.0
+# 第二遍：每只之间停多久；连着失败几只就歇一会儿再试
+EM_RETRY_PAUSE = 0.35
+EM_RETRY_STREAK = 5
+EM_RETRY_REST = 45.0
 MIN_ARCHIVE_START_DATE = "2026-11-23"
 
 
@@ -147,7 +152,8 @@ def http_get(url, decode="utf-8", timeout=10, retries=2, use_curl=True):
 
 def code_to_secid(code):
     c = str(code).zfill(6)
-    return f"1.{c}" if c.startswith(("6", "9")) else f"0.{c}"
+    # 920 开头是北交所，在东财归 0. 开头
+    return f"1.{c}" if c.startswith(("6", "9")) and not c.startswith("92") else f"0.{c}"
 
 
 def code_to_qq(code):
@@ -321,6 +327,19 @@ def parse_em_trends_lines(code, trends, date_str):
     return rows
 
 
+def request_em_trends(secid, ndays):
+    """向东财要一只的分时；连不上就抛异常。"""
+    url = (
+        "https://push2his.eastmoney.com/api/qt/stock/trends2/get"
+        f"?secid={secid}"
+        "&fields1=f1,f2,f3,f4,f5,f6,f7,f8,f9,f10,f11,f12,f13"
+        "&fields2=f51,f52,f53,f54,f55,f56,f57,f58"
+        f"&ndays={ndays}&iscr=1"
+    )
+    payload = json.loads(http_get(url, timeout=5, retries=0, use_curl=False))
+    return (payload.get("data") or {}).get("trends") or []
+
+
 def fetch_fenshi_eastmoney(secid, code, date_str, is_latest_day=True):
     """主源：东财 trends2 分时图（最新日含 09:15-09:25 竞价与均价；带连续故障熔断器）。"""
     global _EM_FAIL_STREAK, _EM_SKIP_UNTIL
@@ -329,15 +348,8 @@ def fetch_fenshi_eastmoney(secid, code, date_str, is_latest_day=True):
 
     ndays_order = (1, 5) if is_latest_day else (5,)
     for ndays in ndays_order:
-        url = (
-            "https://push2his.eastmoney.com/api/qt/stock/trends2/get"
-            f"?secid={secid}"
-            "&fields1=f1,f2,f3,f4,f5,f6,f7,f8,f9,f10,f11,f12,f13"
-            "&fields2=f51,f52,f53,f54,f55,f56,f57,f58"
-            f"&ndays={ndays}&iscr=1"
-        )
         try:
-            j = json.loads(http_get(url, timeout=5, retries=0, use_curl=False))
+            trends = request_em_trends(secid, ndays)
             with _EM_CB_LOCK:
                 _EM_FAIL_STREAK = 0
         except Exception:
@@ -346,7 +358,6 @@ def fetch_fenshi_eastmoney(secid, code, date_str, is_latest_day=True):
                 if _EM_FAIL_STREAK >= 8:
                     _EM_SKIP_UNTIL = time.monotonic() + 180.0
             break
-        trends = (j.get("data") or {}).get("trends") or []
         rows = parse_em_trends_lines(code, trends, date_str)
         if rows:
             return rows
@@ -437,6 +448,36 @@ def fetch_one_symbol(item, date_str, is_latest_day=True):
     return code, "fail", []
 
 
+def upgrade_to_eastmoney(items, date_str, is_latest_day, budget):
+    """第二遍：一只一只慢慢向东财要，返回 {代码: 行}。花完时间就停，没要到的照旧用腾讯的。
+
+    首轮三个线程一起要，东财很快开始断开连接，熔断 180 秒，而一个分片一分钟就跑完了，
+    所以 2026 年 12 月每天有四到八成的股票落到腾讯，缺竞价。
+    """
+    deadline = time.monotonic() + budget
+    upgraded = {}
+    streak = 0
+    for item in items:
+        if time.monotonic() >= deadline:
+            break
+        if streak >= EM_RETRY_STREAK:
+            if time.monotonic() + EM_RETRY_REST >= deadline:
+                break
+            time.sleep(EM_RETRY_REST)
+            streak = 0
+        try:
+            trends = request_em_trends(item["secid"], 1 if is_latest_day else 5)
+            streak = 0
+        except Exception:
+            streak += 1
+            continue
+        rows = parse_em_trends_lines(item["code"], trends, date_str)
+        if rows and rows[-1]["time"] == "15:00":
+            upgraded[item["code"]] = rows
+        time.sleep(EM_RETRY_PAUSE)
+    return upgraded
+
+
 def cmd_list_symbols(args):
     completed_dates, raw_latest_date = detect_recent_trading_window()
     latest_closed = completed_dates[-1]
@@ -477,45 +518,35 @@ def cmd_fetch_shard(args):
     shard_items = [s for idx, s in enumerate(all_symbols) if idx % args.shard_total == args.shard_index]
 
     t0 = time.time()
-    all_rows = []
-    em_ok = 0
-    qq_ok = 0
-    failed_items = []
+    found = {}  # 代码 -> (来源, 行)
 
-    with ThreadPoolExecutor(max_workers=args.workers) as ex:
-        fut_map = {ex.submit(fetch_one_symbol, item, date_str, is_latest_day): item for item in shard_items}
-        for fut in as_completed(fut_map):
-            code, src, rows = fut.result()
-            if src == "em":
-                em_ok += 1
-                all_rows.extend(rows)
-            elif src == "qq":
-                qq_ok += 1
-                all_rows.extend(rows)
-            else:
-                failed_items.append(fut_map[fut])
+    def fetch_round(items, workers):
+        with ThreadPoolExecutor(max_workers=workers) as ex:
+            futures = [ex.submit(fetch_one_symbol, item, date_str, is_latest_day) for item in items]
+            for fut in as_completed(futures):
+                code, src, rows = fut.result()
+                if rows:
+                    found[code] = (src, rows)
 
+    fetch_round(shard_items, args.workers)
     # 二次补漏：对首轮因瞬时断连失败的标的降速重试一轮
+    failed_items = [item for item in shard_items if item["code"] not in found]
     if failed_items:
         time.sleep(1.5)
-        still_failed = []
-        retry_workers = max(1, min(args.workers, 2))
-        with ThreadPoolExecutor(max_workers=retry_workers) as ex:
-            futs = [ex.submit(fetch_one_symbol, item, date_str, is_latest_day) for item in failed_items]
-            for fut in as_completed(futs):
-                code, src, rows = fut.result()
-                if src == "em":
-                    em_ok += 1
-                    all_rows.extend(rows)
-                elif src == "qq":
-                    qq_ok += 1
-                    all_rows.extend(rows)
-                else:
-                    still_failed.append(code)
-        failed = still_failed
-    else:
-        failed = []
+        fetch_round(failed_items, max(1, min(args.workers, 2)))
+    failed = [item["code"] for item in shard_items if item["code"] not in found]
 
+    # 走了腾讯的，慢慢再向东财要一遍
+    budget = getattr(args, "em_budget", 0)
+    if budget:
+        fallback = [item for item in shard_items if found.get(item["code"], ("",))[0] == "qq"]
+        for code, rows in upgrade_to_eastmoney(fallback, date_str, is_latest_day, budget).items():
+            found[code] = ("em", rows)
+
+    qq_codes = sorted(code for code, (src, _) in found.items() if src == "qq")
+    qq_ok = len(qq_codes)
+    em_ok = len(found) - qq_ok
+    all_rows = [row for _, rows in found.values() for row in rows]
     all_rows.sort(key=lambda r: (r["code"], r["time"]))
     out_path = Path(args.out)
     out_path.parent.mkdir(parents=True, exist_ok=True)
@@ -533,6 +564,7 @@ def cmd_fetch_shard(args):
         "qq_ok": qq_ok,
         "failed_count": len(failed),
         "failed_codes": sorted(failed)[:200],
+        "qq_codes": qq_codes,
         "rows": len(all_rows),
         "elapsed_sec": round(time.time() - t0, 1),
     }
@@ -562,6 +594,7 @@ def cmd_merge(args):
     total_qq = 0
     total_fail = 0
     failed_sample = []
+    qq_codes = []
     for sp in shard_stats:
         st = json.loads(sp.read_text(encoding="utf-8"))
         if not date_str:
@@ -571,6 +604,7 @@ def cmd_merge(args):
         total_qq += int(st.get("qq_ok") or 0)
         total_fail += int(st.get("failed_count") or 0)
         failed_sample.extend(st.get("failed_codes") or [])
+        qq_codes.extend(st.get("qq_codes") or [])
 
     if not date_str:
         print("[merge] 无法确定目标日期", file=sys.stderr)
@@ -620,6 +654,9 @@ def cmd_merge(args):
         "qq_fallback_ok": total_qq,
         "failed_count": total_fail,
         "failed_sample": sorted(set(failed_sample))[:100],
+        # 这些股票用的是腾讯分时：没有 9:15—9:25，每分钟开高低都等于收
+        "qq_fallback_codes": sorted(set(qq_codes)),
+        "scope": "沪深两市 A 股和 6 只指数，不含北交所",
         "total_rows": total_rows,
         "auction_rows_0915_0925": has_auction_rows,
         "shards": len(shard_csvs),
@@ -658,6 +695,8 @@ def main():
     p_shard.add_argument("--shard-total", type=int, required=True)
     p_shard.add_argument("--date", default="")
     p_shard.add_argument("--workers", type=int, default=3)
+    p_shard.add_argument("--em-budget", type=int, default=0,
+                         help="走了腾讯的再慢慢向东财要一遍，最多花多少秒（0=不做）")
     p_shard.add_argument("--out", required=True)
     p_shard.add_argument("--stats-out", default="")
 

@@ -256,6 +256,8 @@ def run_record(date_str, out_dir, max_symbols=150, workers=4):
             "file": changes_gz.name,
             "rows": len(changes),
             "reported_tc": reported_tc,
+            # 接口说有多少条、实际取到多少条；翻页中途断了就是 false
+            "complete": len(changes) >= reported_tc > 0,
             "size_bytes": changes_gz.stat().st_size,
             "sha256": sha256_file(changes_gz),
         },

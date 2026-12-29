@@ -2,11 +2,15 @@ name: Full-market 1m fenshi recorder
 
 on:
   schedule:
-    # 避开整 10 分的全局 cron 拥堵峰值：
-    # 1) UTC 07:27 = 北京时间 15:27（收盘后主抓当日 1m 分时 + 秒级异动 + 3s 逐笔）
-    # 2) UTC 11:37 = 北京时间 19:37（兜底巡检：若主槽已录完则 8 秒自动跳过；若延迟/漏录近 5 日则自动回补）
+    # 盘口异动和逐笔只留到下一个交易日开盘前，迟到太久就永远没了
+    # （2026-12-14 的那次到第二天 11:51 才跑，就是这样丢的）。GitHub 的定时器常迟到 5—10 小时，
+    # 所以多放几次：已经录全的几秒钟就跳过，任何一次赶在开盘前就够了。
+    # 计划时刻（北京时间）：12:47 / 15:27 / 17:23 / 19:37 / 22:07
+    - cron: "47 4 * * 1-5"
     - cron: "27 7 * * 1-5"
+    - cron: "23 9 * * 1-5"
     - cron: "37 11 * * 1-5"
+    - cron: "7 14 * * 1-5"
   workflow_dispatch:
     inputs:
       date:
@@ -70,8 +74,11 @@ jobs:
           chosen = None
           for d in candidates:
               tag = f"fenshi-{d[:7]}"
-              asset = f"fenshi_all_{d}.csv.gz"
-              if force or asset not in get_release_assets(tag):
+              needed = {f"fenshi_all_{d}.csv.gz"}
+              if d == meta.get("latest_market_date"):
+                  # 盘口异动和逐笔还取得到，上一次没录成就再录
+                  needed.add(f"fine_{d}.manifest.json")
+              if force or needed - get_release_assets(tag):
                   chosen = d
                   break
 
@@ -129,6 +136,7 @@ jobs:
             --shard-total 8 \
             --date "${{ needs.prepare.outputs.target_date }}" \
             --workers 3 \
+            --em-budget 900 \
             --out "work/shard_${{ matrix.shard }}.csv.gz" \
             --stats-out "work/shard_${{ matrix.shard }}.stats.json"
 
@@ -181,7 +189,7 @@ jobs:
           if ! gh release view "$TAG" >/dev/null 2>&1; then
             gh release create "$TAG" \
               --title "A股全市场 1 分钟分时与盘口逐笔档案 ${DT:0:7}" \
-              --notes "每日全市场约 5,200+ 只 A 股 1 分钟分时图（含 09:15-09:25 集合竞价与均价 VWAP）、全市场秒级盘口异动流水、核心池 3 秒级逐笔成交及 SHA-256 校验清单。按月归档，方便定期转存 Google Drive 后清理旧 Release。"
+              --notes "每日沪深两市约 5,200 只 A 股 1 分钟分时图（含 09:15-09:25 集合竞价与均价 VWAP）、全市场秒级盘口异动流水、核心池 3 秒级逐笔成交及 SHA-256 校验清单。按月归档，方便定期转存 Google Drive 后清理旧 Release。"
           fi
           FILES=(
             "work/release/fenshi_all_${DT}.csv.gz"

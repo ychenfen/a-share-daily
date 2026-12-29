@@ -110,12 +110,40 @@ class RecordFenshiFullTests(unittest.TestCase):
         manifest = json.loads((out_dir / "fenshi_all_2026-11-27.manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["recorded_symbols"], 4)
         self.assertEqual(manifest["total_rows"], 8)
+        self.assertEqual(manifest["qq_fallback_codes"], [])
         self.assertEqual(manifest["auction_rows_0915_0925"], 4)
         self.assertEqual(len(manifest["sha256"]), 64)
 
         with gzip.open(out_dir / "fenshi_all_2026-11-27.csv.gz", "rt", encoding="utf-8") as f:
             rows = list(csv.DictReader(f))
         self.assertEqual(len(rows), 8)
+
+    def test_second_pass_replaces_tencent_rows_and_keeps_the_rest(self):
+        items = [{"code": c, "secid": f"0.{c}"} for c in ("000001", "000002", "000003")]
+        line = "2026-12-28 {},10,10.1,10.2,9.9,100,101000.00,10.050"
+
+        def trends(secid, ndays):
+            if secid == "0.000002":
+                raise OSError("断开")
+            last = "14:20" if secid == "0.000003" else "15:00"  # 000003 只给了半天
+            return [line.format("09:20"), line.format("09:30"), line.format(last)]
+
+        with (
+            patch.object(rff, "request_em_trends", side_effect=trends),
+            patch.object(rff, "EM_RETRY_PAUSE", 0),
+        ):
+            out = rff.upgrade_to_eastmoney(items, "2026-12-28", True, budget=5)
+        self.assertEqual(list(out), ["000001"])
+        self.assertEqual(out["000001"][0]["time"], "09:20")
+
+    def test_second_pass_rests_after_a_run_of_failures_and_stops_on_budget(self):
+        items = [{"code": f"{i:06d}", "secid": f"0.{i:06d}"} for i in range(50)]
+        with (
+            patch.object(rff, "request_em_trends", side_effect=OSError("断开")) as asked,
+            patch.object(rff, "EM_RETRY_REST", 100),
+        ):
+            self.assertEqual(rff.upgrade_to_eastmoney(items, "2026-12-28", True, budget=60), {})
+        self.assertEqual(asked.call_count, rff.EM_RETRY_STREAK)
 
     def test_detect_recent_trading_window_excludes_unclosed_intraday_date(self):
         payload = json.dumps({
@@ -161,6 +189,7 @@ class RecordFenshiFullTests(unittest.TestCase):
 
     def test_bj920_mapping_and_tencent_5d_backfill(self):
         self.assertEqual(rff.code_to_qq("920001"), "bj920001")
+        self.assertEqual(rff.code_to_secid("920001"), "0.920001")
         qq_5d_payload = json.dumps({
             "data": {
                 "sz002384": {
