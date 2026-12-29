@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29 06:42",
+  "generated_at": "2026-12-29 09:54",
   "markets": [
     {
       "code": "SPX",
@@ -43,11 +43,11 @@
       "name": "恒生指数",
       "region": "中国香港",
       "kind": "index",
-      "close": 22383.55,
-      "pct": -1.38,
-      "change": -313.86,
-      "previous_close": 22697.41,
-      "quote_time": "2026/12/28 18:31:02",
+      "close": 22565.67,
+      "pct": 0.81,
+      "change": 182.12,
+      "previous_close": 22383.55,
+      "quote_time": "2026/12/29 09:38:55",
       "stale": false
     },
     {
@@ -67,12 +67,13 @@
       "name": "日经 225",
       "region": "日本",
       "kind": "index",
-      "close": 65018.95,
-      "pct": 1.3762887602564833,
-      "change": 882.6999999999971,
-      "previous_close": 64136.25,
-      "quote_time": "2026-09-18",
-      "stale": true
+      "close": 60364.35,
+      "pct": 0.6961143208881859,
+      "change": 417.29999999999563,
+      "previous_close": 59947.05,
+      "quote_time": "2026-12-29 09:53:50",
+      "source": "新浪",
+      "stale": false
     }
   ],
   "cross_assets": [
@@ -82,11 +83,11 @@
       "region": "中国离岸",
       "kind": "future",
       "role": "scored",
-      "close": 12582.18,
-      "pct": 0.5127017095382769,
-      "change": 64.18000000000029,
+      "close": 12615.95,
+      "pct": 0.7824732385365074,
+      "change": 97.95000000000073,
       "previous_close": 12518.0,
-      "quote_time": "2026-12-29 05:14:59",
+      "quote_time": "2026-12-29 09:54:02",
       "stale": false
     },
     {
@@ -95,11 +96,11 @@
       "region": "中国离岸",
       "kind": "fx",
       "role": "scored",
-      "close": 6.6831,
-      "pct": 0.011971925833909047,
-      "change": 0.0007999999999999119,
+      "close": 6.6755,
+      "pct": -0.10176136958830462,
+      "change": -0.006799999999999251,
       "previous_close": 6.6823,
-      "quote_time": "2026-12-29 06:42:04",
+      "quote_time": "2026-12-29 09:53:54",
       "stale": false
     },
     {
@@ -108,11 +109,11 @@
       "region": "全球",
       "kind": "index",
       "role": "scored",
-      "close": 106.4056,
-      "pct": -0.02424096648168117,
-      "change": -0.02579999999998961,
+      "close": 106.3664,
+      "pct": -0.06107220237636657,
+      "change": -0.06499999999999773,
       "previous_close": 106.4314,
-      "quote_time": "2026-12-29 06:42:17",
+      "quote_time": "2026-12-29 09:53:54",
       "stale": false
     },
     {
@@ -121,11 +122,11 @@
       "region": "全球商品",
       "kind": "future",
       "role": "context",
-      "close": 3605.71,
-      "pct": -1.124029944881666,
-      "change": -40.98999999999978,
-      "previous_close": 3646.7,
-      "quote_time": "2026-12-29 05:59:57",
+      "close": 3613.326,
+      "pct": 0.2838111626099815,
+      "change": 10.226000000000113,
+      "previous_close": 3603.1,
+      "quote_time": "2026-12-29 09:54:02",
       "stale": false
     },
     {
@@ -134,47 +135,49 @@
       "region": "全球商品",
       "kind": "future",
       "role": "context",
-      "close": 80.058,
-      "pct": -1.0774743605585058,
-      "change": -0.8719999999999999,
-      "previous_close": 80.93,
-      "quote_time": "2026-12-29 05:59:59",
+      "close": 80.581,
+      "pct": 0.8649392915258458,
+      "change": 0.6910000000000025,
+      "previous_close": 79.89,
+      "quote_time": "2026-12-29 09:54:00",
       "stale": false
     }
   ],
   "macro": {
     "vix": {
-      "date": "2026-09-17",
+      "date": "2026-12-29",
       "value": 15.44,
-      "stale": true
+      "source": "新浪",
+      "stale": false
     },
     "us10y": {
-      "date": "2026-09-17",
-      "value": 4.94,
-      "stale": true
+      "date": "2026-12-28",
+      "value": 5.03,
+      "source": "新浪",
+      "stale": false
     }
   },
   "health": {
     "markets": {
-      "status": "partial"
+      "status": "fresh"
     },
     "cross_assets": {
       "status": "fresh"
     },
     "vix": {
-      "status": "stale"
+      "status": "fresh"
     },
     "us10y": {
-      "status": "stale"
+      "status": "fresh"
     },
     "news": {
       "status": "fresh"
     }
   },
   "sources": {
-    "markets": "腾讯全球行情公开接口 + FRED（日经225）",
+    "markets": "腾讯全球行情公开接口 + 新浪财经（日经225，备用 FRED）",
     "cross_assets": "新浪财经公开行情（A50、汇率、美元、黄金、原油）",
-    "macro": "Federal Reserve Economic Data (FRED)",
+    "macro": "新浪财经；备用 CBOE（VIX）、美国财政部（美债10Y）、FRED",
     "news": "Google News RSS（仅标题、来源和链接）"
   }
 }

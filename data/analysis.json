@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29 06:42",
-  "score": -17,
+  "generated_at": "2026-12-29 09:54",
+  "score": -15,
   "stance": "谨慎防守",
   "color": "#3b9b68",
-  "confidence": "中",
+  "confidence": "高",
   "summary": "外部或内部风险信号偏多，短期更适合提高验证门槛。",
   "signals": [
     {
@@ -27,20 +27,20 @@
     },
     {
       "label": "外围股市",
-      "value": "6 个市场均值 -0.19%",
-      "contribution": -1.3,
+      "value": "6 个市场均值 +0.07%",
+      "contribution": 0.5,
       "note": "衡量隔夜风险偏好共振"
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 +0.51%",
-      "contribution": 3.1,
+      "value": "富时 A50 +0.78%",
+      "contribution": 4.7,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6831 (+0.01%) / DXY 106.41 (-0.02%)",
-      "contribution": -0.0,
+      "value": "USD/CNH 6.6755 (-0.10%) / DXY 106.37 (-0.06%)",
+      "contribution": 1.5,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -51,8 +51,8 @@
     },
     {
       "label": "利率压力",
-      "value": "美债 10Y 4.94%",
-      "contribution": -5,
+      "value": "美债 10Y 5.03%",
+      "contribution": -8,
       "note": "长端利率偏高时压制高估值资产"
     },
     {
@@ -96,18 +96,6 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUJhNi14cGVtT0NFaFkwaW1MTGtHYTdxUTVOTDRkeGppdjM0YU5zLTdXbDNrWVNnajVHdzU2QXhqY0o2WVdVVzZqU1BfQVQ0a09GeGludTBYWnhfRnVSRGY2Y2Q0WGcyZ1F3YmVqWG44UWFQQlFoWElwaHhHN3E2eVZJdmNxUHJaY2VfYUNkQldIcDlyWTFPbGdEWjI5S1dXMVpB?oc=5"
     },
     {
-      "title": "美股年度收官战打响！标普500冲刺连续四年两位数涨幅 美联储12月纪要及1830亿美元美债拍卖重磅来袭",
-      "source": "证券之星",
-      "published": "Mon, 28 Dec 2026 00:00:45 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93cTh1dmdJVUxhMXBQd2ZGS0IyYTdOQWJmXzFWOHRleFFyZExPLVQtZUxYU09VSVFWMFAwSE1XWE5pLXdaUFhsRXBJVHlYN2JlNUlWMjRjTDh5LV8xcHpUOA?oc=5"
-    },
-    {
-      "title": "特朗普：美联储是美国的头号敌人 美议员：别卷入又一场战争！(行情)-更新中",
-      "source": "中财网",
-      "published": "Mon, 28 Dec 2026 01:24:52 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pNy1QZnpSQ3AzZE83TVpXZW1xUXdOaDR5Mnp6c3J4NHhoTkpSZHh0azN0Z0FwMGZHMng1Z2pzb2F1OUpkcGozQ1lyanhxRC1aOFM5el93?oc=5"
-    },
-    {
       "title": "2027年十大黑天鹅：市场都在防加息，真正的雷却藏在这10处",
       "source": "富途牛牛",
       "published": "Mon, 28 Dec 2026 06:24:01 GMT",
@@ -118,32 +106,38 @@
       "source": "EBC Financial Group",
       "published": "Mon, 28 Dec 2026 02:05:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPX1hTMnlXR0xndFhCcWoyU0RpUl9QWlBRYTRqLTFRSmdqaFdOWHZiZEFjZzBzQ19oa0YtUmFONnlVZzZTQkFYVFpMN01OVDluczFfOHk3bHI?oc=5"
+    },
+    {
+      "title": "下周前瞻：美联储会议纪要与原油供应风险主导年末交易走势",
+      "source": "VT Markets",
+      "published": "Mon, 28 Dec 2026 08:16:43 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT3pTcC1zNFN4UjRhbFlmTUtDYi1mLTlNRlFoVUZOMWQ3YkpxSDhVRFJNVEVPOUtiNFZyMGZtTWZtR08xTVZWVWFON1poWXR1bmw2SlFhck1BMXBUb0h2clY1cjBYc1A1OGdTV1dyOTkwd0RZV3ZKbUtGcklDYUd1emptSUNTM195Y1JCTW5MalJBVTBtcktlbTZkcXlCTEdRbmV6WXJ1QWk?oc=5"
     }
   ],
   "events": [
     {
       "key": "central_bank",
       "label": "央行与利率",
-      "headline_count": 6,
+      "headline_count": 5,
       "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
       "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
       "watch": [
         {
           "code": "US10Y",
           "label": "美债10Y",
-          "value": "4.94%",
-          "state": "stale"
+          "value": "5.03%",
+          "state": "fresh"
         },
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.41 / -0.02%",
+          "value": "106.37 / -0.06%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6831 / +0.01%",
+          "value": "6.6755 / -0.10%",
           "state": "fresh"
         }
       ],
@@ -162,28 +156,63 @@
       ]
     },
     {
+      "key": "commodities",
+      "label": "商品与成本",
+      "headline_count": 1,
+      "macro_path": "商品价格 → 输入成本与通胀预期 → 企业利润分配",
+      "a_share_lens": "能源、化工、有色、航空运输与中下游成本敏感行业",
+      "watch": [
+        {
+          "code": "WTI",
+          "label": "原油",
+          "value": "80.58 / +0.86%",
+          "state": "fresh"
+        },
+        {
+          "code": "GOLD",
+          "label": "黄金",
+          "value": "3,613.33 / +0.28%",
+          "state": "fresh"
+        },
+        {
+          "code": "US10Y",
+          "label": "美债10Y",
+          "value": "5.03%",
+          "state": "fresh"
+        }
+      ],
+      "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
+      "headlines": [
+        {
+          "title": "下周前瞻：美联储会议纪要与原油供应风险主导年末交易走势",
+          "source": "VT Markets",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT3pTcC1zNFN4UjRhbFlmTUtDYi1mLTlNRlFoVUZOMWQ3YkpxSDhVRFJNVEVPOUtiNFZyMGZtTWZtR08xTVZWVWFON1poWXR1bmw2SlFhck1BMXBUb0h2clY1cjBYc1A1OGdTV1dyOTkwd0RZV3ZKbUtGcklDYUd1emptSUNTM195Y1JCTW5MalJBVTBtcktlbTZkcXlCTEdRbmV6WXJ1QWk?oc=5"
+        }
+      ]
+    },
+    {
       "key": "currency",
       "label": "美元与人民币",
-      "headline_count": 2,
+      "headline_count": 1,
       "macro_path": "美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好",
       "a_share_lens": "外资敏感权重、航空造纸、出口链与离岸中国资产",
       "watch": [
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.41 / -0.02%",
+          "value": "106.37 / -0.06%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6831 / +0.01%",
+          "value": "6.6755 / -0.10%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,582.18 / +0.51%",
+          "value": "12,615.95 / +0.78%",
           "state": "fresh"
         }
       ],
@@ -193,46 +222,6 @@
           "title": "波场TRON行业周报：圣诞行情暂缓市场跌势，量子威胁下降BTC冲击5万美元大关",
           "source": "PANews",
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95Vkx4MWdpVkxoWFk3QnRwdXJrMEI2dVh1LVhvNllOelZmRVpZQTBwanJnU2x3SDRsSVF6Uko1WjdlTFd5UEk5TEpQMDA1b0VDSXlCT0R3U1Q2RjBMRXFTTFVPLV9yTm1sYWZRQy1Id040TEhsaVpxcWNILTg2cDg?oc=5"
-        },
-        {
-          "title": "美股年度收官战打响！标普500冲刺连续四年两位数涨幅 美联储12月纪要及1830亿美元美债拍卖重磅来袭",
-          "source": "证券之星",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93cTh1dmdJVUxhMXBQd2ZGS0IyYTdOQWJmXzFWOHRleFFyZExPLVQtZUxYU09VSVFWMFAwSE1XWE5pLXdaUFhsRXBJVHlYN2JlNUlWMjRjTDh5LV8xcHpUOA?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "geopolitics",
-      "label": "地缘与贸易",
-      "headline_count": 1,
-      "macro_path": "地缘风险 → 油金与波动率 → 通胀预期和风险偏好",
-      "a_share_lens": "黄金、能源、军工、航运与出口链风险敞口",
-      "watch": [
-        {
-          "code": "VIX",
-          "label": "VIX",
-          "value": "15.44",
-          "state": "stale"
-        },
-        {
-          "code": "GOLD",
-          "label": "黄金",
-          "value": "3,605.71 / -1.12%",
-          "state": "fresh"
-        },
-        {
-          "code": "WTI",
-          "label": "原油",
-          "value": "80.06 / -1.08%",
-          "state": "fresh"
-        }
-      ],
-      "invalidation": "失效条件：若 VIX、黄金和原油没有共振，事件尚未形成可交易的跨资产冲击。",
-      "headlines": [
-        {
-          "title": "特朗普：美联储是美国的头号敌人 美议员：别卷入又一场战争！(行情)-更新中",
-          "source": "中财网",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pNy1QZnpSQ3AzZE83TVpXZW1xUXdOaDR5Mnp6c3J4NHhoTkpSZHh0azN0Z0FwMGZHMng1Z2pzb2F1OUpkcGozQ1lyanhxRC1aOFM5el93?oc=5"
         }
       ]
     }
