@@ -4,8 +4,9 @@
 
 **A Git-native market weather station for China A-shares.**
 
-Five daily checkpoints connect mainland breadth and sentiment with US, Japan,
-Hong Kong, volatility, rates, and the news cycle — with no runtime dependencies.
+A daily record of mainland breadth and sentiment next to US, Japan, Hong Kong,
+volatility, rates, and the news cycle — late jobs never overwrite a close, gaps
+repair themselves, and there are no runtime dependencies.
 
 <a href="https://github.com/ychenfen/a-share-daily/actions/workflows/daily.yml"><img alt="A-share market pulse" src="https://github.com/ychenfen/a-share-daily/actions/workflows/daily.yml/badge.svg"></a>
 <a href="https://ychenfen.github.io/a-share-daily/"><img alt="Live dashboard" src="https://img.shields.io/badge/live-dashboard-ff5148"></a>
@@ -32,11 +33,13 @@ Hong Kong, volatility, rates, and the news cycle — with no runtime dependencie
 
 | Capability | What it gives you |
 | --- | --- |
-| Five market checkpoints | Overnight context plus open, midday, close, and evening verification instead of one end-of-day row |
+| Late-proof recording | GitHub's free scheduler ran a median of 5–9 hours late in December 2026. What gets written is decided by the timestamp inside the quote, never by which timer fired |
+| Self-repair | [`data/coverage.csv`](data/coverage.csv) logs when each item was completely captured for each session; every run fills the gaps of the last 14 sessions |
+| Two-source checks | Daily rows are checked against official index closes, limit-up lists against a second provider; mistakes are published in [the correction log](docs/CORRECTIONS.md) |
 | Cross-market context | A-shares alongside the S&P 500, Nasdaq, Dow, Hang Seng, Nikkei 225, Europe, A50 futures, USD/CNH, DXY, gold, oil, VIX, and US 10Y |
 | Explainable risk score | Every point is attributed to momentum, breadth, sentiment, global markets, volatility, rates, or low-weight news tone |
 | Falsifiable event chains | Deduplicated headlines map to macro variables, A-share styles and sectors, live confirmations, and explicit invalidation conditions |
-| Forward-only scorecard | Signals are recorded before outcomes and settled over 1, 3, and 5 sessions; no invented historical hit rate |
+| Forward-only scorecard | One signal per session, the last one recorded before the open, settled over 1, 3, and 5 sessions; no invented historical hit rate. So far the score has shown **no predictive value**: it describes the present |
 | Visible source health | Fresh, partial, stale, and missing upstream data remain visible rather than being silently presented as current |
 | Git-native data lake | Every changed observation has a diff, timestamp, and rollback path; CSV and JSON stay easy to reuse |
 | Zero runtime dependencies | Python standard library plus GitHub Actions; no database, paid API, or server required |
@@ -55,7 +58,7 @@ convention, **red means up and green means down**.
 
 ```mermaid
 flowchart LR
-    S[Public market endpoints] --> P[Snapshot and global context]
+    S[Public market endpoints] --> P[Snapshot, self-repair, global context]
     N[Google News RSS titles] --> P
     P --> R[Explainable risk rules]
     R --> F[Forward signal ledger]
@@ -77,7 +80,9 @@ WTI stay visible as context and never contribute points directly.
 
 ```text
 data/YYYY.csv           # Daily closes, breadth, and close sentiment
-data/pulses/YYYY-MM.csv # Intraday market checkpoints
+data/pulses/YYYY-MM.csv # Market checkpoints; `source` separates live values from closes
+data/coverage.csv       # What was fully captured for each session, and when
+data/archive/           # Limit-up/down lists, dragon-tiger board, next-day outcomes, 5-minute bars
 data/sectors.csv        # Top and bottom industry groups
 data/global.json        # Global indices, cross assets, VIX, US 10Y, and source health
 data/analysis.json      # Explainable risk score, event chains, and research observations
@@ -87,9 +92,13 @@ data/latest.json        # Stable machine-readable aggregate
 data/status.json        # Latest job and market-state health
 ```
 
-Backfilled history contains index and turnover fields only where the upstream
-historical endpoint provides them. Breadth, limit-up/down, streak, and sector
-snapshots accumulate prospectively instead of being fabricated.
+Full-market one-minute bars, exchange anomaly events, and tick data for the most
+active names are published as monthly [Releases](https://github.com/ychenfen/a-share-daily/releases)
+(`fenshi-YYYY-MM`), so they do not bloat the Git history.
+
+Backfilled history contains index and turnover fields; limit-up/down and streak
+counts reach back to January 2026. Breadth and sector rankings only exist at the
+moment they are published, so a missed day stays blank instead of being fabricated.
 
 ## Run locally
 
@@ -97,6 +106,7 @@ Python 3.11 or newer is enough:
 
 ```bash
 python3 scripts/snapshot.py
+python3 scripts/repair.py
 python3 scripts/global_context.py
 python3 scripts/scorecard.py
 python3 scripts/share_card.py
@@ -122,15 +132,19 @@ Open `http://127.0.0.1:8000`.
 4. Adjust the scoring rules in `scripts/global_context.py` if you want a
    different research lens.
 
-The default workflow runs at 06:15, 10:05, 11:35, 15:10, and 20:20 Beijing
-time. It commits only when tracked market or health data actually changes.
+The default workflow is scheduled for 06:15, 10:05, 11:35, 15:10, 20:20, 23:20, and
+01:30 Beijing time. Expect real start times hours later; the recorder is built for
+that. It commits only when tracked market or health data actually changes.
 
 ## Trust boundaries
 
 - Upstream failures preserve the last good observation and downgrade freshness.
 - The scorecard starts when the feature starts; it does not backfill missing
   global or news context to manufacture performance.
-- Stable accuracy claims stay locked until at least 20 directional samples mature.
+- Stable accuracy claims stay locked until at least 20 directional samples mature;
+  after that the verdict is stated in plain words, including when it is "no better
+  than a coin flip".
+- Quotes older than five days are shown but no longer scored.
 - External headlines are stored as escaped title, source, and original link only.
 - All outputs are general market research, never personalized allocation or
   buy/sell instructions.

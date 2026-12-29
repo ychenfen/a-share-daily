@@ -8,7 +8,8 @@
 
 ## `data/YYYY.csv`
 
-每个交易日一行，日期升序。同一天重复运行会覆盖旧行。
+每个交易日一行，日期升序。只有行情自带的时间停在这一天 15:00 以后，才会写这一行；
+盘中的数绝不写进来。同一天再次运行是复核：新取到的盖旧的，这次没取到的保留原值。
 
 | 字段 | 类型 | 说明 |
 | --- | --- | --- |
@@ -20,8 +21,11 @@
 | `limit_up/limit_down` | integer | 涨停/跌停家数 |
 | `broken` | integer | 炸板家数 |
 | `broken_rate` | number | `炸板 / (涨停 + 炸板) × 100` |
-| `max_streak` | integer | 当日最高连板高度 |
-| `streak_2plus` | integer | 2 板及以上股票数 |
+| `max_streak` | integer | 当日最高连续涨停板数（东财 `lbc`，不是“几天几板”里的天数） |
+| `streak_2plus` | integer | 连续涨停 2 板及以上的股票数 |
+
+涨停、炸板、跌停三个家数都来自东财股池，不含 ST。涨跌平家数只有“此刻”的值，
+过后没有接口能查，错过了就空着。已经改过的错误见 [更正记录](CORRECTIONS.md)。
 
 ## `data/pulses/YYYY-MM.csv`
 
@@ -30,10 +34,50 @@
 | 字段 | 说明 |
 | --- | --- |
 | `captured_at` | 北京时间 `YYYY-MM-DD HH:MM` |
-| `slot` | `overnight`、`open`、`midday`、`close` 或 `night` |
+| `slot` | `overnight`、`open`、`midday`、`close` 或 `night`，由真实时刻决定，不看是哪个定时器 |
 
-开盘与午间时段只抓取指数、成交额和涨跌家数；涨跌停池和行业排行只在收盘与
-夜间校验时请求，以降低公开接口压力。
+日线字段之后还有一列 `source`：
+
+| `source` | 含义 |
+| --- | --- |
+| `live` | 盘中当场取的：指数、成交额、涨跌家数；涨跌停和连板留空 |
+| `final` | 收盘以后取的，数值就是当天收盘值；每个交易日每个时段只留最近一条 |
+| `minute` | 收盘后从分钟线里读的 10:05 和 11:30 两个时刻，只有指数和成交额 |
+
+研究盘中演化时用 `live` 和 `minute`；`final` 不是盘中观察。
+
+## `data/coverage.csv`
+
+对账表，每个交易日一行。`daily_at`、`pools_at`、`prev_zt_at`、`lhb_at`、`seats_at`、
+`m5_at` 是这一项取全的北京时间（日线与情绪、涨停炸板跌停强势池、昨日涨停今日表现、
+龙虎榜、龙虎榜席位、连板股 5 分钟线），空着就是缺或只取到一部分，`scripts/repair.py`
+下一次运行会补。`minute_symbols`、`minute_em`、`minute_qq` 是全市场 1 分钟线录到的标的数
+和各来源的只数，`changes_rows`、`ticks_symbols` 是盘口异动条数和逐笔标的数，
+`note` 写补不回来的原因。
+
+## `data/archive/`
+
+| 路径 | 内容 |
+| --- | --- |
+| `pools/YYYY-MM-DD_{zt,zb,dt,qs}.csv` | 涨停、炸板、跌停、强势股名单 |
+| `prev_zt/YYYY-MM-DD.csv` | 上一交易日的涨停股，这一天的开高低收 |
+| `daily_regime.csv` | 由上面两样算出的晋级率、断板、大面等 |
+| `lhb/`、`lhb_seats/` | 龙虎榜上榜股票、营业部席位 |
+| `intraday_5m/` | 连板股和两只指数的 5 分钟线；`source` 是 `em`（东财）或 `sina`（新浪，备用） |
+| `auction/` | **名不副实**：不是竞价数据，已停写，见该目录的说明 |
+
+## Releases `fenshi-YYYY-MM`
+
+每个交易日一组文件，不占 Git 历史：
+
+| 文件 | 内容 |
+| --- | --- |
+| `fenshi_all_日期.csv.gz` | 沪深约 5,200 只股票和 6 只指数的 1 分钟线；东财来源的含 9:15—9:25 虚拟撮合价 |
+| `changes_all_日期.csv.gz` | 全市场盘口异动，精确到秒（封板、开板、大单、火箭发射等 22 种） |
+| `ticks_core_日期.csv.gz` | 当天最活跃约 100—150 只的逐笔，含竞价 |
+| `*.manifest.json` | 条数、来源、缺了哪些、校验和 |
+
+清单里的 `qq_fallback_codes` 是改用腾讯分时的股票：没有竞价，每分钟的开高低都等于收。
 
 ## `data/sectors.csv`
 
@@ -48,12 +92,14 @@
 ## `data/global.json`
 
 最近的跨市场快照：标普 500、纳斯达克、道琼斯、日经 225、恒生指数和欧洲
-股票 ETF 代理，以及 FRED 的 VIX 与美国 10 年期国债收益率。`cross_assets`
+股票 ETF 代理，以及 VIX 与美国 10 年期国债收益率（新浪；备用 CBOE、美国财政部、FRED，
+`source` 写明用了哪个，`date` 是报价日期）。`cross_assets`
 另外记录富时中国 A50 期货、美元兑离岸人民币、美元指数、COMEX 黄金和 WTI
 原油；前三者是有上限的评分证据，黄金与原油只作背景，不直接加减分。每个市场记录
 `close`、`pct`、`previous_close` 和源端报价时间；代理品种会在 `kind` 和
 `region` 中明确标注。`health` 记录各数据源是 `fresh`、`partial`、`stale`
 还是 `missing`；上游临时失败时保留最近有效值，并通过 `stale` 显式标记。
+报价日期超过 5 天的一律算陈旧；陈旧的数只展示，不参与评分。
 
 ## `data/analysis.json`
 
@@ -75,17 +121,19 @@
 
 ## `data/scorecard.json`
 
-信号的前向验证成绩单。开盘和午间信号以当日收盘为第一观察点，收盘和夜间信号
-以下一交易日为第一观察点；同时结算 3 日、5 日复合收益。方向性样本未达到 20 条
-时状态为 `collecting`，避免用极小样本宣传命中率。
+信号的前向验证成绩单。每个交易日只取一条：上一交易日收盘后、当天 9:15 以前最后记下的
+那条，和当天上证涨跌对答案（`for_date`）；盘中和收盘后才记下的不算预测。同时结算 3 日、
+5 日复合收益。方向性样本未达到 20 条时状态为 `collecting`；`verdict` 用一句话说明
+这个分数到底有没有预测力。
 
 ## `data/status.json`
 
-每次 Action 都会刷新。`market_state` 可能为：
+每次 Action 都会刷新。`planned_at` 和 `delay_minutes` 是计划时刻和迟到分钟数，
+`market_data_time` 是行情自带的时间。`market_state` 可能为：
 
 - `live`：盘中 pulse 已更新；
 - `closed`：正式日线已更新；
-- `non_trading`：休市或目标日尚无行情；
+- `non_trading`：休市、开盘前行情刚清零，或行情时间不对，本次什么都没写；
 - `unavailable`：数据源暂不可用，仓库保留上一份有效行情；
 - `checking`：任务仍在检查中。
 
