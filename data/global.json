@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29 19:31",
+  "generated_at": "2026-12-29 23:45",
   "markets": [
     {
       "code": "SPX",
       "name": "标普 500",
       "region": "美国",
       "kind": "index",
-      "close": 7418.97,
-      "pct": -0.16,
-      "change": -11.96,
-      "previous_close": 7430.93,
-      "quote_time": "2026-12-28 16:36:52",
+      "close": 7403.74,
+      "pct": -0.21,
+      "change": -15.23,
+      "previous_close": 7418.97,
+      "quote_time": "2026-12-29 10:45:20",
       "stale": false
     },
     {
@@ -19,11 +19,11 @@
       "name": "纳斯达克",
       "region": "美国",
       "kind": "index",
-      "close": 25090.63,
-      "pct": -0.38,
-      "change": -96.52,
-      "previous_close": 25187.15,
-      "quote_time": "2026-12-28 17:15:59",
+      "close": 25077.63,
+      "pct": -0.05,
+      "change": -13.0,
+      "previous_close": 25090.63,
+      "quote_time": "2026-12-29 10:45:20",
       "stale": false
     },
     {
@@ -31,11 +31,11 @@
       "name": "道琼斯",
       "region": "美国",
       "kind": "index",
-      "close": 50481.92,
-      "pct": -0.11,
-      "change": -57.23,
-      "previous_close": 50539.15,
-      "quote_time": "2026-12-28 16:36:55",
+      "close": 50433.46,
+      "pct": -0.1,
+      "change": -48.46,
+      "previous_close": 50481.92,
+      "quote_time": "2026-12-29 10:45:20",
       "stale": false
     },
     {
@@ -55,11 +55,11 @@
       "name": "欧洲股票 ETF",
       "region": "欧洲（美股代理）",
       "kind": "ETF proxy",
-      "close": 85.22,
-      "pct": -0.46,
-      "change": -0.39,
-      "previous_close": 85.61,
-      "quote_time": "2026-12-28 16:00:01",
+      "close": 84.97,
+      "pct": -0.3,
+      "change": -0.25,
+      "previous_close": 85.22,
+      "quote_time": "2026-12-29 10:45:19",
       "stale": false
     },
     {
@@ -83,11 +83,11 @@
       "region": "中国离岸",
       "kind": "future",
       "role": "scored",
-      "close": 12609.6,
-      "pct": -0.08240887480189807,
-      "change": -10.399999999999636,
+      "close": 12619.1,
+      "pct": -0.00713153724246629,
+      "change": -0.8999999999996362,
       "previous_close": 12620.0,
-      "quote_time": "2026-12-29 19:31:25",
+      "quote_time": "2026-12-29 23:45:29",
       "stale": false
     },
     {
@@ -96,11 +96,11 @@
       "region": "中国离岸",
       "kind": "fx",
       "role": "scored",
-      "close": 6.674,
-      "pct": -0.12420873052690906,
-      "change": -0.008299999999999308,
+      "close": 6.6723,
+      "pct": -0.14964907292398522,
+      "change": -0.009999999999999787,
       "previous_close": 6.6823,
-      "quote_time": "2026-12-29 19:31:18",
+      "quote_time": "2026-12-29 23:45:23",
       "stale": false
     },
     {
@@ -109,11 +109,11 @@
       "region": "全球",
       "kind": "index",
       "role": "scored",
-      "close": 106.3238,
-      "pct": -0.10109798424148275,
-      "change": -0.10759999999999081,
+      "close": 106.4256,
+      "pct": -0.005449519596656405,
+      "change": -0.005799999999993588,
       "previous_close": 106.4314,
-      "quote_time": "2026-12-29 19:31:17",
+      "quote_time": "2026-12-29 23:45:20",
       "stale": false
     },
     {
@@ -122,11 +122,11 @@
       "region": "全球商品",
       "kind": "future",
       "role": "context",
-      "close": 3602.55,
-      "pct": -0.015264633232481284,
-      "change": -0.5499999999997272,
+      "close": 3575.871,
+      "pct": -0.7557103605228765,
+      "change": -27.228999999999814,
       "previous_close": 3603.1,
-      "quote_time": "2026-12-29 19:31:26",
+      "quote_time": "2026-12-29 23:45:29",
       "stale": false
     },
     {
@@ -135,18 +135,18 @@
       "region": "全球商品",
       "kind": "future",
       "role": "context",
-      "close": 80.101,
-      "pct": 0.2641131555889409,
-      "change": 0.21099999999999852,
+      "close": 80.128,
+      "pct": 0.29790962573539304,
+      "change": 0.23799999999999955,
       "previous_close": 79.89,
-      "quote_time": "2026-12-29 19:31:24",
+      "quote_time": "2026-12-29 23:45:30",
       "stale": false
     }
   ],
   "macro": {
     "vix": {
       "date": "2026-12-29",
-      "value": 15.97,
+      "value": 15.57,
       "source": "新浪",
       "stale": false
     },

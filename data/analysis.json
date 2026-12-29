@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29 19:31",
-  "score": 7,
+  "generated_at": "2026-12-29 23:45",
+  "score": 8,
   "stance": "谨慎偏多",
   "color": "#e05a47",
   "confidence": "高",
@@ -27,25 +27,25 @@
     },
     {
       "label": "外围股市",
-      "value": "6 个市场均值 +0.12%",
-      "contribution": 0.9,
+      "value": "6 个市场均值 +0.20%",
+      "contribution": 1.4,
       "note": "衡量隔夜风险偏好共振"
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 -0.08%",
-      "contribution": -0.5,
+      "value": "富时 A50 -0.01%",
+      "contribution": -0.0,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6740 (-0.12%) / DXY 106.32 (-0.10%)",
-      "contribution": 2.0,
+      "value": "USD/CNH 6.6723 (-0.15%) / DXY 106.43 (-0.01%)",
+      "contribution": 1.8,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
       "label": "波动压力",
-      "value": "VIX 15.97",
+      "value": "VIX 15.57",
       "contribution": 0,
       "note": "VIX 越高，全球避险需求通常越强"
     },
@@ -74,20 +74,14 @@
     {
       "title": "反常的2026年！黄金避险光环褪色，走势越来越像股票-市场参考",
       "source": "金十数据",
-      "published": "Tue, 29 Dec 2026 05:37:52 GMT",
+      "published": "Tue, 29 Dec 2026 06:08:44 GMT",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYMS1RaUF4MGd0b2htX3lEWHhUWGJpcVZUemJfZmQteWlIN1ZoLUtRWGpPRGZST0tCZFlPWGNHVXZ5UjM3ajZucXJSTDZJenM?oc=5"
-    },
-    {
-      "title": "美股前瞻| 三大股指期货齐跌美军打击古巴引发避险OpenAI被曝营收增速已放缓_全球市场_财经",
-      "source": "证券之星",
-      "published": "Mon, 28 Dec 2026 12:02:05 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jcHJCUmVmb3c5SzNjUTNSbGtaRHl4bFc5TDBHUmFxa1hKdkdqcV82cnBLR2ZkVk45bHNmSThyTml3V2R3Q0lZZWJzckFQa0lvM1VNeFdHYnVkdU1mNE5Oeg?oc=5"
     },
     {
       "title": "波场TRON行业周报：圣诞行情暂缓市场跌势，量子威胁下降BTC冲击5万美元大关",
       "source": "PANews",
-      "published": "Tue, 29 Dec 2026 01:59:22 GMT",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vSDFqZGlhZ3NNN0VRcG1DME42RWM2ajFUWUNfbkxSMzM5LTNDbEtLYkVrZERjZjJkQzIycVQtX1R5REdsdnNNdFlnNVVVd19tQkhVcGwtQXp1WE1OSWQ0RlVpOEJZcEFyWjNSdHZoOVFlclVoVUMxTzVFdFA4RFE?oc=5"
+      "published": "Mon, 28 Dec 2026 16:17:54 GMT",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95Vkx4MWdpVkxoWFk3QnRwdXJrMEI2dVh1LVhvNllOelZmRVpZQTBwanJnU2x3SDRsSVF6Uko1WjdlTFd5UEk5TEpQMDA1b0VDSXlCT0R3U1Q2RjBMRXFTTFVPLV9yTm1sYWZRQy1Id040TEhsaVpxcWNILTg2cDg?oc=5"
     }
   ],
   "events": [
@@ -101,13 +95,13 @@
         {
           "code": "WTI",
           "label": "原油",
-          "value": "80.10 / +0.26%",
+          "value": "80.13 / +0.30%",
           "state": "fresh"
         },
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,602.55 / -0.02%",
+          "value": "3,575.87 / -0.76%",
           "state": "fresh"
         },
         {
@@ -136,19 +130,19 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.32 / -0.10%",
+          "value": "106.43 / -0.01%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6740 / -0.12%",
+          "value": "6.6723 / -0.15%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,609.60 / -0.08%",
+          "value": "12,619.10 / -0.01%",
           "state": "fresh"
         }
       ],
@@ -157,7 +151,7 @@
         {
           "title": "波场TRON行业周报：圣诞行情暂缓市场跌势，量子威胁下降BTC冲击5万美元大关",
           "source": "PANews",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vSDFqZGlhZ3NNN0VRcG1DME42RWM2ajFUWUNfbkxSMzM5LTNDbEtLYkVrZERjZjJkQzIycVQtX1R5REdsdnNNdFlnNVVVd19tQkhVcGwtQXp1WE1OSWQ0RlVpOEJZcEFyWjNSdHZoOVFlclVoVUMxTzVFdFA4RFE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95Vkx4MWdpVkxoWFk3QnRwdXJrMEI2dVh1LVhvNllOelZmRVpZQTBwanJnU2x3SDRsSVF6Uko1WjdlTFd5UEk5TEpQMDA1b0VDSXlCT0R3U1Q2RjBMRXFTTFVPLV9yTm1sYWZRQy1Id040TEhsaVpxcWNILTg2cDg?oc=5"
         }
       ]
     }
