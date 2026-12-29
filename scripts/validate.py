@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Validate repository data before an automated commit is pushed."""
+"""Validate repository data before an automated commit is pushed.
+
+两类结果：文件坏了（表头、日期、JSON）算失败，不提交；数对不上（盘中值当成收盘、
+日表和名单不一致、名单有重复）只报警告，照样提交——拦下来会把当天别的数据一起丢掉，
+repair.py 下一次运行会去补。
+"""
 
 import csv
 import json
@@ -9,6 +14,10 @@ from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import coverage  # noqa: E402
+import record_archive  # noqa: E402
+import repair  # noqa: E402
+import snapshot  # noqa: E402
 from snapshot import (  # noqa: E402
     CSV_HEADER,
     DATA_DIR,
@@ -27,6 +36,64 @@ def valid_date(value):
         return True
     except (TypeError, ValueError):
         return False
+
+
+def pulse_warnings(daily):
+    """盘中观察和收盘值有没有混在一起。"""
+    out = []
+    pulse_dir = snapshot.DATA_DIR / "pulses"
+    for path in sorted(pulse_dir.glob("*.csv")) if pulse_dir.exists() else []:
+        with path.open(encoding="utf-8") as f:
+            rows = list(csv.DictReader(f))
+        for row in rows:
+            at, day, source = row["captured_at"], row["date"], row.get("source")
+            live = at[:10] == day and "09:25" <= at[11:] < "15:00"
+            if source not in ("live", "final", "minute"):
+                out.append(f"{path.name} {at}: source 是 {source!r}")
+            elif source != "final" and not live:
+                out.append(f"{path.name} {at}: 标成盘中，时刻却不在 {day} 盘中")
+            elif source == "final" and at < f"{day} 15:00":
+                out.append(f"{path.name} {at}: 标成收盘值，但还没到 {day} 15:00")
+            elif source == "final" and day in daily:
+                for _, name in snapshot.INDEXES:
+                    pulse, close = row.get(f"{name}_close"), daily[day].get(f"{name}_close")
+                    if pulse and close and abs(float(pulse) - float(close)) > repair.CLOSE_TOLERANCE:
+                        out.append(f"{path.name} {at}: {name} {pulse} 不是 {day} 的收盘 {close}")
+    return out
+
+
+def pool_warnings(daily):
+    """名单有没有重复，日表的家数和名单对不对得上。"""
+    out = []
+    for path in sorted((record_archive.ARCHIVE_DIR / "pools").glob("*.csv")):
+        with path.open(encoding="utf-8") as f:
+            codes = [row["code"] for row in csv.DictReader(f)]
+        if len(codes) != len(set(codes)):
+            out.append(f"{path.name}: {len(codes) - len(set(codes))} 行重复")
+    for day, row in daily.items():
+        wrong = [
+            f"{name} 日表 {row.get(name) or '空'} 名单 {value}"
+            for name, value in repair.pool_fields(day).items()
+            if str(row.get(name, "")) != str(value)
+        ]
+        if wrong:
+            out.append(f"{day}: {'，'.join(wrong)}")
+    return out
+
+
+def coverage_errors():
+    path = coverage.path()
+    if not path.exists():
+        return [f"缺少 {path}"]
+    with path.open(encoding="utf-8") as f:
+        reader = csv.DictReader(f)
+        dates = [row["date"] for row in reader]
+    out = []
+    if reader.fieldnames != coverage.COVERAGE_HEADER:
+        out.append(f"{path}: 表头与 COVERAGE_HEADER 不一致")
+    if dates != sorted(set(dates)) or not all(valid_date(date) for date in dates):
+        out.append(f"{path}: 日期必须合法、升序且唯一")
+    return out
 
 
 def main():
@@ -85,7 +152,13 @@ def main():
             if count != 5:
                 errors.append(f"{sector_path}: {key} 应有 5 行，实际 {count} 行")
 
+    checks += 1
+    errors.extend(coverage_errors())
+
     daily_rows = load_daily_rows()
+    daily = {row["date"]: row for row in daily_rows}
+    checks += 2
+    warnings = pulse_warnings(daily) + pool_warnings(daily)
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     checks += 1
     expected_count = f"共 {len(daily_rows)} 个交易日"
@@ -157,7 +230,6 @@ def main():
     regime_path = DATA_DIR / "archive" / "daily_regime.csv"
     if regime_path.exists():
         import gzip
-        import record_archive  # noqa: E402
         with regime_path.open(encoding="utf-8") as f:
             reader = csv.DictReader(f)
             rows = list(reader)
@@ -181,13 +253,17 @@ def main():
             except OSError as e:
                 errors.append(f"{latest_fs}: 压缩分时文件损坏（{e}）")
 
+    # ::warning:: 会显示在 GitHub 这次运行的页面最上面
+    for warning in warnings:
+        print(f"::warning title=数对不上::{warning}")
+
     if errors:
         print("数据质量检查失败：", file=sys.stderr)
         for error in errors:
             print(f"- {error}", file=sys.stderr)
         return 1
 
-    print(f"数据质量检查通过：{checks} 组检查，{len(daily_rows)} 个交易日")
+    print(f"数据质量检查通过：{checks} 组检查，{len(daily_rows)} 个交易日，{len(warnings)} 处对不上")
     return 0
 
 
