@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """A股收盘快照。
 
-每天收盘后抓当天行情，写入 data/<年>.csv 并刷新 README。
-只用标准库，不需要 pip install。
+每次运行先看上证指数行情自带的时间，再决定写什么：
+- 停在某个交易日 15:00 之后：写（或复核）那一天的日表，不管现在是几点；
+- 今天正在交易：只记一条盘中观察，绝不写日表；
+- 时间不对或接口没响应：什么都不写。
 
-判断交易日的方式：读上证指数行情里自带的时间戳，如果不是今天，
-说明今天没开盘（周末或节假日），直接跳过写数据。不用维护节假日表。
+这样定时任务迟到几个小时也不会写错，也不用维护节假日表。
+只用标准库，不需要 pip install。
 """
 
 import csv
@@ -20,6 +22,9 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import market_clock  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
@@ -57,7 +62,8 @@ SECTOR_CSV = "sectors.csv"
 SECTOR_HEADER = ["date", "rank_type", "rank", "name", "pct", "net_inflow_yi", "leader"]
 SECTOR_TOP_N = 5
 DAILY_FILE_GLOB = "[0-9][0-9][0-9][0-9].csv"
-PULSE_HEADER = ["captured_at", "slot"] + CSV_HEADER
+# source：live 盘中当场取到；final 收盘后取到的收盘值；minute 收盘后用全市场分钟线算出的那一刻
+PULSE_HEADER = ["captured_at", "slot"] + CSV_HEADER + ["source"]
 
 SLOT_LABELS = {
     "overnight": "外围收盘",
@@ -66,14 +72,11 @@ SLOT_LABELS = {
     "close": "收盘快照",
     "night": "夜间校验",
 }
-CRON_SLOTS = {
-    "15 22 * * *": "overnight",  # 06:15 Asia/Shanghai
-    "5 2 * * *": "open",      # 10:05 Asia/Shanghai
-    "35 3 * * *": "midday",  # 11:35 Asia/Shanghai
-    "10 7 * * *": "close",   # 15:10 Asia/Shanghai
-    "20 12 * * *": "night",  # 20:20 Asia/Shanghai
-}
-FINAL_SLOTS = {"close", "night"}
+# 一行日表要这些列都有值，才算记全
+DAILY_REQUIRED = (
+    [f"{name}_close" for _, name in INDEXES]
+    + ["amount_yi", "up", "down", "limit_up", "limit_down", "broken", "max_streak"]
+)
 
 
 # 东财对请求密度很敏感：几秒内连打五六个就开始 RST，而每次隔一秒多就没事。
@@ -117,13 +120,13 @@ def fetch(url, decode="utf-8", timeout=20, headers=None):
         return out.decode(decode, errors="replace")
 
 
-def fetch_indexes():
-    """返回 (行情字典, 行情自带的日期 YYYY-MM-DD)。失败返回 (None, None)。"""
+def fetch_index_quotes():
+    """返回 (行情字典, 上证指数行情自带的时间)。失败返回 (None, None)。"""
     codes = ",".join(code for code, _ in INDEXES)
     # 腾讯这个接口是 GBK
     raw = fetch(f"https://qt.gtimg.cn/q={codes}", decode="gbk")
 
-    quotes, quote_date = {}, None
+    quotes, quote_dt = {}, None
     for line in raw.split(";"):
         line = line.strip()
         if not line.startswith("v_"):
@@ -142,11 +145,16 @@ def fetch_indexes():
         except (ValueError, IndexError):
             continue
         # [30] 形如 20260918161402
-        if quote_date is None and len(fields[30]) >= 8:
-            d = fields[30][:8]
-            quote_date = f"{d[:4]}-{d[4:6]}-{d[6:8]}"
+        if quote_dt is None:
+            quote_dt = market_clock.parse_quote_time(fields[30])
 
-    return (quotes, quote_date) if quotes else (None, None)
+    return (quotes, quote_dt) if quotes else (None, None)
+
+
+def fetch_indexes():
+    """只要日期的调用方用这个：返回 (行情字典, YYYY-MM-DD)。"""
+    quotes, quote_dt = fetch_index_quotes()
+    return quotes, quote_dt.strftime("%Y-%m-%d") if quote_dt else None
 
 
 # 东财按市场聚合的涨跌平家数，一次请求拿全，不用翻几十页个股列表
@@ -306,6 +314,32 @@ def fetch_pool(date_compact, kind, pagesize=1):
     return data.get("tc"), data.get("pool") or []
 
 
+def streak_ladder(streaks):
+    """{连板数: 家数}。连板数用 lbc；zttj.days 是“几天几板”里的天数，中间断过也算进去。
+
+    2026-12-28 以前这里误用了 zttj.days，最高连板普遍偏大（12-28 记成 12，实际是 3）。
+    """
+    ladder = {}
+    for value in streaks:
+        try:
+            streak = int(value)
+        except (TypeError, ValueError):
+            continue
+        if streak > 0:
+            ladder[streak] = ladder.get(streak, 0) + 1
+    return ladder
+
+
+def streak_fields(ladder):
+    if not ladder:
+        return {"max_streak": "", "streak_2plus": ""}
+    # 2 板及以上才算连板，1 板是首板
+    return {
+        "max_streak": max(ladder),
+        "streak_2plus": sum(n for d, n in ladder.items() if d >= 2),
+    }
+
+
 def fetch_sentiment(date_compact):
     """涨停/跌停/炸板数、炸板率、连板梯队。取不到的项留空。"""
     out = {}
@@ -316,17 +350,8 @@ def fetch_sentiment(date_compact):
         print("  涨停池取不到，涨停与连板字段留空", file=sys.stderr)
     out["limit_up"] = "" if limit_up is None else limit_up
 
-    ladder = {}
-    for stock in pool:
-        days = (stock.get("zttj") or {}).get("days")
-        if isinstance(days, int):
-            ladder[days] = ladder.get(days, 0) + 1
-    if ladder:
-        out["max_streak"] = max(ladder)
-        # 2 板及以上才算连板，1 板是首板
-        out["streak_2plus"] = sum(n for d, n in ladder.items() if d >= 2)
-    else:
-        out["max_streak"] = out["streak_2plus"] = ""
+    ladder = streak_ladder(stock.get("lbc") for stock in pool)
+    out.update(streak_fields(ladder))
     out["_ladder"] = ladder
 
     limit_down, _ = fetch_pool(date_compact, "dt")
@@ -369,6 +394,20 @@ def append_row(row):
     return path
 
 
+def merge_daily(old, new):
+    """复核时用新值盖旧值；这次没取到的项保留旧值，不用空的去盖。"""
+    merged = {name: (old or {}).get(name, "") for name in CSV_HEADER}
+    merged.update({
+        name: value for name, value in new.items()
+        if name in merged and value not in (None, "")
+    })
+    return merged
+
+
+def daily_complete(row):
+    return all(row.get(name) not in (None, "") for name in DAILY_REQUIRED)
+
+
 def daily_csv_paths():
     """只返回按年份命名的行情年表，排除 sectors.csv 等旁路数据。"""
     return sorted(DATA_DIR.glob(DAILY_FILE_GLOB))
@@ -384,27 +423,8 @@ def load_daily_rows():
     return rows
 
 
-def resolve_slot(raw, now):
-    """把 workflow 的 cron/手动输入归一为四个市场时段。"""
-    if raw in SLOT_LABELS:
-        return raw
-    if raw in CRON_SLOTS:
-        return CRON_SLOTS[raw]
-
-    minutes = now.hour * 60 + now.minute
-    if minutes < 8 * 60:
-        return "overnight"
-    if minutes < 11 * 60:
-        return "open"
-    if minutes < 14 * 60:
-        return "midday"
-    if minutes < 18 * 60:
-        return "close"
-    return "night"
-
-
-def append_pulse(row, captured_at, slot):
-    """保存盘中观察值；同一捕获时刻重复运行时覆盖，不制造重复行。"""
+def append_pulse(row, captured_at, slot, source="live"):
+    """保存一次观察。同一时刻重复运行会覆盖；收盘值每个交易日每个时段只留最近一条。"""
     pulse_dir = DATA_DIR / "pulses"
     pulse_dir.mkdir(parents=True, exist_ok=True)
     path = pulse_dir / f"{row['date'][:7]}.csv"
@@ -412,9 +432,16 @@ def append_pulse(row, captured_at, slot):
     rows = []
     if path.exists():
         with path.open(encoding="utf-8") as f:
-            rows = [r for r in csv.DictReader(f) if r["captured_at"] != captured_at]
+            rows = [
+                r for r in csv.DictReader(f)
+                if r["captured_at"] != captured_at
+                and not (
+                    source == "final" and r.get("source") == "final"
+                    and (r["date"], r["slot"]) == (row["date"], slot)
+                )
+            ]
 
-    rows.append({"captured_at": captured_at, "slot": slot, **row})
+    rows.append({"captured_at": captured_at, "slot": slot, **row, "source": source})
     rows.sort(key=lambda r: r["captured_at"])
     with path.open("w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=PULSE_HEADER)
@@ -474,6 +501,8 @@ def write_latest_json(generated_at):
         else None
     )
 
+    import coverage  # 放在这里导入，避免和 coverage.py 互相引用
+
     daily = None
     if latest:
         daily = {
@@ -509,6 +538,7 @@ def write_latest_json(generated_at):
         "scorecard": scorecard,
         "latest_daily": daily,
         "latest_pulse": latest_pulse(),
+        "coverage": coverage.summary(),
         "sectors": {
             "date": sector_date,
             "gainers": gainers,
@@ -568,7 +598,7 @@ def render_readme(updated_at):
         "",
         "**把 GitHub 提交图变成 A 股市场心电图。**",
         "",
-        "每天五次联动全球收盘、A 股盘中与新闻风险；零依赖、可审计、可直接 Fork。",
+        "每天记录全球收盘、A 股盘中与收盘、短线情绪明细；零依赖、可审计、可直接 Fork。",
         "",
         '<a href="https://github.com/ychenfen/a-share-daily/actions/workflows/daily.yml"><img alt="A-share market pulse" src="https://github.com/ychenfen/a-share-daily/actions/workflows/daily.yml/badge.svg"></a>',
         '<a href="https://ychenfen.github.io/a-share-daily/"><img alt="Live dashboard" src="https://img.shields.io/badge/live-dashboard-ff5148"></a>',
@@ -598,7 +628,10 @@ def render_readme(updated_at):
         "",
         "| 能力 | 你得到什么 |",
         "| --- | --- |",
-        "| 🫀 五段市场脉搏 | 外围收盘 + A 股开盘、午间、收盘、夜间校验，不只是日终一个点 |",
+        "| 🫀 盘中脉搏 | 10:05、11:30 和收盘三个时刻；定时器赶不上，收盘后从分钟线补准 |",
+        "| 🩹 缺了自己补 | 对账表记着每天每一项取全没有，下一次运行自动补最近 14 个交易日 |",
+        "| ⚖️ 两处来源互相核对 | 日表对官方日线，涨停名单对同花顺；记错过什么都写在[更正记录](docs/CORRECTIONS.md) |",
+        "| 🎞️ 全市场明细 | 5,200 多只股票的 1 分钟线、全市场盘口异动、核心股逐笔，每天一包 |",
         "| 🧠 情绪温度计 | 涨跌家数、涨停/跌停、炸板率、最高连板和行业强弱 |",
         "| 🟩 GitHub 风格日历 | 用红绿贡献格复刻近一年市场节奏，适合截图分享 |",
         "| 🖥️ 在线研究大屏 | GitHub Pages 自动部署，手机和桌面都能直接查看 |",
@@ -671,25 +704,31 @@ def render_readme(updated_at):
     ]
     lines += render_sentiment_section(recent)
     lines += render_sector_section()
+    lines += render_coverage_section()
     lines += [
-        "## 自动更新节奏",
+        "## 怎么保证不记错、不漏记",
         "",
-        "| 北京时间 | 记录内容 | 正式日线 |",
-        "| --- | --- | --- |",
-        "| 06:15 | 外围收盘：美股、日股、港股、VIX、美债与新闻 | 否 |",
-        "| 10:05 | 开盘脉搏：指数、成交额、涨跌家数 | 否 |",
-        "| 11:35 | 午间脉搏：上午收束状态 | 否 |",
-        "| 15:10 | 收盘快照：完整行情、情绪和行业排行 | 是 |",
-        "| 20:20 | 夜间校验：复核收盘数据与数据源健康 | 是 |",
+        "GitHub 的免费定时任务会迟到：2026 年 12 月实测，五个定时器的中位延迟是 5—9 小时，"
+        "有时超过 12 小时，仓库里改不了这一点。所以记录不依赖准点：",
         "",
-        "GitHub Actions 可能有数分钟调度延迟。休市日不会伪造行情，"
-        "只刷新状态和审计日志。",
+        "| 行情自带的时间 | 写什么 |",
+        "| --- | --- |",
+        "| 停在某个交易日 15:00 以后 | 写或复核**那一天**的日表，不管现在是几点 |",
+        "| 今天正在交易 | 只记一条盘中观察，绝不写进日表 |",
+        "| 刚清零、时间不对、接口没响应 | 什么都不写，只留状态 |",
+        "",
+        "10:05 和 11:30 两个时刻收盘后从分钟线里读，和准点去取是同一个数。"
+        "每次运行还会对着[对账表](data/coverage.csv)补最近 14 个交易日里缺的东西。"
+        "已经改过的错误列在[更正记录](docs/CORRECTIONS.md)。",
         "",
         "## 数据与复用",
         "",
         "```text",
         "data/YYYY.csv          # 日线与收盘情绪，适合回测",
-        "data/pulses/YYYY-MM.csv # 日内四段观察，适合研究盘中演化",
+        "data/pulses/YYYY-MM.csv # 盘中观察；source 列写明是当场取的还是收盘后补的",
+        "data/coverage.csv       # 对账表：每天每一项什么时候取全的，空着就是缺",
+        "data/archive/           # 涨停/炸板/跌停/强势股名单、龙虎榜与席位、昨日涨停今日表现",
+        "Releases fenshi-YYYY-MM # 全市场 1 分钟线、盘口异动、核心股逐笔",
         "data/sectors.csv        # 行业领涨/领跌 Top 5",
         "data/global.json         # 全球指数、A50、汇率、美元、黄金、原油、VIX 与美债",
         "data/analysis.json       # 可解释风险温度、新闻与研究观察",
@@ -703,6 +742,7 @@ def render_readme(updated_at):
         "",
         "```bash",
         "python3 scripts/snapshot.py",
+        "python3 scripts/repair.py",
         "python3 scripts/global_context.py",
         "python3 scripts/scorecard.py",
         "python3 scripts/share_card.py",
@@ -717,16 +757,17 @@ def render_readme(updated_at):
         "## 数据来源与边界",
         "",
         "指数行情来自腾讯行情公开接口；市场宽度、涨跌停池和行业排行来自"
-        "东方财富公开接口。接口异常时保留上一份有效数据，并在 `status.json`"
+        "东方财富公开接口，涨停名单每天和同花顺核对。接口异常时保留上一份有效数据，并在 `status.json`"
         " 明确标记，不把空响应冒充成功。",
         "",
         "全球指数来自腾讯公开行情，A50、离岸人民币、美元指数、黄金与原油来自"
-        "新浪财经公开行情，宏观压力来自 FRED；新闻区只保留"
+        "新浪财经公开行情，VIX、美债 10Y、日经 225 也取自新浪，取不到时换 CBOE、"
+        "美国财政部和腾讯；超过 5 天没更新的数标成陈旧，不参与评分。新闻区只保留"
         "Google News RSS 的标题、来源和链接，不抓取或改写正文。",
         "",
         "指数历史由 [scripts/backfill.py](scripts/backfill.py) 一次性回填。"
-        "涨跌家数、涨停跌停、连板梯队这些是盘后快照，没有历史接口可回填，"
-        "只能逐日累积，所以回填日期的这几列是空的。",
+        "涨停、炸板、跌停和连板从 2026-01-05 起有数，其中 09-17 以前的取自同花顺，不含北交所。"
+        "涨跌家数只有当时能取，2026-09-18 以前是空的。",
         "",
         "> 本项目仅用于数据记录与技术研究，不构成投资建议。公开接口可能调整，"
         "请以交易所和数据服务商正式口径为准。",
@@ -930,10 +971,10 @@ def render_scorecard_section():
             "",
         ]
     lines += [
-        "方法：开盘/午间信号验证当日收盘，收盘/夜间信号验证下一交易日；"
-        "同时持续结算 3 日和 5 日复合收益。",
+        "方法：每个交易日只取一条——当天 9:15 以前最后记下的那条，和当天上证涨跌对答案；"
+        "收盘后才记下的信号不算预测。同时结算 3 日和 5 日复合收益。",
         "",
-        "> 样本不足时不输出稳定性结论，历史表现也不代表未来收益。",
+        f"> {scorecard.get('verdict') or '样本不足时不下结论，历史表现也不代表未来收益。'}",
         "",
     ]
     return lines
@@ -982,6 +1023,28 @@ def render_sentiment_section(recent):
     return lines
 
 
+def render_coverage_section():
+    """最近 10 个交易日，每一项记全了几天。"""
+    import coverage  # 放在这里导入，避免和 coverage.py 互相引用
+
+    items = coverage.summary()
+    if not items:
+        return []
+    lines = [
+        "## 记录完整度",
+        "",
+        f"最近 {items[0]['days']} 个交易日，每一项取全了几天：",
+        "",
+        "| 内容 | 取全 | 还缺 |",
+        "| --- | ---: | --- |",
+    ]
+    for item in items:
+        gaps = "、".join(day[5:] for day in item["missing"]) or "—"
+        lines.append(f"| {item['label']} | {item['done']} / {item['days']} | {gaps} |")
+    lines.append("")
+    return lines
+
+
 def render_sector_section():
     """行业板块领涨领跌。"""
     date, gainers, losers = read_latest_sectors()
@@ -1016,134 +1079,148 @@ def workflow_output(name, value):
             f.write(f"{name}={value}\n")
 
 
-def should_adopt_delayed_quote_date(today, quote_date, slot, explicit_date, recorded_dates):
-    """GitHub Actions 延迟跨过零点时，补录尚未写入年表的上一交易日收盘数据。"""
-    if explicit_date or slot not in FINAL_SLOTS or not quote_date or quote_date >= today:
-        return False
-    if quote_date in recorded_dates:
-        return False
-    try:
-        delta = (
-            datetime.strptime(today, "%Y-%m-%d") - datetime.strptime(quote_date, "%Y-%m-%d")
-        ).days
-    except ValueError:
-        return False
-    return 1 <= delta <= 3
+def index_fields(day, quotes):
+    """五大指数与两市成交额，日表和盘中观察共用。"""
+    row = {name: "" for name in CSV_HEADER}
+    row["date"] = day
+    for code, name in INDEXES:
+        quote = quotes.get(code)
+        if quote:
+            row[f"{name}_close"] = f"{quote['close']:.2f}"
+            row[f"{name}_pct"] = f"{quote['pct']:.2f}"
+    # 两市成交额 = 上证 + 深证；缺一个就留空，不写半个数
+    parts = [quotes.get(code) for code in ("sh000001", "sz399001")]
+    if all(parts):
+        row["amount_yi"] = f"{sum(part['amount_yi'] for part in parts):.1f}"
+    return row
+
+
+def record_live(day, quotes, slot, stamp):
+    """盘中：只记一条观察，不碰日表。"""
+    row = index_fields(day, quotes)
+    row.update(fetch_breadth())
+    path = append_pulse(row, stamp, slot, "live")
+    return row, path
+
+
+def record_final(day, quotes, slot, stamp, now):
+    """收盘后：写（或复核）这一天的日表。
+
+    涨跌家数和板块排行只有“此刻”的值，确认还停在这一天才写；
+    涨停、炸板、跌停可以按日期查，迟到几天也不会错。
+    """
+    old = next((r for r in load_daily_rows() if r["date"] == day), None)
+    row = index_fields(day, quotes)
+    sentiment = fetch_sentiment(day.replace("-", ""))
+    ladder = sentiment.pop("_ladder", {})
+    row.update(sentiment)
+
+    if market_clock.live_fields_match(now, datetime.strptime(day, "%Y-%m-%d").date()):
+        row.update(fetch_breadth())
+        gainers, losers = fetch_sectors()
+        if gainers:
+            write_sectors(day, gainers, losers)
+            print(f"  领涨行业: {gainers[0]['name']} {gainers[0]['pct']}% | "
+                  f"领跌: {losers[0]['name']} {losers[0]['pct']}%")
+        else:
+            print("  板块排行取不到，本次不覆盖 sectors.csv", file=sys.stderr)
+    else:
+        print("  涨跌家数和板块排行可能已换成新一天，这两项沿用收盘后记下的值")
+
+    merged = merge_daily(old, row)
+    path = append_row(merged)
+    if slot in ("close", "night"):
+        append_pulse(merged, stamp, slot, "final")
+    print(f"  涨停 {merged['limit_up']}, 跌停 {merged['limit_down']}, "
+          f"炸板 {merged['broken']}（炸板率 {merged['broken_rate']}%）, "
+          f"最高 {merged['max_streak']} 板, 连板 {merged['streak_2plus']} 家")
+    if ladder:
+        print("  连板梯队: " + " ".join(f"{d}板×{n}" for d, n in sorted(ladder.items())))
+    return merged, path
+
+
+def closing_state(now, day):
+    """收盘后的市场状态：今天刚收盘、开盘前看昨天，还是今天压根没开市。"""
+    if day == now.strftime("%Y-%m-%d"):
+        return "closed"
+    opened_late = now.time() >= market_clock.MIDDAY
+    return "non_trading" if now.weekday() >= 5 or opened_late else "closed"
 
 
 def main():
-    now = datetime.now(beijing_tz())
-    explicit_date = bool(os.environ.get("SNAPSHOT_DATE"))
-    today = os.environ.get("SNAPSHOT_DATE") or now.strftime("%Y-%m-%d")
+    now = market_clock.naive(datetime.now(beijing_tz()))
     stamp = now.strftime("%Y-%m-%d %H:%M")
-    slot = resolve_slot(os.environ.get("SNAPSHOT_SLOT", "auto"), now)
+    # 定时器只用来算“迟到了多久”，写什么由行情自带的时间决定
+    planned = market_clock.planned_beijing(os.environ.get("SNAPSHOT_SLOT", ""))
+    delay = market_clock.delay_minutes(now, planned)
+
+    try:
+        quotes, quote_dt = fetch_index_quotes()
+    except Exception as e:
+        print(f"行情接口请求失败: {e}", file=sys.stderr)
+        quotes, quote_dt = None, None
+
+    state = market_clock.phase(now, quote_dt)
+    slot = market_clock.slot_for(now, quote_dt)
     slot_label = SLOT_LABELS[slot]
+    day = quote_dt.strftime("%Y-%m-%d") if quote_dt else None
     workflow_output("slot", slot)
     workflow_output("slot_label", slot_label)
-    print(f"当前北京时间 {stamp}，目标日期 {today}，时段 {slot_label}")
+    workflow_output("market_date", day or "")
+    late = f"，比计划的 {planned} 晚 {delay // 60} 小时 {delay % 60} 分" if delay else ""
+    print(f"当前北京时间 {stamp}{late}；行情时间 {quote_dt or '未知'}，时段 {slot_label}")
 
     status = {
         "schema_version": 1,
         "checked_at": stamp,
+        "planned_at": planned,
+        "delay_minutes": delay,
         "slot": slot,
         "slot_label": slot_label,
-        "target_date": today,
-        "market_data_date": None,
+        "target_date": day or now.strftime("%Y-%m-%d"),
+        "market_data_date": day,
+        "market_data_time": quote_dt.strftime("%Y-%m-%d %H:%M:%S") if quote_dt else None,
         "market_state": "checking",
         "pulse_updated": False,
         "daily_updated": False,
     }
 
-    try:
-        quotes, quote_date = fetch_indexes()
-    except Exception as e:
-        print(f"行情接口请求失败: {e}", file=sys.stderr)
-        quotes, quote_date = None, None
-
     if quotes is None:
         status["market_state"] = "unavailable"
         status["message"] = "行情接口无响应，保留上一份有效数据"
-        finalize_outputs(status, stamp)
-        log(f"{stamp} {slot_label}：行情接口无响应")
-        workflow_output("result", "unavailable")
-        return 0
-
-    status["market_data_date"] = quote_date
-    recorded_dates = {r["date"] for r in load_daily_rows()}
-    if quote_date != today and should_adopt_delayed_quote_date(
-        today, quote_date, slot, explicit_date, recorded_dates
-    ):
-        print(f"  检测到定时任务跨零点延迟，自动补录最近收盘日 {quote_date}")
-        today = quote_date
-        status["target_date"] = today
-
-    if quote_date != today:
-        status["market_state"] = "non_trading"
-        status["message"] = f"目标日未开市或尚未产生行情，最近交易日 {quote_date}"
-        finalize_outputs(status, stamp)
-        print(status["message"])
-        log(f"{stamp} {slot_label}：非交易日（最近交易日 {quote_date}）")
-        workflow_output("result", "non-trading")
-        return 0
-
-    row = {"date": today}
-    for code, name in INDEXES:
-        q = quotes.get(code, {})
-        row[f"{name}_close"] = f"{q['close']:.2f}" if q else ""
-        row[f"{name}_pct"] = f"{q['pct']:.2f}" if q else ""
-
-    # 两市成交额 = 上证 + 深证
-    total = sum(
-        quotes[c]["amount_yi"] for c in ("sh000001", "sz399001") if c in quotes
-    )
-    row["amount_yi"] = f"{total:.1f}" if total else ""
-
-    breadth = fetch_breadth()
-    if not breadth:
-        print("  涨跌家数取不到，本次对应字段留空", file=sys.stderr)
-    row["up"] = breadth.get("up", "")
-    row["down"] = breadth.get("down", "")
-    row["flat"] = breadth.get("flat", "")
-
-    ladder = {}
-    gainers, losers = [], []
-    if slot in FINAL_SLOTS:
-        sentiment = fetch_sentiment(today.replace("-", ""))
-        ladder = sentiment.pop("_ladder", {})
-        row.update(sentiment)
-        gainers, losers = fetch_sectors()
-        if not gainers:
-            print("  板块排行取不到，本次不覆盖 sectors.csv", file=sys.stderr)
-
-    pulse_path = append_pulse(row, stamp, slot)
-    status["pulse_updated"] = True
-    status["pulse_file"] = str(pulse_path.relative_to(ROOT))
-
-    if slot in FINAL_SLOTS:
-        if gainers:
-            write_sectors(today, gainers, losers)
-        daily_path = append_row(row)
+        result = "unavailable"
+    elif state == "live":
+        row, path = record_live(day, quotes, slot, stamp)
+        status["market_state"] = "live"
+        status["pulse_updated"] = True
+        status["pulse_file"] = str(path.relative_to(ROOT))
+        status["message"] = f"{slot_label}已更新，盘中数不写入日表"
+        result = "updated"
+    elif state == "final":
+        row, path = record_final(day, quotes, slot, stamp, now)
+        status["market_state"] = closing_state(now, day)
+        status["pulse_updated"] = slot in ("close", "night")
         status["daily_updated"] = True
-        status["daily_file"] = str(daily_path.relative_to(ROOT))
+        status["daily_file"] = str(path.relative_to(ROOT))
+        status["message"] = f"{day} 收盘数据已{'记录' if day == stamp[:10] else '复核'}"
+        result = "updated"
+    else:
+        status["market_state"] = "non_trading"
+        status["message"] = (
+            "今天的行情刚清零，等开盘" if state == "preopen"
+            else f"行情时间异常（{quote_dt}），本次不写数据"
+        )
+        result = "skipped"
 
-    status["market_state"] = "closed" if slot in FINAL_SLOTS else "live"
-    status["message"] = f"{slot_label}已更新"
     finalize_outputs(status, stamp)
-
-    sh = quotes.get("sh000001", {})
-    print(f"已写入 {pulse_path.name}: 上证 {sh.get('close')} ({sh.get('pct'):+.2f}%), "
-          f"成交 {total:.0f} 亿, 涨跌平 {row['up']}/{row['down']}/{row['flat']}")
-    if slot in FINAL_SLOTS:
-        print(f"  涨停 {row['limit_up']}, 跌停 {row['limit_down']}, "
-              f"炸板 {row['broken']}（炸板率 {row['broken_rate']}%）, "
-              f"最高 {row['max_streak']} 板, 连板 {row['streak_2plus']} 家")
-    if ladder:
-        print("  连板梯队: " + " ".join(f"{d}板×{n}" for d, n in sorted(ladder.items())))
-    if gainers:
-        print(f"  领涨行业: {gainers[0]['name']} {gainers[0]['pct']}% | "
-              f"领跌: {losers[0]['name']} {losers[0]['pct']}%")
-    log(f"{stamp} {slot_label}：更新成功")
-    workflow_output("result", "updated")
+    if result == "updated":
+        sh = quotes.get("sh000001", {})
+        print(f"已写入 {path.name}: 上证 {sh.get('close')} ({sh.get('pct', 0):+.2f}%), "
+              f"成交 {row['amount_yi']} 亿, 涨跌平 {row['up']}/{row['down']}/{row['flat']}")
+    else:
+        print(status["message"])
+    log(f"{stamp} {slot_label}：{status['message']}")
+    workflow_output("result", result)
     return 0
 
 

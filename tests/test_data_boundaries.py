@@ -87,22 +87,68 @@ class DataBoundaryTests(unittest.TestCase):
         self.assertEqual(set(rows), {"2026-09-17", "2026-09-18"})
         self.assertEqual(rows["2026-09-18"]["上证指数_close"], "3911.87")
 
-    def test_cron_and_local_time_resolve_to_market_slots(self):
-        self.assertEqual(
-            snapshot.resolve_slot("15 22 * * *", datetime(2026, 9, 18, 9, 0)),
-            "overnight",
+    def full_row(self, date, close, **extra):
+        row = {column: "1" for column in snapshot.CSV_HEADER}
+        row.update({"date": date, "上证指数_close": close, **extra})
+        return row
+
+    def run_main(self, now, quote_dt, closes, sentiment=None):
+        """用假行情跑一遍主流程，返回日表 {日期: 行}。"""
+        class FixedDatetime(datetime):
+            @classmethod
+            def now(cls, tz=None):
+                return now
+
+        quotes = {
+            code: {"close": closes, "pct": 1.0, "amount_yi": 5000.0}
+            for code, _ in snapshot.INDEXES
+        }
+        with (
+            patch.object(snapshot, "ROOT", self.root),
+            patch.object(snapshot, "DATA_DIR", self.data),
+            patch.object(snapshot, "datetime", FixedDatetime),
+            patch.object(snapshot, "fetch_index_quotes", return_value=(quotes, quote_dt)),
+            patch.object(snapshot, "fetch_breadth",
+                         return_value={"up": 3000, "down": 2000, "flat": 100}),
+            patch.object(snapshot, "fetch_sectors", return_value=([], [])),
+            patch.object(snapshot, "fetch_sentiment", return_value=sentiment or {}),
+            patch.object(snapshot, "log"),
+            patch.dict("os.environ", {"SNAPSHOT_SLOT": "10 7 * * *"}, clear=False),
+        ):
+            self.assertEqual(snapshot.main(), 0)
+            return {row["date"]: row for row in snapshot.load_daily_rows()}
+
+    def test_a_close_job_that_lands_next_morning_never_touches_the_daily_table(self):
+        rows = self.run_main(
+            datetime(2026, 9, 21, 10, 17), datetime(2026, 9, 21, 10, 16, 40), 3950.0
         )
-        self.assertEqual(
-            snapshot.resolve_slot("auto", datetime(2026, 9, 18, 6, 15)),
-            "overnight",
+        self.assertEqual(set(rows), {"2026-09-17", "2026-09-18"})
+        with (self.data / "pulses" / "2026-09.csv").open(encoding="utf-8") as f:
+            pulse = list(csv.DictReader(f))[-1]
+        self.assertEqual((pulse["slot"], pulse["source"]), ("open", "live"))
+
+    def test_a_job_after_midnight_writes_the_day_that_just_closed(self):
+        rows = self.run_main(
+            datetime(2026, 9, 22, 1, 41), datetime(2026, 9, 21, 16, 14, 2), 3950.0,
+            {"limit_up": 44, "broken": 16, "limit_down": 46},
         )
+        self.assertEqual(rows["2026-09-21"]["上证指数_close"], "3950.00")
+        self.assertEqual(rows["2026-09-21"]["up"], "3000")
+        self.assertNotIn("2026-09-22", rows)
+
+    def test_a_failed_recheck_keeps_the_values_already_recorded(self):
+        old = self.full_row("2026-09-21", "3950.00", up="2047", limit_up="44")
+        new = {"date": "2026-09-21", "上证指数_close": "3950.01", "up": "", "limit_up": None}
+        merged = snapshot.merge_daily(old, new)
+        self.assertEqual(merged["上证指数_close"], "3950.01")
+        self.assertEqual((merged["up"], merged["limit_up"]), ("2047", "44"))
+
+    def test_streaks_count_consecutive_boards_not_days_in_a_window(self):
+        # 2026-12-28 有一只是“12 天 6 板”，连续涨停只有 1 天
+        ladder = snapshot.streak_ladder(["3", "2", "2", "2", "2", "2", "1", 1, ""])
+        self.assertEqual(ladder, {3: 1, 2: 5, 1: 2})
         self.assertEqual(
-            snapshot.resolve_slot("35 3 * * *", datetime(2026, 9, 18, 9, 0)),
-            "midday",
-        )
-        self.assertEqual(
-            snapshot.resolve_slot("auto", datetime(2026, 9, 18, 15, 10)),
-            "close",
+            snapshot.streak_fields(ladder), {"max_streak": 3, "streak_2plus": 6}
         )
 
     def test_beijing_timezone_falls_back_without_tzdata(self):
@@ -145,6 +191,7 @@ class DataBoundaryTests(unittest.TestCase):
 
         self.assertEqual(len(pulses), 1)
         self.assertEqual(pulses[0]["上证指数_close"], "3912.00")
+        self.assertEqual(pulses[0]["source"], "live")
         self.assertEqual(payload["latest_daily"]["indices"]["sh000001"]["close"], 3911.87)
         self.assertEqual(payload["latest_pulse"]["slot"], "open")
         self.assertEqual(payload["global"]["schema_version"], 1)

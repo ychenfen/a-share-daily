@@ -2,31 +2,24 @@ name: A-share market pulse
 
 on:
   schedule:
-    # UTC -> 北京时间：06:15 / 10:05 / 11:35 / 15:10 / 20:20。
-    # 清晨补充美股收盘与全球新闻，交易日留下四段 A 股脉搏。
+    # GitHub 的免费定时器会迟到：2026 年 12 月实测中位 5—9 小时，个别超过 12 小时。
+    # 所以这里不指望任何一次准点，每次醒来都按行情自带的时间决定写什么，
+    # 缺的由 repair.py 自己补。计划时刻（北京时间）：
+    # 06:15 / 10:05 / 11:35 / 15:10 / 20:20，
+    # 外加 23:20 和次日 01:30，保证迟到以后仍有一次落在开盘之前。
     - cron: "15 22 * * *"
     - cron: "5 2 * * *"
     - cron: "35 3 * * *"
     - cron: "10 7 * * *"
     - cron: "20 12 * * *"
+    - cron: "20 15 * * 1-5"
+    - cron: "30 17 * * 1-5"
   workflow_dispatch:
     inputs:
       date:
-        description: "手动补某天的数据（YYYY-MM-DD，留空=今天）"
+        description: "只重补某一天（YYYY-MM-DD，留空=自动补最近 14 个交易日里缺的）"
         required: false
         default: ""
-      slot:
-        description: "运行时段（auto 会按北京时间判断）"
-        required: false
-        default: auto
-        type: choice
-        options:
-          - auto
-          - overnight
-          - open
-          - midday
-          - close
-          - night
 
 # 默认的 GITHUB_TOKEN 是只读的，要写回仓库必须显式开
 permissions:
@@ -41,7 +34,7 @@ concurrency:
 jobs:
   snapshot:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
@@ -50,14 +43,14 @@ jobs:
       - name: 抓取市场脉搏
         id: pulse
         env:
-          SNAPSHOT_DATE: ${{ inputs.date }}
-          SNAPSHOT_SLOT: ${{ inputs.slot || github.event.schedule || 'auto' }}
+          # 只用来算迟到了多久，不决定写什么
+          SNAPSHOT_SLOT: ${{ github.event.schedule }}
         run: python3 scripts/snapshot.py
 
-      - name: 录制短线情绪与分时明细档案
+      - name: 自查自补（日表、涨停池、龙虎榜、昨日涨停、5 分钟线、盘中时点）
         env:
-          SNAPSHOT_SLOT: ${{ inputs.slot || github.event.schedule || 'auto' }}
-        run: python3 scripts/record_archive.py --skip-fenshi
+          ONLY_DATE: ${{ inputs.date }}
+        run: python3 scripts/repair.py --date "$ONLY_DATE"
 
       - name: 更新全球市场与新闻分析
         run: python3 scripts/global_context.py
@@ -75,6 +68,15 @@ jobs:
         run: |
           python3 -m unittest discover -s tests -v
           python3 scripts/validate.py
+
+      # 门禁没过就不提交；把这次抓到的数据留下来，免得过期的接口数据白抓
+      - name: 门禁没过时保留数据
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rejected-data
+          path: data
+          retention-days: 14
 
       - name: 提交
         env:
@@ -97,7 +99,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -110,4 +112,13 @@ jobs:
           path: public
       - name: Deploy updated dashboard
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      # 刚传上去的网页包偶尔还查不到（“No artifacts named github-pages”），隔一分钟再发一次
+      - name: 等一分钟
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+      - name: Deploy updated dashboard（第二次）
+        if: steps.deployment.outcome == 'failure'
+        id: retry
         uses: actions/deploy-pages@v4
