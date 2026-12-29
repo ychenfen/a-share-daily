@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29 17:22",
+  "generated_at": "2026-12-29 19:31",
   "score": 7,
   "stance": "谨慎偏多",
   "color": "#e05a47",
@@ -33,19 +33,19 @@
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 -0.05%",
-      "contribution": -0.3,
+      "value": "富时 A50 -0.08%",
+      "contribution": -0.5,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6725 (-0.15%) / DXY 106.36 (-0.07%)",
-      "contribution": 2.1,
+      "value": "USD/CNH 6.6740 (-0.12%) / DXY 106.32 (-0.10%)",
+      "contribution": 2.0,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
       "label": "波动压力",
-      "value": "VIX 15.81",
+      "value": "VIX 15.97",
       "contribution": 0,
       "note": "VIX 越高，全球避险需求通常越强"
     },
@@ -84,12 +84,6 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jcHJCUmVmb3c5SzNjUTNSbGtaRHl4bFc5TDBHUmFxa1hKdkdqcV82cnBLR2ZkVk45bHNmSThyTml3V2R3Q0lZZWJzckFQa0lvM1VNeFdHYnVkdU1mNE5Oeg?oc=5"
     },
     {
-      "title": "2027年全球利率格局变了：美联储、欧洲央行和英国央行走向分化",
-      "source": "汇通财经",
-      "published": "Mon, 28 Dec 2026 10:09:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VWkdSaDB5RnBKQ3ExOV9Gdk9rWFlxY1I1Y0RhY3NIaVh1N21Ra0xBdmJwekdINWMyUC1iR2hZQ0sydW5BQmpiMDJSMFNGbnNKRVNPUU1LQ3U5ZEU?oc=5"
-    },
-    {
       "title": "波场TRON行业周报：圣诞行情暂缓市场跌势，量子威胁下降BTC冲击5万美元大关",
       "source": "PANews",
       "published": "Tue, 29 Dec 2026 01:59:22 GMT",
@@ -97,41 +91,6 @@
     }
   ],
   "events": [
-    {
-      "key": "central_bank",
-      "label": "央行与利率",
-      "headline_count": 1,
-      "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
-      "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
-      "watch": [
-        {
-          "code": "US10Y",
-          "label": "美债10Y",
-          "value": "5.03%",
-          "state": "fresh"
-        },
-        {
-          "code": "DXY",
-          "label": "美元指数",
-          "value": "106.36 / -0.07%",
-          "state": "fresh"
-        },
-        {
-          "code": "USDCNH",
-          "label": "USD/CNH",
-          "value": "6.6725 / -0.15%",
-          "state": "fresh"
-        }
-      ],
-      "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
-      "headlines": [
-        {
-          "title": "2027年全球利率格局变了：美联储、欧洲央行和英国央行走向分化",
-          "source": "汇通财经",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VWkdSaDB5RnBKQ3ExOV9Gdk9rWFlxY1I1Y0RhY3NIaVh1N21Ra0xBdmJwekdINWMyUC1iR2hZQ0sydW5BQmpiMDJSMFNGbnNKRVNPUU1LQ3U5ZEU?oc=5"
-        }
-      ]
-    },
     {
       "key": "commodities",
       "label": "商品与成本",
@@ -142,13 +101,13 @@
         {
           "code": "WTI",
           "label": "原油",
-          "value": "80.95 / +1.33%",
+          "value": "80.10 / +0.26%",
           "state": "fresh"
         },
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,627.44 / +0.68%",
+          "value": "3,602.55 / -0.02%",
           "state": "fresh"
         },
         {
@@ -177,19 +136,19 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.36 / -0.07%",
+          "value": "106.32 / -0.10%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6725 / -0.15%",
+          "value": "6.6740 / -0.12%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,613.60 / -0.05%",
+          "value": "12,609.60 / -0.08%",
           "state": "fresh"
         }
       ],
