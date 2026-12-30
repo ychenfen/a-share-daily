@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30 23:01",
-  "score": -17,
-  "stance": "谨慎防守",
-  "color": "#3b9b68",
+  "generated_at": "2026-12-31 03:43",
+  "score": -25,
+  "stance": "防守优先",
+  "color": "#08783e",
   "confidence": "高",
-  "summary": "外部或内部风险信号偏多，短期更适合提高验证门槛。",
+  "summary": "内部市场与外围压力形成负向共振，先控制暴露并等待风险指标回落。",
   "signals": [
     {
       "label": "A股动量",
@@ -27,25 +27,25 @@
     },
     {
       "label": "外围股市",
-      "value": "6 个市场均值 +0.24%",
-      "contribution": 1.7,
+      "value": "6 个市场均值 -0.46%",
+      "contribution": -3.2,
       "note": "衡量隔夜风险偏好共振"
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 -0.05%",
-      "contribution": -0.3,
+      "value": "富时 A50 -0.46%",
+      "contribution": -2.8,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6620 (-0.14%) / DXY 106.83 (+0.03%)",
-      "contribution": 1.6,
+      "value": "USD/CNH 6.6617 (-0.15%) / DXY 106.94 (+0.13%)",
+      "contribution": 1.1,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
       "label": "波动压力",
-      "value": "VIX 15.46",
+      "value": "VIX 17.35",
       "contribution": 0,
       "note": "VIX 越高，全球避险需求通常越强"
     },
@@ -57,20 +57,26 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 1 / 风险词 2",
+      "value": "正向词 2 / 风险词 3",
       "contribution": -2,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
   "advice": [
-    "降低追涨优先级，重点观察 VIX、长端利率和跌停扩散是否继续恶化。"
+    "研究上优先压力测试与回撤控制，避免仅凭单条利好逆势下注。"
   ],
   "news_tone": {
-    "positive_hits": 1,
-    "negative_hits": 2,
+    "positive_hits": 2,
+    "negative_hits": 3,
     "score": -2
   },
   "news": [
+    {
+      "title": "10年期美债收益率突破5.1%,美股连续第二日下跌,市场等待美联储会议纪要",
+      "source": "CEO Economy",
+      "published": "Wed, 30 Dec 2026 11:35:31 GMT",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQVZQclhSZ3dfYWdNdzJPU2RzczVuLV9fWklhNktobHB1OFNQTVpYbzk3eWQ0MTJnVkdIWGhxYzdXTzRxRWUzb2Zkdm8wZUZGVGFJVEJKZkR0dlhTbDh6VmlNMTA4ZU9ETWxDSUJfUFJDaF9tZTJVM2RmcV9nZTdOa080UlgxTmpTQmlMaVdLLTNDbzVWaXh2ZUxpRmEyRWpCQ1Y4bGIyWQ?oc=5"
+    },
     {
       "title": "全球货币政策分化落地，实际利率与美元仍是2027年金价主线",
       "source": "Moomoo",
@@ -92,6 +98,46 @@
   ],
   "events": [
     {
+      "key": "central_bank",
+      "label": "央行与利率",
+      "headline_count": 3,
+      "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
+      "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
+      "watch": [
+        {
+          "code": "US10Y",
+          "label": "美债10Y",
+          "value": "5.06%",
+          "state": "fresh"
+        },
+        {
+          "code": "DXY",
+          "label": "美元指数",
+          "value": "106.94 / +0.13%",
+          "state": "fresh"
+        },
+        {
+          "code": "USDCNH",
+          "label": "USD/CNH",
+          "value": "6.6617 / -0.15%",
+          "state": "fresh"
+        }
+      ],
+      "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
+      "headlines": [
+        {
+          "title": "10年期美债收益率突破5.1%,美股连续第二日下跌,市场等待美联储会议纪要",
+          "source": "CEO Economy",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQVZQclhSZ3dfYWdNdzJPU2RzczVuLV9fWklhNktobHB1OFNQTVpYbzk3eWQ0MTJnVkdIWGhxYzdXTzRxRWUzb2Zkdm8wZUZGVGFJVEJKZkR0dlhTbDh6VmlNMTA4ZU9ETWxDSUJfUFJDaF9tZTJVM2RmcV9nZTdOa080UlgxTmpTQmlMaVdLLTNDbzVWaXh2ZUxpRmEyRWpCQ1Y4bGIyWQ?oc=5"
+        },
+        {
+          "title": "全球货币政策分化落地，实际利率与美元仍是2027年金价主线",
+          "source": "Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmbVNVc19YSFZwLTRpQzdVdDRZeGZzajhSQmxJNE1WQ3R3VVlRRjlBZVRIVUlieEpmSDNCYU43NU9TaEdoaWFRMFd6NDhOcklGaXBaLXpqRWxndTVU?oc=5"
+        }
+      ]
+    },
+    {
       "key": "currency",
       "label": "美元与人民币",
       "headline_count": 3,
@@ -101,19 +147,19 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.83 / +0.03%",
+          "value": "106.94 / +0.13%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6620 / -0.14%",
+          "value": "6.6617 / -0.15%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,888.60 / -0.05%",
+          "value": "12,835.67 / -0.46%",
           "state": "fresh"
         }
       ],
@@ -132,46 +178,6 @@
       ]
     },
     {
-      "key": "central_bank",
-      "label": "央行与利率",
-      "headline_count": 2,
-      "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
-      "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
-      "watch": [
-        {
-          "code": "US10Y",
-          "label": "美债10Y",
-          "value": "5.06%",
-          "state": "fresh"
-        },
-        {
-          "code": "DXY",
-          "label": "美元指数",
-          "value": "106.83 / +0.03%",
-          "state": "fresh"
-        },
-        {
-          "code": "USDCNH",
-          "label": "USD/CNH",
-          "value": "6.6620 / -0.14%",
-          "state": "fresh"
-        }
-      ],
-      "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
-      "headlines": [
-        {
-          "title": "全球货币政策分化落地，实际利率与美元仍是2027年金价主线",
-          "source": "Moomoo",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmbVNVc19YSFZwLTRpQzdVdDRZeGZzajhSQmxJNE1WQ3R3VVlRRjlBZVRIVUlieEpmSDNCYU43NU9TaEdoaWFRMFd6NDhOcklGaXBaLXpqRWxndTVU?oc=5"
-        },
-        {
-          "title": "2027年日元汇率展望：央行加息能否扭转贬值趋势，推动日元反弹？",
-          "source": "EBC Financial Group",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1VmFzal9jLU1xbTBJeldNTXZHLVAxY2Y5b2RtbjExVU12Vk5uMm8xa2pQRTdrTmZCU25EMHBBeV9hemFWaDc2OFhYVndnd0tzektTTm5RRTI?oc=5"
-        }
-      ]
-    },
-    {
       "key": "domestic_policy",
       "label": "国内政策与需求",
       "headline_count": 1,
@@ -181,7 +187,7 @@
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,888.60 / -0.05%",
+          "value": "12,835.67 / -0.46%",
           "state": "fresh"
         },
         {
@@ -193,7 +199,7 @@
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6620 / -0.14%",
+          "value": "6.6617 / -0.15%",
           "state": "fresh"
         }
       ],
