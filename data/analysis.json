@@ -1,51 +1,51 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30 10:40",
-  "score": 13,
-  "stance": "谨慎偏多",
-  "color": "#e05a47",
+  "generated_at": "2026-12-30 17:12",
+  "score": -18,
+  "stance": "谨慎防守",
+  "color": "#3b9b68",
   "confidence": "高",
-  "summary": "风险偏好略占优，但信号并未形成全面共振。",
+  "summary": "外部或内部风险信号偏多，短期更适合提高验证门槛。",
   "signals": [
     {
       "label": "A股动量",
-      "value": "上证 +0.25%",
-      "contribution": 2.0,
+      "value": "上证 +0.59%",
+      "contribution": 4.7,
       "note": "反映本地市场价格强弱"
     },
     {
       "label": "市场宽度",
-      "value": "涨 3505 / 跌 1985",
-      "contribution": 5.5,
+      "value": "涨 1395 / 跌 4169",
+      "contribution": -10.0,
       "note": "上涨家数占优时提高风险偏好"
     },
     {
       "label": "短线情绪",
-      "value": "涨停 60 / 跌停 15 / 炸板率 20.0%",
-      "contribution": 5.0,
+      "value": "涨停 41 / 跌停 47 / 炸板率 30.5%",
+      "contribution": -4.8,
       "note": "涨停扩散加分，炸板率过高扣分"
     },
     {
       "label": "外围股市",
-      "value": "6 个市场均值 -0.07%",
-      "contribution": -0.5,
+      "value": "6 个市场均值 -0.01%",
+      "contribution": -0.1,
       "note": "衡量隔夜风险偏好共振"
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 +1.36%",
-      "contribution": 8,
+      "value": "富时 A50 +0.01%",
+      "contribution": 0.1,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6648 (-0.10%) / DXY 106.78 (-0.01%)",
-      "contribution": 1.3,
+      "value": "USD/CNH 6.6606 (-0.16%) / DXY 106.89 (+0.08%)",
+      "contribution": 1.6,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
       "label": "波动压力",
-      "value": "VIX 15.56",
+      "value": "VIX 15.72",
       "contribution": 0,
       "note": "VIX 越高，全球避险需求通常越强"
     },
@@ -57,20 +57,32 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 0 / 风险词 0",
-      "contribution": 0,
+      "value": "正向词 1 / 风险词 2",
+      "contribution": -2,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
   "advice": [
-    "保留进攻观察清单，同时以市场宽度和外围指数是否续强作为确认条件。"
+    "降低追涨优先级，重点观察 VIX、长端利率和跌停扩散是否继续恶化。"
   ],
   "news_tone": {
-    "positive_hits": 0,
-    "negative_hits": 0,
-    "score": 0
+    "positive_hits": 1,
+    "negative_hits": 2,
+    "score": -2
   },
   "news": [
+    {
+      "title": "全球货币政策分化落地，实际利率与美元仍是2027年金价主线",
+      "source": "Moomoo",
+      "published": "Wed, 30 Dec 2026 02:52:09 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmbVNVc19YSFZwLTRpQzdVdDRZeGZzajhSQmxJNE1WQ3R3VVlRRjlBZVRIVUlieEpmSDNCYU43NU9TaEdoaWFRMFd6NDhOcklGaXBaLXpqRWxndTVU?oc=5"
+    },
+    {
+      "title": "年末的海外市场：抛售一切，只买美元？",
+      "source": "富途牛牛",
+      "published": "Wed, 30 Dec 2026 02:13:28 GMT",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZXhvbldPaHZNTDBrZVJEbmFqaV9NYjhSem1YY1RaRXZuNXdmd2llMmJFQW9JOFNDWkV6QUp0YmRHR2JBQTJBMUFlc19GU0hjR09EMXNwTy1UaGZmc0h1RU9ETkNsMWdpQ2RKQWdydXplSXlMUkJxUHA5cWMzYVQzZTRGVzZlMHNXOFN4WmpOcW1USzJBdnFuY3p6bmRRZw?oc=5"
+    },
     {
       "title": "美国空袭古巴后，全球金融市场为何反应平淡？ 港美股资讯",
       "source": "华盛通",
@@ -78,45 +90,125 @@
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FNF9oUmNEQjFWc2ZMbXFlOUFGYURKTzdKLVZhZGItLWdPWEJXWktPOVVIQ1cwMlQwUVlBYjVZZ1VYSTkyTC1GZGJwMHVzMGpJV1k1VWpkb0MyTFdLSFpoUGFB?oc=5"
     },
     {
-      "title": "反常的2026年！黄金避险光环褪色，走势越来越像股票-市场参考",
-      "source": "金十数据",
-      "published": "Tue, 29 Dec 2026 06:08:44 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYMS1RaUF4MGd0b2htX3lEWHhUWGJpcVZUemJfZmQteWlIN1ZoLUtRWGpPRGZST0tCZFlPWGNHVXZ5UjM3ajZucXJSTDZJenM?oc=5"
+      "title": "2027年日元汇率展望：央行加息能否扭转贬值趋势，推动日元反弹？",
+      "source": "EBC Financial Group",
+      "published": "Wed, 30 Dec 2026 06:40:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1VmFzal9jLU1xbTBJeldNTXZHLVAxY2Y5b2RtbjExVU12Vk5uMm8xa2pQRTdrTmZCU25EMHBBeV9hemFWaDc2OFhYVndnd0tzektTTm5RRTI?oc=5"
     }
   ],
   "events": [
     {
-      "key": "commodities",
-      "label": "商品与成本",
-      "headline_count": 1,
-      "macro_path": "商品价格 → 输入成本与通胀预期 → 企业利润分配",
-      "a_share_lens": "能源、化工、有色、航空运输与中下游成本敏感行业",
+      "key": "currency",
+      "label": "美元与人民币",
+      "headline_count": 3,
+      "macro_path": "美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好",
+      "a_share_lens": "外资敏感权重、航空造纸、出口链与离岸中国资产",
       "watch": [
         {
-          "code": "WTI",
-          "label": "原油",
-          "value": "78.24 / -0.87%",
+          "code": "DXY",
+          "label": "美元指数",
+          "value": "106.89 / +0.08%",
           "state": "fresh"
         },
         {
-          "code": "GOLD",
-          "label": "黄金",
-          "value": "3,561.60 / -0.07%",
+          "code": "USDCNH",
+          "label": "USD/CNH",
+          "value": "6.6606 / -0.16%",
           "state": "fresh"
         },
+        {
+          "code": "A50",
+          "label": "富时A50",
+          "value": "12,896.36 / +0.01%",
+          "state": "fresh"
+        }
+      ],
+      "invalidation": "失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。",
+      "headlines": [
+        {
+          "title": "全球货币政策分化落地，实际利率与美元仍是2027年金价主线",
+          "source": "Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmbVNVc19YSFZwLTRpQzdVdDRZeGZzajhSQmxJNE1WQ3R3VVlRRjlBZVRIVUlieEpmSDNCYU43NU9TaEdoaWFRMFd6NDhOcklGaXBaLXpqRWxndTVU?oc=5"
+        },
+        {
+          "title": "年末的海外市场：抛售一切，只买美元？",
+          "source": "富途牛牛",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZXhvbldPaHZNTDBrZVJEbmFqaV9NYjhSem1YY1RaRXZuNXdmd2llMmJFQW9JOFNDWkV6QUp0YmRHR2JBQTJBMUFlc19GU0hjR09EMXNwTy1UaGZmc0h1RU9ETkNsMWdpQ2RKQWdydXplSXlMUkJxUHA5cWMzYVQzZTRGVzZlMHNXOFN4WmpOcW1USzJBdnFuY3p6bmRRZw?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "central_bank",
+      "label": "央行与利率",
+      "headline_count": 2,
+      "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
+      "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
+      "watch": [
         {
           "code": "US10Y",
           "label": "美债10Y",
           "value": "5.06%",
           "state": "fresh"
+        },
+        {
+          "code": "DXY",
+          "label": "美元指数",
+          "value": "106.89 / +0.08%",
+          "state": "fresh"
+        },
+        {
+          "code": "USDCNH",
+          "label": "USD/CNH",
+          "value": "6.6606 / -0.16%",
+          "state": "fresh"
         }
       ],
-      "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
+      "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
       "headlines": [
         {
-          "title": "反常的2026年！黄金避险光环褪色，走势越来越像股票-市场参考",
-          "source": "金十数据",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYMS1RaUF4MGd0b2htX3lEWHhUWGJpcVZUemJfZmQteWlIN1ZoLUtRWGpPRGZST0tCZFlPWGNHVXZ5UjM3ajZucXJSTDZJenM?oc=5"
+          "title": "全球货币政策分化落地，实际利率与美元仍是2027年金价主线",
+          "source": "Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmbVNVc19YSFZwLTRpQzdVdDRZeGZzajhSQmxJNE1WQ3R3VVlRRjlBZVRIVUlieEpmSDNCYU43NU9TaEdoaWFRMFd6NDhOcklGaXBaLXpqRWxndTVU?oc=5"
+        },
+        {
+          "title": "2027年日元汇率展望：央行加息能否扭转贬值趋势，推动日元反弹？",
+          "source": "EBC Financial Group",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1VmFzal9jLU1xbTBJeldNTXZHLVAxY2Y5b2RtbjExVU12Vk5uMm8xa2pQRTdrTmZCU25EMHBBeV9hemFWaDc2OFhYVndnd0tzektTTm5RRTI?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "domestic_policy",
+      "label": "国内政策与需求",
+      "headline_count": 1,
+      "macro_path": "国内政策预期 → 信用与需求 → 盈利修复和风险溢价",
+      "a_share_lens": "金融地产、基建、消费与顺周期方向",
+      "watch": [
+        {
+          "code": "A50",
+          "label": "富时A50",
+          "value": "12,896.36 / +0.01%",
+          "state": "fresh"
+        },
+        {
+          "code": "HSI",
+          "label": "恒生指数",
+          "value": "22,723.81 / +1.01%",
+          "state": "fresh"
+        },
+        {
+          "code": "USDCNH",
+          "label": "USD/CNH",
+          "value": "6.6606 / -0.16%",
+          "state": "fresh"
+        }
+      ],
+      "invalidation": "失效条件：若 A50、港股与人民币均未改善，政策标题仍需等待价格和数据验证。",
+      "headlines": [
+        {
+          "title": "全球货币政策分化落地，实际利率与美元仍是2027年金价主线",
+          "source": "Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmbVNVc19YSFZwLTRpQzdVdDRZeGZzajhSQmxJNE1WQ3R3VVlRRjlBZVRIVUlieEpmSDNCYU43NU9TaEdoaWFRMFd6NDhOcklGaXBaLXpqRWxndTVU?oc=5"
         }
       ]
     }
