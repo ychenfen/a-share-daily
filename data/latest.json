@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30 17:12",
+  "generated_at": "2026-12-30 19:10",
   "status": {
     "schema_version": 1,
-    "checked_at": "2026-12-30 17:11",
-    "planned_at": "10:05",
-    "delay_minutes": 426,
-    "slot": "close",
-    "slot_label": "收盘快照",
+    "checked_at": "2026-12-30 19:10",
+    "planned_at": "11:35",
+    "delay_minutes": 455,
+    "slot": "night",
+    "slot_label": "夜间校验",
     "target_date": "2026-12-30",
     "market_data_date": "2026-12-30",
     "market_data_time": "2026-12-30 16:14:27",
@@ -19,7 +19,7 @@
   },
   "global": {
     "schema_version": 1,
-    "generated_at": "2026-12-30 17:12",
+    "generated_at": "2026-12-30 19:10",
     "markets": [
       {
         "code": "SPX",
@@ -66,7 +66,7 @@
         "pct": 1.01,
         "change": 227.72,
         "previous_close": 22496.09,
-        "quote_time": "2026/12/30 16:56:47",
+        "quote_time": "2026/12/30 18:31:47",
         "stale": false
       },
       {
@@ -102,11 +102,11 @@
         "region": "中国离岸",
         "kind": "future",
         "role": "scored",
-        "close": 12896.36,
-        "pct": 0.010546723536264402,
-        "change": 1.360000000000582,
+        "close": 12887.67,
+        "pct": -0.05684373788289454,
+        "change": -7.329999999999927,
         "previous_close": 12895.0,
-        "quote_time": "2026-12-30 17:12:39",
+        "quote_time": "2026-12-30 19:10:12",
         "stale": false
       },
       {
@@ -115,11 +115,11 @@
         "region": "中国离岸",
         "kind": "fx",
         "role": "scored",
-        "close": 6.6606,
-        "pct": -0.1648779902871933,
-        "change": -0.01100000000000012,
+        "close": 6.6597,
+        "pct": -0.17836800767432326,
+        "change": -0.0118999999999998,
         "previous_close": 6.6716,
-        "quote_time": "2026-12-30 17:12:32",
+        "quote_time": "2026-12-30 19:10:17",
         "stale": false
       },
       {
@@ -128,11 +128,11 @@
         "region": "全球",
         "kind": "index",
         "role": "scored",
-        "close": 106.885,
-        "pct": 0.07986913820918762,
-        "change": 0.0853000000000037,
+        "close": 106.8925,
+        "pct": 0.08689162984540921,
+        "change": 0.09279999999999688,
         "previous_close": 106.7997,
-        "quote_time": "2026-12-30 17:12:32",
+        "quote_time": "2026-12-30 19:10:14",
         "stale": false
       },
       {
@@ -141,11 +141,11 @@
         "region": "全球商品",
         "kind": "future",
         "role": "context",
-        "close": 3566.62,
-        "pct": 0.06789742438695345,
-        "change": 2.4200000000000728,
+        "close": 3554.294,
+        "pct": -0.2779305313955427,
+        "change": -9.905999999999949,
         "previous_close": 3564.2,
-        "quote_time": "2026-12-30 17:12:40",
+        "quote_time": "2026-12-30 19:10:23",
         "stale": false
       },
       {
@@ -154,18 +154,18 @@
         "region": "全球商品",
         "kind": "future",
         "role": "context",
-        "close": 77.906,
-        "pct": -1.2973520841251807,
-        "change": -1.024000000000001,
+        "close": 77.003,
+        "pct": -2.441403775497286,
+        "change": -1.9270000000000067,
         "previous_close": 78.93,
-        "quote_time": "2026-12-30 17:12:39",
+        "quote_time": "2026-12-30 19:10:22",
         "stale": false
       }
     ],
     "macro": {
       "vix": {
         "date": "2026-12-30",
-        "value": 15.72,
+        "value": 15.67,
         "source": "新浪",
         "stale": false
       },
@@ -202,8 +202,8 @@
   },
   "analysis": {
     "schema_version": 1,
-    "generated_at": "2026-12-30 17:12",
-    "score": -18,
+    "generated_at": "2026-12-30 19:10",
+    "score": -19,
     "stance": "谨慎防守",
     "color": "#3b9b68",
     "confidence": "高",
@@ -235,19 +235,19 @@
       },
       {
         "label": "A50 先行",
-        "value": "富时 A50 +0.01%",
-        "contribution": 0.1,
+        "value": "富时 A50 -0.06%",
+        "contribution": -0.3,
         "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
       },
       {
         "label": "美元与人民币",
-        "value": "USD/CNH 6.6606 (-0.16%) / DXY 106.89 (+0.08%)",
-        "contribution": 1.6,
+        "value": "USD/CNH 6.6597 (-0.18%) / DXY 106.89 (+0.09%)",
+        "contribution": 1.7,
         "note": "美元走弱与人民币走强通常缓解外部流动性压力"
       },
       {
         "label": "波动压力",
-        "value": "VIX 15.72",
+        "value": "VIX 15.67",
         "contribution": 0,
         "note": "VIX 越高，全球避险需求通常越强"
       },
@@ -309,19 +309,19 @@
           {
             "code": "DXY",
             "label": "美元指数",
-            "value": "106.89 / +0.08%",
+            "value": "106.89 / +0.09%",
             "state": "fresh"
           },
           {
             "code": "USDCNH",
             "label": "USD/CNH",
-            "value": "6.6606 / -0.16%",
+            "value": "6.6597 / -0.18%",
             "state": "fresh"
           },
           {
             "code": "A50",
             "label": "富时A50",
-            "value": "12,896.36 / +0.01%",
+            "value": "12,887.67 / -0.06%",
             "state": "fresh"
           }
         ],
@@ -355,13 +355,13 @@
           {
             "code": "DXY",
             "label": "美元指数",
-            "value": "106.89 / +0.08%",
+            "value": "106.89 / +0.09%",
             "state": "fresh"
           },
           {
             "code": "USDCNH",
             "label": "USD/CNH",
-            "value": "6.6606 / -0.16%",
+            "value": "6.6597 / -0.18%",
             "state": "fresh"
           }
         ],
@@ -389,7 +389,7 @@
           {
             "code": "A50",
             "label": "富时A50",
-            "value": "12,896.36 / +0.01%",
+            "value": "12,887.67 / -0.06%",
             "state": "fresh"
           },
           {
@@ -401,7 +401,7 @@
           {
             "code": "USDCNH",
             "label": "USD/CNH",
-            "value": "6.6606 / -0.16%",
+            "value": "6.6597 / -0.18%",
             "state": "fresh"
           }
         ],
@@ -420,7 +420,7 @@
   },
   "scorecard": {
     "schema_version": 1,
-    "generated_at": "2026-12-30 17:12",
+    "generated_at": "2026-12-30 19:10",
     "method": "每个交易日只取当天 9:15 以前最后记下的一条，和当天上证涨跌对答案；收盘后才记下的不算预测，也不使用回填的全球与新闻数据。",
     "verdict": "59 个有方向的交易日猜对 26 个（44.1%），和抛硬币分不开：这个分数只描述当下，不能当预测用。",
     "status": "ready",
@@ -462,32 +462,32 @@
       }
     ],
     "current": {
-      "captured_at": "2026-12-30 17:12",
-      "slot": "close",
+      "captured_at": "2026-12-30 19:10",
+      "slot": "night",
       "for_date": null,
-      "score": "-18",
+      "score": "-19",
       "stance": "谨慎防守",
       "confidence": "高",
       "health": "fresh"
     },
     "recent": [
       {
-        "captured_at": "2026-12-30 17:12",
-        "slot": "close",
+        "captured_at": "2026-12-30 19:10",
+        "slot": "night",
         "signal_date": "2026-12-30",
         "market_asof_date": "2026-12-30",
-        "score": "-18",
+        "score": "-19",
         "stance": "谨慎防守",
         "confidence": "高",
         "sh_close": "3583.57",
         "sh_pct": "0.59",
         "global_avg": "-0.0098",
-        "a50_pct": "0.010546723536264402",
-        "usdcnh": "6.6606",
-        "usdcnh_pct": "-0.1648779902871933",
-        "dxy": "106.885",
-        "dxy_pct": "0.07986913820918762",
-        "vix": "15.72",
+        "a50_pct": "-0.05684373788289454",
+        "usdcnh": "6.6597",
+        "usdcnh_pct": "-0.17836800767432326",
+        "dxy": "106.8925",
+        "dxy_pct": "0.08689162984540921",
+        "vix": "15.67",
         "us10y": "5.06",
         "health": "fresh",
         "for_date": null,
@@ -1039,8 +1039,8 @@
     }
   },
   "latest_pulse": {
-    "captured_at": "2026-12-30 17:11",
-    "slot": "close",
+    "captured_at": "2026-12-30 19:10",
+    "slot": "night",
     "date": "2026-12-30",
     "上证指数_close": "3583.57",
     "深证成指_close": "10324.18",
