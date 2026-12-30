@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31 05:28",
-  "score": -24,
-  "stance": "谨慎防守",
-  "color": "#3b9b68",
+  "generated_at": "2026-12-31 06:54",
+  "score": -28,
+  "stance": "防守优先",
+  "color": "#08783e",
   "confidence": "高",
-  "summary": "外部或内部风险信号偏多，短期更适合提高验证门槛。",
+  "summary": "内部市场与外围压力形成负向共振，先控制暴露并等待风险指标回落。",
   "signals": [
     {
       "label": "A股动量",
@@ -39,8 +39,8 @@
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6617 (-0.15%) / DXY 106.98 (+0.16%)",
-      "contribution": 1.0,
+      "value": "USD/CNH 6.6585 (-0.04%) / DXY 106.96 (-0.03%)",
+      "contribution": 0.6,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -57,20 +57,26 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 2 / 风险词 3",
-      "contribution": -2,
+      "value": "正向词 2 / 风险词 5",
+      "contribution": -6,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
   "advice": [
-    "降低追涨优先级，重点观察 VIX、长端利率和跌停扩散是否继续恶化。"
+    "研究上优先压力测试与回撤控制，避免仅凭单条利好逆势下注。"
   ],
   "news_tone": {
     "positive_hits": 2,
-    "negative_hits": 3,
-    "score": -2
+    "negative_hits": 5,
+    "score": -6
   },
   "news": [
+    {
+      "title": "美联储会议纪要确认2027年加息路径，美股连续第三天下跌",
+      "source": "CEO Economy",
+      "published": "Wed, 30 Dec 2026 21:35:28 GMT",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ1ZpM2RlUGJoczZ6ZlFQZ2w0X2lEak1Pc3hNeU81WFh4WndhUnhJb1J4UDQzMUlRekFEU0xNNFNPY09CNTNnWU55VHVsWl9yRElSa193dkxMc0FDblBLaDdBdmxJTndURkVNSGF0YmhSRnE3TjdLM2w2VFhQZWlub0dXRVhLenJaZTlIdXFmQnB0MjJzdTBjMC1IUFlWWjZMV09MdUF2RQ?oc=5"
+    },
     {
       "title": "全球货币政策分化落地，实际利率与美元仍是2027年金价主线",
       "source": "Moomoo",
@@ -78,16 +84,16 @@
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmbVNVc19YSFZwLTRpQzdVdDRZeGZzajhSQmxJNE1WQ3R3VVlRRjlBZVRIVUlieEpmSDNCYU43NU9TaEdoaWFRMFd6NDhOcklGaXBaLXpqRWxndTVU?oc=5"
     },
     {
-      "title": "10年期美债收益率突破5.1%,美股连续第二日下跌,市场等待美联储会议纪要",
-      "source": "CEO Economy",
-      "published": "Wed, 30 Dec 2026 11:35:31 GMT",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQVZQclhSZ3dfYWdNdzJPU2RzczVuLV9fWklhNktobHB1OFNQTVpYbzk3eWQ0MTJnVkdIWGhxYzdXTzRxRWUzb2Zkdm8wZUZGVGFJVEJKZkR0dlhTbDh6VmlNMTA4ZU9ETWxDSUJfUFJDaF9tZTJVM2RmcV9nZTdOa080UlgxTmpTQmlMaVdLLTNDbzVWaXh2ZUxpRmEyRWpCQ1Y4bGIyWQ?oc=5"
-    },
-    {
       "title": "年末的海外市场：抛售一切，只买美元？",
       "source": "富途牛牛",
       "published": "Wed, 30 Dec 2026 02:13:28 GMT",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZXhvbldPaHZNTDBrZVJEbmFqaV9NYjhSem1YY1RaRXZuNXdmd2llMmJFQW9JOFNDWkV6QUp0YmRHR2JBQTJBMUFlc19GU0hjR09EMXNwTy1UaGZmc0h1RU9ETkNsMWdpQ2RKQWdydXplSXlMUkJxUHA5cWMzYVQzZTRGVzZlMHNXOFN4WmpOcW1USzJBdnFuY3p6bmRRZw?oc=5"
+    },
+    {
+      "title": "10年期美债收益率突破5.1%,美股连续第二日下跌,市场等待美联储会议纪要",
+      "source": "CEO Economy",
+      "published": "Wed, 30 Dec 2026 11:35:31 GMT",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQVZQclhSZ3dfYWdNdzJPU2RzczVuLV9fWklhNktobHB1OFNQTVpYbzk3eWQ0MTJnVkdIWGhxYzdXTzRxRWUzb2Zkdm8wZUZGVGFJVEJKZkR0dlhTbDh6VmlNMTA4ZU9ETWxDSUJfUFJDaF9tZTJVM2RmcV9nZTdOa080UlgxTmpTQmlMaVdLLTNDbzVWaXh2ZUxpRmEyRWpCQ1Y4bGIyWQ?oc=5"
     },
     {
       "title": "2027年日元汇率展望：央行加息能否扭转贬值趋势，推动日元反弹？",
@@ -100,7 +106,7 @@
     {
       "key": "central_bank",
       "label": "央行与利率",
-      "headline_count": 3,
+      "headline_count": 4,
       "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
       "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
       "watch": [
@@ -113,27 +119,27 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.98 / +0.16%",
+          "value": "106.96 / -0.03%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6617 / -0.15%",
+          "value": "6.6585 / -0.04%",
           "state": "fresh"
         }
       ],
       "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
       "headlines": [
         {
+          "title": "美联储会议纪要确认2027年加息路径，美股连续第三天下跌",
+          "source": "CEO Economy",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ1ZpM2RlUGJoczZ6ZlFQZ2w0X2lEak1Pc3hNeU81WFh4WndhUnhJb1J4UDQzMUlRekFEU0xNNFNPY09CNTNnWU55VHVsWl9yRElSa193dkxMc0FDblBLaDdBdmxJTndURkVNSGF0YmhSRnE3TjdLM2w2VFhQZWlub0dXRVhLenJaZTlIdXFmQnB0MjJzdTBjMC1IUFlWWjZMV09MdUF2RQ?oc=5"
+        },
+        {
           "title": "全球货币政策分化落地，实际利率与美元仍是2027年金价主线",
           "source": "Moomoo",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmbVNVc19YSFZwLTRpQzdVdDRZeGZzajhSQmxJNE1WQ3R3VVlRRjlBZVRIVUlieEpmSDNCYU43NU9TaEdoaWFRMFd6NDhOcklGaXBaLXpqRWxndTVU?oc=5"
-        },
-        {
-          "title": "10年期美债收益率突破5.1%,美股连续第二日下跌,市场等待美联储会议纪要",
-          "source": "CEO Economy",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQVZQclhSZ3dfYWdNdzJPU2RzczVuLV9fWklhNktobHB1OFNQTVpYbzk3eWQ0MTJnVkdIWGhxYzdXTzRxRWUzb2Zkdm8wZUZGVGFJVEJKZkR0dlhTbDh6VmlNMTA4ZU9ETWxDSUJfUFJDaF9tZTJVM2RmcV9nZTdOa080UlgxTmpTQmlMaVdLLTNDbzVWaXh2ZUxpRmEyRWpCQ1Y4bGIyWQ?oc=5"
         }
       ]
     },
@@ -147,13 +153,13 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.98 / +0.16%",
+          "value": "106.96 / -0.03%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6617 / -0.15%",
+          "value": "6.6585 / -0.04%",
           "state": "fresh"
         },
         {
@@ -199,7 +205,7 @@
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6617 / -0.15%",
+          "value": "6.6585 / -0.04%",
           "state": "fresh"
         }
       ],
