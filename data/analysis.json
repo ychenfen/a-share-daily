@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30 19:10",
-  "score": -19,
+  "generated_at": "2026-12-30 23:01",
+  "score": -17,
   "stance": "谨慎防守",
   "color": "#3b9b68",
   "confidence": "高",
@@ -27,25 +27,25 @@
     },
     {
       "label": "外围股市",
-      "value": "6 个市场均值 -0.01%",
-      "contribution": -0.1,
+      "value": "6 个市场均值 +0.24%",
+      "contribution": 1.7,
       "note": "衡量隔夜风险偏好共振"
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 -0.06%",
+      "value": "富时 A50 -0.05%",
       "contribution": -0.3,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6597 (-0.18%) / DXY 106.89 (+0.09%)",
-      "contribution": 1.7,
+      "value": "USD/CNH 6.6620 (-0.14%) / DXY 106.83 (+0.03%)",
+      "contribution": 1.6,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
       "label": "波动压力",
-      "value": "VIX 15.67",
+      "value": "VIX 15.46",
       "contribution": 0,
       "note": "VIX 越高，全球避险需求通常越强"
     },
@@ -84,12 +84,6 @@
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZXhvbldPaHZNTDBrZVJEbmFqaV9NYjhSem1YY1RaRXZuNXdmd2llMmJFQW9JOFNDWkV6QUp0YmRHR2JBQTJBMUFlc19GU0hjR09EMXNwTy1UaGZmc0h1RU9ETkNsMWdpQ2RKQWdydXplSXlMUkJxUHA5cWMzYVQzZTRGVzZlMHNXOFN4WmpOcW1USzJBdnFuY3p6bmRRZw?oc=5"
     },
     {
-      "title": "美国空袭古巴后，全球金融市场为何反应平淡？ 港美股资讯",
-      "source": "华盛通",
-      "published": "Tue, 29 Dec 2026 11:29:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FNF9oUmNEQjFWc2ZMbXFlOUFGYURKTzdKLVZhZGItLWdPWEJXWktPOVVIQ1cwMlQwUVlBYjVZZ1VYSTkyTC1GZGJwMHVzMGpJV1k1VWpkb0MyTFdLSFpoUGFB?oc=5"
-    },
-    {
       "title": "2027年日元汇率展望：央行加息能否扭转贬值趋势，推动日元反弹？",
       "source": "EBC Financial Group",
       "published": "Wed, 30 Dec 2026 06:40:00 GMT",
@@ -107,19 +101,19 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.89 / +0.09%",
+          "value": "106.83 / +0.03%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6597 / -0.18%",
+          "value": "6.6620 / -0.14%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,887.67 / -0.06%",
+          "value": "12,888.60 / -0.05%",
           "state": "fresh"
         }
       ],
@@ -153,13 +147,13 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.89 / +0.09%",
+          "value": "106.83 / +0.03%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6597 / -0.18%",
+          "value": "6.6620 / -0.14%",
           "state": "fresh"
         }
       ],
@@ -187,7 +181,7 @@
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,887.67 / -0.06%",
+          "value": "12,888.60 / -0.05%",
           "state": "fresh"
         },
         {
@@ -199,7 +193,7 @@
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6597 / -0.18%",
+          "value": "6.6620 / -0.14%",
           "state": "fresh"
         }
       ],
