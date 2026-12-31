@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-31 10:39",
-  "planned_at": "06:15",
-  "delay_minutes": 264,
-  "slot": "open",
-  "slot_label": "开盘脉搏",
+  "checked_at": "2026-12-31 17:11",
+  "planned_at": "10:05",
+  "delay_minutes": 426,
+  "slot": "close",
+  "slot_label": "收盘快照",
   "target_date": "2026-12-31",
   "market_data_date": "2026-12-31",
-  "market_data_time": "2026-12-31 10:39:36",
-  "market_state": "live",
+  "market_data_time": "2026-12-31 16:14:27",
+  "market_state": "closed",
   "pulse_updated": true,
-  "daily_updated": false,
-  "pulse_file": "data/pulses/2026-12.csv",
-  "message": "开盘脉搏已更新，盘中数不写入日表"
+  "daily_updated": true,
+  "daily_file": "data/2026.csv",
+  "message": "2026-12-31 收盘数据已记录"
 }
