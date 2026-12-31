@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01 05:26",
+  "generated_at": "2027-01-01 06:48",
   "status": {
     "schema_version": 1,
-    "checked_at": "2027-01-01 05:26",
-    "planned_at": "23:20",
-    "delay_minutes": 366,
+    "checked_at": "2027-01-01 06:48",
+    "planned_at": "01:30",
+    "delay_minutes": 318,
     "slot": "overnight",
     "slot_label": "外围收盘",
     "target_date": "2026-12-31",
@@ -19,7 +19,7 @@
   },
   "global": {
     "schema_version": 1,
-    "generated_at": "2027-01-01 05:26",
+    "generated_at": "2027-01-01 06:48",
     "markets": [
       {
         "code": "SPX",
@@ -30,7 +30,7 @@
         "pct": -0.9,
         "change": -65.83,
         "previous_close": 7331.44,
-        "quote_time": "2026-12-31 16:20:01",
+        "quote_time": "2026-12-31 16:30:26",
         "stale": false
       },
       {
@@ -42,7 +42,7 @@
         "pct": -0.96,
         "change": -236.65,
         "previous_close": 24729.82,
-        "quote_time": "2026-12-31 16:26:30",
+        "quote_time": "2026-12-31 17:15:59",
         "stale": false
       },
       {
@@ -54,7 +54,7 @@
         "pct": -0.88,
         "change": -441.73,
         "previous_close": 49962.51,
-        "quote_time": "2026-12-31 16:20:01",
+        "quote_time": "2026-12-31 16:30:41",
         "stale": false
       },
       {
@@ -115,11 +115,11 @@
         "region": "中国离岸",
         "kind": "fx",
         "role": "scored",
-        "close": 6.6694,
-        "pct": 0.12761038298128025,
-        "change": 0.008500000000000618,
-        "previous_close": 6.6609,
-        "quote_time": "2027-01-01 05:26:10",
+        "close": 6.6691,
+        "pct": 0.0,
+        "change": 0.0,
+        "previous_close": 6.6691,
+        "quote_time": "2027-01-01 06:41:05",
         "stale": false
       },
       {
@@ -128,11 +128,11 @@
         "region": "全球",
         "kind": "index",
         "role": "scored",
-        "close": 107.4835,
-        "pct": 0.4636055613973733,
-        "change": 0.4960000000000093,
-        "previous_close": 106.9875,
-        "quote_time": "2027-01-01 05:26:42",
+        "close": 107.4611,
+        "pct": -0.011444692361084474,
+        "change": -0.012299999999996203,
+        "previous_close": 107.4734,
+        "quote_time": "2027-01-01 06:21:40",
         "stale": false
       },
       {
@@ -141,11 +141,11 @@
         "region": "全球商品",
         "kind": "future",
         "role": "context",
-        "close": 3589.9,
-        "pct": 1.5932759791713824,
-        "change": 56.30000000000018,
+        "close": 3590.268,
+        "pct": 1.6036902875254722,
+        "change": 56.66800000000012,
         "previous_close": 3533.6,
-        "quote_time": "2027-01-01 05:26:41",
+        "quote_time": "2027-01-01 05:59:58",
         "stale": false
       },
       {
@@ -154,11 +154,11 @@
         "region": "全球商品",
         "kind": "future",
         "role": "context",
-        "close": 80.697,
-        "pct": 5.679675222629643,
-        "change": 4.337000000000003,
+        "close": 80.74,
+        "pct": 5.735987427972744,
+        "change": 4.3799999999999955,
         "previous_close": 76.36,
-        "quote_time": "2027-01-01 05:26:36",
+        "quote_time": "2027-01-01 05:59:58",
         "stale": false
       }
     ],
@@ -202,8 +202,8 @@
   },
   "analysis": {
     "schema_version": 1,
-    "generated_at": "2027-01-01 05:26",
-    "score": 10,
+    "generated_at": "2027-01-01 06:48",
+    "score": 17,
     "stance": "谨慎偏多",
     "color": "#e05a47",
     "confidence": "高",
@@ -241,8 +241,8 @@
       },
       {
         "label": "美元与人民币",
-        "value": "USD/CNH 6.6694 (+0.13%) / DXY 107.48 (+0.46%)",
-        "contribution": -3.8,
+        "value": "USD/CNH 6.6691 (+0.00%) / DXY 107.46 (-0.01%)",
+        "contribution": 0.1,
         "note": "美元走弱与人民币走强通常缓解外部流动性压力"
       },
       {
@@ -259,8 +259,8 @@
       },
       {
         "label": "新闻语气",
-        "value": "正向词 1 / 风险词 2",
-        "contribution": -2,
+        "value": "正向词 1 / 风险词 0",
+        "contribution": 2,
         "note": "标题关键词只做低权重提示，不代替事实核验"
       }
     ],
@@ -269,10 +269,16 @@
     ],
     "news_tone": {
       "positive_hits": 1,
-      "negative_hits": 2,
-      "score": -2
+      "negative_hits": 0,
+      "score": 2
     },
     "news": [
+      {
+        "title": "2026美股风云：利率、AI与传奇谢幕",
+        "source": "TradingView",
+        "published": "Thu, 31 Dec 2026 12:32:19 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxUEJnajJHYUN2OFloeWFPOEFTa0o5X05qbk4zS0NSaVFKcV9HSVJIY1JvT0Q0R3lEcGNteW1hdVJXSG1XRDc4MXhTckJtYzZadFd4bEFCdHdiX1gwOXpMY25lQlFXWF9WTEE?oc=5"
+      },
       {
         "title": "黄金回升至3560美元附近，美联储纪要偏鹰与年末流动性切换角力",
         "source": "Moomoo",
@@ -286,22 +292,10 @@
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRQlNtWDctWmJyVlN1SzJkMFBfeU9FMXFScXJWQjczLXZZNnlTaEphQ3JINGpsZmFNYVJ4YTVpc2NkT1c5TjFxTWdCQm9CVG91NmZwby1KYkhKbnloSVM2SmowazN0ZkdJcHc?oc=5"
       },
       {
-        "title": "2026美股风云：利率、AI与传奇谢幕",
-        "source": "TradingView",
-        "published": "Thu, 31 Dec 2026 12:32:19 GMT",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5cHhLRHFTSFhHdXRRY0tNUVVrX0wtUnpKVzVNbEhVX2VlZlVwMHhQZkQtSHVHbjVZLUNKM2xiSDR3SFNXZ2M1emtHV0tVcnN6YlZmTG1pYTBicEd4UXM3RDF3Nk5VaTd6Vl9j?oc=5"
-      },
-      {
         "title": "波场TRON行业周报：圣诞行情暂缓市场跌势，量子威胁下降BTC冲击5万美元大关",
         "source": "PANews",
         "published": "Thu, 31 Dec 2026 09:57:25 GMT",
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zSWtmY2VrS2ZzSGdpa25xWnQtNUE3WjVBQm1Bd3RPMmNlenZDdXZ2WWZ0UTFvQjdveDFqb3RXeXRSQW1fYl82c2FlLUYxQkx5RXpHejNlcTJha2NGaTBXQlprMVJJY0EtUmpValFlb2t4QWNMOXNjQ1h4THRiRmc?oc=5"
-      },
-      {
-        "title": "美联储会议纪要确认2027年加息路径，美股连续第三天下跌",
-        "source": "CEO Economy",
-        "published": "Wed, 30 Dec 2026 21:35:28 GMT",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ1ZpM2RlUGJoczZ6ZlFQZ2w0X2lEak1Pc3hNeU81WFh4WndhUnhJb1J4UDQzMUlRekFEU0xNNFNPY09CNTNnWU55VHVsWl9yRElSa193dkxMc0FDblBLaDdBdmxJTndURkVNSGF0YmhSRnE3TjdLM2w2VFhQZWlub0dXRVhLenJaZTlIdXFmQnB0MjJzdTBjMC1IUFlWWjZMV09MdUF2RQ?oc=5"
       },
       {
         "title": "早餐 | 美联储释放鹰派信号，美光科技八连跌｜长桥证券",
@@ -320,7 +314,7 @@
       {
         "key": "central_bank",
         "label": "央行与利率",
-        "headline_count": 4,
+        "headline_count": 3,
         "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
         "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
         "watch": [
@@ -333,13 +327,13 @@
           {
             "code": "DXY",
             "label": "美元指数",
-            "value": "107.48 / +0.46%",
+            "value": "107.46 / -0.01%",
             "state": "fresh"
           },
           {
             "code": "USDCNH",
             "label": "USD/CNH",
-            "value": "6.6694 / +0.13%",
+            "value": "6.6691 / +0.00%",
             "state": "fresh"
           }
         ],
@@ -351,9 +345,9 @@
             "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xelMxSHVOSk1wa3Zac1M3UkRhdXp4eWRRTVJhYktEZnRWUVEyUVNHVzV1QUhZdHltX3Z2cmFmcXBCb09MaTdPWHBZc3FfOWwwNUgzcmhuX19MVVIt?oc=5"
           },
           {
-            "title": "美联储会议纪要确认2027年加息路径，美股连续第三天下跌",
-            "source": "CEO Economy",
-            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ1ZpM2RlUGJoczZ6ZlFQZ2w0X2lEak1Pc3hNeU81WFh4WndhUnhJb1J4UDQzMUlRekFEU0xNNFNPY09CNTNnWU55VHVsWl9yRElSa193dkxMc0FDblBLaDdBdmxJTndURkVNSGF0YmhSRnE3TjdLM2w2VFhQZWlub0dXRVhLenJaZTlIdXFmQnB0MjJzdTBjMC1IUFlWWjZMV09MdUF2RQ?oc=5"
+            "title": "早餐 | 美联储释放鹰派信号，美光科技八连跌｜长桥证券",
+            "source": "Longbridge",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SbDNYMUt2ckdORWdZX1NXekxkVjFRT3ZCQ2lrbTA0dWFoUHd6SEVNRThFQTBDSW9XaWhWc0ptOG11LTJuYXVZUFZSbzlDUzlSRUNHbnB3?oc=5"
           }
         ]
       },
@@ -367,13 +361,13 @@
           {
             "code": "DXY",
             "label": "美元指数",
-            "value": "107.48 / +0.46%",
+            "value": "107.46 / -0.01%",
             "state": "fresh"
           },
           {
             "code": "USDCNH",
             "label": "USD/CNH",
-            "value": "6.6694 / +0.13%",
+            "value": "6.6691 / +0.00%",
             "state": "fresh"
           },
           {
@@ -447,13 +441,13 @@
           {
             "code": "WTI",
             "label": "原油",
-            "value": "80.70 / +5.68%",
+            "value": "80.74 / +5.74%",
             "state": "fresh"
           },
           {
             "code": "GOLD",
             "label": "黄金",
-            "value": "3,589.90 / +1.59%",
+            "value": "3,590.27 / +1.60%",
             "state": "fresh"
           },
           {
@@ -483,7 +477,7 @@
   },
   "scorecard": {
     "schema_version": 1,
-    "generated_at": "2027-01-01 05:26",
+    "generated_at": "2027-01-01 06:48",
     "method": "每个交易日只取当天 9:15 以前最后记下的一条，和当天上证涨跌对答案；收盘后才记下的不算预测，也不使用回填的全球与新闻数据。",
     "verdict": "60 个有方向的交易日猜对 26 个（43.3%），和抛硬币分不开：这个分数只描述当下，不能当预测用。",
     "status": "ready",
@@ -525,31 +519,31 @@
       }
     ],
     "current": {
-      "captured_at": "2027-01-01 05:26",
+      "captured_at": "2027-01-01 06:48",
       "slot": "overnight",
       "for_date": null,
-      "score": "10",
+      "score": "17",
       "stance": "谨慎偏多",
       "confidence": "高",
       "health": "fresh"
     },
     "recent": [
       {
-        "captured_at": "2027-01-01 05:26",
+        "captured_at": "2027-01-01 06:48",
         "slot": "overnight",
         "signal_date": "2027-01-01",
         "market_asof_date": "2026-12-31",
-        "score": "10",
+        "score": "17",
         "stance": "谨慎偏多",
         "confidence": "高",
         "sh_close": "3610.97",
         "sh_pct": "0.76",
         "global_avg": "-0.4232",
         "a50_pct": "-0.3945631067961086",
-        "usdcnh": "6.6694",
-        "usdcnh_pct": "0.12761038298128025",
-        "dxy": "107.4835",
-        "dxy_pct": "0.4636055613973733",
+        "usdcnh": "6.6691",
+        "usdcnh_pct": "0.0",
+        "dxy": "107.4611",
+        "dxy_pct": "-0.011444692361084474",
         "vix": "17.68",
         "us10y": "5.066",
         "health": "fresh",
