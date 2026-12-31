@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31 06:54",
+  "generated_at": "2026-12-31 10:40",
   "status": {
     "schema_version": 1,
-    "checked_at": "2026-12-31 06:53",
-    "planned_at": "01:30",
-    "delay_minutes": 323,
-    "slot": "overnight",
-    "slot_label": "外围收盘",
-    "target_date": "2026-12-30",
-    "market_data_date": "2026-12-30",
-    "market_data_time": "2026-12-30 16:14:27",
-    "market_state": "closed",
-    "pulse_updated": false,
-    "daily_updated": true,
-    "daily_file": "data/2026.csv",
-    "message": "2026-12-30 收盘数据已复核"
+    "checked_at": "2026-12-31 10:39",
+    "planned_at": "06:15",
+    "delay_minutes": 264,
+    "slot": "open",
+    "slot_label": "开盘脉搏",
+    "target_date": "2026-12-31",
+    "market_data_date": "2026-12-31",
+    "market_data_time": "2026-12-31 10:39:36",
+    "market_state": "live",
+    "pulse_updated": true,
+    "daily_updated": false,
+    "pulse_file": "data/pulses/2026-12.csv",
+    "message": "开盘脉搏已更新，盘中数不写入日表"
   },
   "global": {
     "schema_version": 1,
-    "generated_at": "2026-12-31 06:54",
+    "generated_at": "2026-12-31 10:40",
     "markets": [
       {
         "code": "SPX",
@@ -62,11 +62,11 @@
         "name": "恒生指数",
         "region": "中国香港",
         "kind": "index",
-        "close": 22723.81,
-        "pct": 1.01,
-        "change": 227.72,
-        "previous_close": 22496.09,
-        "quote_time": "2026/12/30 18:31:47",
+        "close": 22613.95,
+        "pct": -0.48,
+        "change": -109.86,
+        "previous_close": 22723.81,
+        "quote_time": "2026/12/31 10:25:00",
         "stale": false
       },
       {
@@ -102,11 +102,11 @@
         "region": "中国离岸",
         "kind": "future",
         "role": "scored",
-        "close": 12839.2,
-        "pct": -0.43272586273749303,
-        "change": -55.79999999999927,
+        "close": 12799.8,
+        "pct": -0.7382706475378087,
+        "change": -95.20000000000073,
         "previous_close": 12895.0,
-        "quote_time": "2026-12-31 05:14:30",
+        "quote_time": "2026-12-31 10:40:08",
         "stale": false
       },
       {
@@ -115,11 +115,11 @@
         "region": "中国离岸",
         "kind": "fx",
         "role": "scored",
-        "close": 6.6585,
-        "pct": -0.036031166959415994,
-        "change": -0.0023999999999997357,
+        "close": 6.6655,
+        "pct": 0.06905973667221676,
+        "change": 0.0045999999999999375,
         "previous_close": 6.6609,
-        "quote_time": "2026-12-31 06:50:05",
+        "quote_time": "2026-12-31 10:39:59",
         "stale": false
       },
       {
@@ -128,11 +128,11 @@
         "region": "全球",
         "kind": "index",
         "role": "scored",
-        "close": 106.9605,
-        "pct": -0.02523659305994075,
-        "change": -0.027000000000001023,
+        "close": 107.0275,
+        "pct": 0.03738754527398136,
+        "change": 0.04000000000000625,
         "previous_close": 106.9875,
-        "quote_time": "2026-12-31 06:53:56",
+        "quote_time": "2026-12-31 10:39:58",
         "stale": false
       },
       {
@@ -141,11 +141,11 @@
         "region": "全球商品",
         "kind": "future",
         "role": "context",
-        "close": 3535.802,
-        "pct": -0.796756635430107,
-        "change": -28.397999999999683,
-        "previous_close": 3564.2,
-        "quote_time": "2026-12-31 05:59:57",
+        "close": 3547.448,
+        "pct": 0.3918949513244341,
+        "change": 13.847999999999956,
+        "previous_close": 3533.6,
+        "quote_time": "2026-12-31 10:40:07",
         "stale": false
       },
       {
@@ -154,11 +154,11 @@
         "region": "全球商品",
         "kind": "future",
         "role": "context",
-        "close": 77.305,
-        "pct": -2.0587862663119183,
-        "change": -1.625,
-        "previous_close": 78.93,
-        "quote_time": "2026-12-31 05:59:58",
+        "close": 78.809,
+        "pct": 3.2071765322158274,
+        "change": 2.448999999999998,
+        "previous_close": 76.36,
+        "quote_time": "2026-12-31 10:40:04",
         "stale": false
       }
     ],
@@ -171,7 +171,7 @@
       },
       "us10y": {
         "date": "2026-12-30",
-        "value": 5.06,
+        "value": 5.066,
         "source": "新浪",
         "stale": false
       }
@@ -202,8 +202,8 @@
   },
   "analysis": {
     "schema_version": 1,
-    "generated_at": "2026-12-31 06:54",
-    "score": -28,
+    "generated_at": "2026-12-31 10:40",
+    "score": -33,
     "stance": "防守优先",
     "color": "#08783e",
     "confidence": "高",
@@ -229,20 +229,20 @@
       },
       {
         "label": "外围股市",
-        "value": "6 个市场均值 -0.28%",
-        "contribution": -2.0,
+        "value": "6 个市场均值 -0.53%",
+        "contribution": -3.7,
         "note": "衡量隔夜风险偏好共振"
       },
       {
         "label": "A50 先行",
-        "value": "富时 A50 -0.43%",
-        "contribution": -2.6,
+        "value": "富时 A50 -0.74%",
+        "contribution": -4.4,
         "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
       },
       {
         "label": "美元与人民币",
-        "value": "USD/CNH 6.6585 (-0.04%) / DXY 106.96 (-0.03%)",
-        "contribution": 0.6,
+        "value": "USD/CNH 6.6655 (+0.07%) / DXY 107.03 (+0.04%)",
+        "contribution": -1.0,
         "note": "美元走弱与人民币走强通常缓解外部流动性压力"
       },
       {
@@ -253,7 +253,7 @@
       },
       {
         "label": "利率压力",
-        "value": "美债 10Y 5.06%",
+        "value": "美债 10Y 5.07%",
         "contribution": -8,
         "note": "长端利率偏高时压制高估值资产"
       },
@@ -280,16 +280,16 @@
         "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ1ZpM2RlUGJoczZ6ZlFQZ2w0X2lEak1Pc3hNeU81WFh4WndhUnhJb1J4UDQzMUlRekFEU0xNNFNPY09CNTNnWU55VHVsWl9yRElSa193dkxMc0FDblBLaDdBdmxJTndURkVNSGF0YmhSRnE3TjdLM2w2VFhQZWlub0dXRVhLenJaZTlIdXFmQnB0MjJzdTBjMC1IUFlWWjZMV09MdUF2RQ?oc=5"
       },
       {
+        "title": "年末的海外市场：抛售一切，只买美元？市场焦点转向美联储12月会议纪要",
+        "source": "富途牛牛",
+        "published": "Wed, 30 Dec 2026 14:47:59 GMT",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd2dYNVZ5dWIzUkJGWmhYZ0lHTmdqVk14RGtkbW5JZzRTRVBnZUtCMURjT1NvX1haLWprcEZwb21BNzJUYkpqbXI1akpIOHoyYm52VTNUVk5wcHM5dDhGWEFLazBNSGJFOU1FNGZaMlFNWWEzaW9fZ1hZNlVQTG50M3ducVJrT1JpUzFqRmd5QjhOVmQyMzVZTi1jcXhLVjFUcXU2bQ?oc=5"
+      },
+      {
         "title": "全球货币政策分化落地，实际利率与美元仍是2027年金价主线",
         "source": "Moomoo",
         "published": "Wed, 30 Dec 2026 02:52:09 GMT",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmbVNVc19YSFZwLTRpQzdVdDRZeGZzajhSQmxJNE1WQ3R3VVlRRjlBZVRIVUlieEpmSDNCYU43NU9TaEdoaWFRMFd6NDhOcklGaXBaLXpqRWxndTVU?oc=5"
-      },
-      {
-        "title": "年末的海外市场：抛售一切，只买美元？",
-        "source": "富途牛牛",
-        "published": "Wed, 30 Dec 2026 02:13:28 GMT",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZXhvbldPaHZNTDBrZVJEbmFqaV9NYjhSem1YY1RaRXZuNXdmd2llMmJFQW9JOFNDWkV6QUp0YmRHR2JBQTJBMUFlc19GU0hjR09EMXNwTy1UaGZmc0h1RU9ETkNsMWdpQ2RKQWdydXplSXlMUkJxUHA5cWMzYVQzZTRGVzZlMHNXOFN4WmpOcW1USzJBdnFuY3p6bmRRZw?oc=5"
       },
       {
         "title": "10年期美债收益率突破5.1%,美股连续第二日下跌,市场等待美联储会议纪要",
@@ -308,26 +308,26 @@
       {
         "key": "central_bank",
         "label": "央行与利率",
-        "headline_count": 4,
+        "headline_count": 5,
         "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
         "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
         "watch": [
           {
             "code": "US10Y",
             "label": "美债10Y",
-            "value": "5.06%",
+            "value": "5.07%",
             "state": "fresh"
           },
           {
             "code": "DXY",
             "label": "美元指数",
-            "value": "106.96 / -0.03%",
+            "value": "107.03 / +0.04%",
             "state": "fresh"
           },
           {
             "code": "USDCNH",
             "label": "USD/CNH",
-            "value": "6.6585 / -0.04%",
+            "value": "6.6655 / +0.07%",
             "state": "fresh"
           }
         ],
@@ -339,9 +339,9 @@
             "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ1ZpM2RlUGJoczZ6ZlFQZ2w0X2lEak1Pc3hNeU81WFh4WndhUnhJb1J4UDQzMUlRekFEU0xNNFNPY09CNTNnWU55VHVsWl9yRElSa193dkxMc0FDblBLaDdBdmxJTndURkVNSGF0YmhSRnE3TjdLM2w2VFhQZWlub0dXRVhLenJaZTlIdXFmQnB0MjJzdTBjMC1IUFlWWjZMV09MdUF2RQ?oc=5"
           },
           {
-            "title": "全球货币政策分化落地，实际利率与美元仍是2027年金价主线",
-            "source": "Moomoo",
-            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmbVNVc19YSFZwLTRpQzdVdDRZeGZzajhSQmxJNE1WQ3R3VVlRRjlBZVRIVUlieEpmSDNCYU43NU9TaEdoaWFRMFd6NDhOcklGaXBaLXpqRWxndTVU?oc=5"
+            "title": "年末的海外市场：抛售一切，只买美元？市场焦点转向美联储12月会议纪要",
+            "source": "富途牛牛",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd2dYNVZ5dWIzUkJGWmhYZ0lHTmdqVk14RGtkbW5JZzRTRVBnZUtCMURjT1NvX1haLWprcEZwb21BNzJUYkpqbXI1akpIOHoyYm52VTNUVk5wcHM5dDhGWEFLazBNSGJFOU1FNGZaMlFNWWEzaW9fZ1hZNlVQTG50M3ducVJrT1JpUzFqRmd5QjhOVmQyMzVZTi1jcXhLVjFUcXU2bQ?oc=5"
           }
         ]
       },
@@ -355,33 +355,33 @@
           {
             "code": "DXY",
             "label": "美元指数",
-            "value": "106.96 / -0.03%",
+            "value": "107.03 / +0.04%",
             "state": "fresh"
           },
           {
             "code": "USDCNH",
             "label": "USD/CNH",
-            "value": "6.6585 / -0.04%",
+            "value": "6.6655 / +0.07%",
             "state": "fresh"
           },
           {
             "code": "A50",
             "label": "富时A50",
-            "value": "12,839.20 / -0.43%",
+            "value": "12,799.80 / -0.74%",
             "state": "fresh"
           }
         ],
         "invalidation": "失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。",
         "headlines": [
           {
+            "title": "年末的海外市场：抛售一切，只买美元？市场焦点转向美联储12月会议纪要",
+            "source": "富途牛牛",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd2dYNVZ5dWIzUkJGWmhYZ0lHTmdqVk14RGtkbW5JZzRTRVBnZUtCMURjT1NvX1haLWprcEZwb21BNzJUYkpqbXI1akpIOHoyYm52VTNUVk5wcHM5dDhGWEFLazBNSGJFOU1FNGZaMlFNWWEzaW9fZ1hZNlVQTG50M3ducVJrT1JpUzFqRmd5QjhOVmQyMzVZTi1jcXhLVjFUcXU2bQ?oc=5"
+          },
+          {
             "title": "全球货币政策分化落地，实际利率与美元仍是2027年金价主线",
             "source": "Moomoo",
             "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmbVNVc19YSFZwLTRpQzdVdDRZeGZzajhSQmxJNE1WQ3R3VVlRRjlBZVRIVUlieEpmSDNCYU43NU9TaEdoaWFRMFd6NDhOcklGaXBaLXpqRWxndTVU?oc=5"
-          },
-          {
-            "title": "年末的海外市场：抛售一切，只买美元？",
-            "source": "富途牛牛",
-            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZXhvbldPaHZNTDBrZVJEbmFqaV9NYjhSem1YY1RaRXZuNXdmd2llMmJFQW9JOFNDWkV6QUp0YmRHR2JBQTJBMUFlc19GU0hjR09EMXNwTy1UaGZmc0h1RU9ETkNsMWdpQ2RKQWdydXplSXlMUkJxUHA5cWMzYVQzZTRGVzZlMHNXOFN4WmpOcW1USzJBdnFuY3p6bmRRZw?oc=5"
           }
         ]
       },
@@ -395,19 +395,19 @@
           {
             "code": "A50",
             "label": "富时A50",
-            "value": "12,839.20 / -0.43%",
+            "value": "12,799.80 / -0.74%",
             "state": "fresh"
           },
           {
             "code": "HSI",
             "label": "恒生指数",
-            "value": "22,723.81 / +1.01%",
+            "value": "22,613.95 / -0.48%",
             "state": "fresh"
           },
           {
             "code": "USDCNH",
             "label": "USD/CNH",
-            "value": "6.6585 / -0.04%",
+            "value": "6.6655 / +0.07%",
             "state": "fresh"
           }
         ],
@@ -426,7 +426,7 @@
   },
   "scorecard": {
     "schema_version": 1,
-    "generated_at": "2026-12-31 06:54",
+    "generated_at": "2026-12-31 10:40",
     "method": "每个交易日只取当天 9:15 以前最后记下的一条，和当天上证涨跌对答案；收盘后才记下的不算预测，也不使用回填的全球与新闻数据。",
     "verdict": "59 个有方向的交易日猜对 26 个（44.1%），和抛硬币分不开：这个分数只描述当下，不能当预测用。",
     "status": "ready",
@@ -468,33 +468,33 @@
       }
     ],
     "current": {
-      "captured_at": "2026-12-31 06:54",
-      "slot": "overnight",
+      "captured_at": "2026-12-31 10:40",
+      "slot": "open",
       "for_date": null,
-      "score": "-28",
+      "score": "-33",
       "stance": "防守优先",
       "confidence": "高",
       "health": "fresh"
     },
     "recent": [
       {
-        "captured_at": "2026-12-31 06:54",
-        "slot": "overnight",
+        "captured_at": "2026-12-31 10:40",
+        "slot": "open",
         "signal_date": "2026-12-31",
-        "market_asof_date": "2026-12-30",
-        "score": "-28",
+        "market_asof_date": "2026-12-31",
+        "score": "-33",
         "stance": "防守优先",
         "confidence": "高",
         "sh_close": "3583.57",
         "sh_pct": "0.59",
-        "global_avg": "-0.2815",
-        "a50_pct": "-0.43272586273749303",
-        "usdcnh": "6.6585",
-        "usdcnh_pct": "-0.036031166959415994",
-        "dxy": "106.9605",
-        "dxy_pct": "-0.02523659305994075",
+        "global_avg": "-0.5298",
+        "a50_pct": "-0.7382706475378087",
+        "usdcnh": "6.6655",
+        "usdcnh_pct": "0.06905973667221676",
+        "dxy": "107.0275",
+        "dxy_pct": "0.03738754527398136",
         "vix": "16.81",
-        "us10y": "5.06",
+        "us10y": "5.066",
         "health": "fresh",
         "for_date": null,
         "return_1d": null,
@@ -1045,30 +1045,30 @@
     }
   },
   "latest_pulse": {
-    "captured_at": "2026-12-31 03:43",
-    "slot": "night",
-    "date": "2026-12-30",
-    "上证指数_close": "3583.57",
-    "深证成指_close": "10324.18",
-    "创业板指_close": "2195.34",
-    "沪深300_close": "3950.52",
-    "科创50_close": "1217.91",
-    "上证指数_pct": "0.59",
-    "深证成指_pct": "0.06",
-    "创业板指_pct": "-0.19",
-    "沪深300_pct": "0.98",
-    "科创50_pct": "0.11",
-    "amount_yi": "12502.1",
-    "up": "1395",
-    "down": "4169",
-    "flat": "90",
-    "limit_up": "41",
-    "limit_down": "47",
-    "broken": "18",
-    "broken_rate": "30.5",
-    "max_streak": "3",
-    "streak_2plus": "8",
-    "source": "final"
+    "captured_at": "2026-12-31 10:39",
+    "slot": "open",
+    "date": "2026-12-31",
+    "上证指数_close": "3583.10",
+    "深证成指_close": "10372.09",
+    "创业板指_close": "2194.06",
+    "沪深300_close": "3950.30",
+    "科创50_close": "1218.47",
+    "上证指数_pct": "-0.01",
+    "深证成指_pct": "0.46",
+    "创业板指_pct": "-0.06",
+    "沪深300_pct": "-0.01",
+    "科创50_pct": "0.05",
+    "amount_yi": "5614.2",
+    "up": "",
+    "down": "",
+    "flat": "",
+    "limit_up": "",
+    "limit_down": "",
+    "broken": "",
+    "broken_rate": "",
+    "max_streak": "",
+    "streak_2plus": "",
+    "source": "live"
   },
   "coverage": [
     {
