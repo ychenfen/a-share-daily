@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01 03:58",
+  "generated_at": "2027-01-01 05:26",
   "markets": [
     {
       "code": "SPX",
       "name": "标普 500",
       "region": "美国",
       "kind": "index",
-      "close": 7251.21,
-      "pct": -1.09,
-      "change": -80.23,
+      "close": 7265.61,
+      "pct": -0.9,
+      "change": -65.83,
       "previous_close": 7331.44,
-      "quote_time": "2026-12-31 14:58:20",
+      "quote_time": "2026-12-31 16:20:01",
       "stale": false
     },
     {
@@ -19,11 +19,11 @@
       "name": "纳斯达克",
       "region": "美国",
       "kind": "index",
-      "close": 24434.28,
-      "pct": -1.2,
-      "change": -295.54,
+      "close": 24493.17,
+      "pct": -0.96,
+      "change": -236.65,
       "previous_close": 24729.82,
-      "quote_time": "2026-12-31 14:58:20",
+      "quote_time": "2026-12-31 16:26:30",
       "stale": false
     },
     {
@@ -31,11 +31,11 @@
       "name": "道琼斯",
       "region": "美国",
       "kind": "index",
-      "close": 49439.14,
-      "pct": -1.05,
-      "change": -523.37,
+      "close": 49520.78,
+      "pct": -0.88,
+      "change": -441.73,
       "previous_close": 49962.51,
-      "quote_time": "2026-12-31 14:58:20",
+      "quote_time": "2026-12-31 16:20:01",
       "stale": false
     },
     {
@@ -55,11 +55,11 @@
       "name": "欧洲股票 ETF",
       "region": "欧洲（美股代理）",
       "kind": "ETF proxy",
-      "close": 83.72,
-      "pct": -0.64,
-      "change": -0.54,
+      "close": 83.82,
+      "pct": -0.52,
+      "change": -0.44,
       "previous_close": 84.26,
-      "quote_time": "2026-12-31 14:58:02",
+      "quote_time": "2026-12-31 16:00:01",
       "stale": false
     },
     {
@@ -83,11 +83,11 @@
       "region": "中国离岸",
       "kind": "future",
       "role": "scored",
-      "close": 12818.92,
-      "pct": -0.43557281553398,
-      "change": -56.07999999999993,
+      "close": 12824.2,
+      "pct": -0.3945631067961086,
+      "change": -50.79999999999927,
       "previous_close": 12875.0,
-      "quote_time": "2027-01-01 03:57:59",
+      "quote_time": "2027-01-01 05:14:58",
       "stale": false
     },
     {
@@ -96,11 +96,11 @@
       "region": "中国离岸",
       "kind": "fx",
       "role": "scored",
-      "close": 6.6686,
-      "pct": 0.11559999399479715,
-      "change": 0.007699999999999818,
+      "close": 6.6694,
+      "pct": 0.12761038298128025,
+      "change": 0.008500000000000618,
       "previous_close": 6.6609,
-      "quote_time": "2027-01-01 03:58:30",
+      "quote_time": "2027-01-01 05:26:10",
       "stale": false
     },
     {
@@ -109,11 +109,11 @@
       "region": "全球",
       "kind": "index",
       "role": "scored",
-      "close": 107.4402,
-      "pct": 0.4231335436382766,
-      "change": 0.4527000000000072,
+      "close": 107.4835,
+      "pct": 0.4636055613973733,
+      "change": 0.4960000000000093,
       "previous_close": 106.9875,
-      "quote_time": "2027-01-01 03:58:32",
+      "quote_time": "2027-01-01 05:26:42",
       "stale": false
     },
     {
@@ -122,11 +122,11 @@
       "region": "全球商品",
       "kind": "future",
       "role": "context",
-      "close": 3590.87,
-      "pct": 1.6207267376047163,
-      "change": 57.26999999999998,
+      "close": 3589.9,
+      "pct": 1.5932759791713824,
+      "change": 56.30000000000018,
       "previous_close": 3533.6,
-      "quote_time": "2027-01-01 03:58:01",
+      "quote_time": "2027-01-01 05:26:41",
       "stale": false
     },
     {
@@ -135,18 +135,18 @@
       "region": "全球商品",
       "kind": "future",
       "role": "context",
-      "close": 80.74,
-      "pct": 5.735987427972744,
-      "change": 4.3799999999999955,
+      "close": 80.697,
+      "pct": 5.679675222629643,
+      "change": 4.337000000000003,
       "previous_close": 76.36,
-      "quote_time": "2027-01-01 03:58:29",
+      "quote_time": "2027-01-01 05:26:36",
       "stale": false
     }
   ],
   "macro": {
     "vix": {
       "date": "2027-01-01",
-      "value": 18.13,
+      "value": 17.68,
       "source": "新浪",
       "stale": false
     },

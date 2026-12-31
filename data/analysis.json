@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01 03:58",
-  "score": 7,
+  "generated_at": "2027-01-01 05:26",
+  "score": 10,
   "stance": "谨慎偏多",
   "color": "#e05a47",
   "confidence": "高",
@@ -27,25 +27,25 @@
     },
     {
       "label": "外围股市",
-      "value": "6 个市场均值 -0.54%",
-      "contribution": -3.8,
+      "value": "6 个市场均值 -0.42%",
+      "contribution": -3.0,
       "note": "衡量隔夜风险偏好共振"
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 -0.44%",
-      "contribution": -2.6,
+      "value": "富时 A50 -0.39%",
+      "contribution": -2.4,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6686 (+0.12%) / DXY 107.44 (+0.42%)",
-      "contribution": -3.5,
+      "value": "USD/CNH 6.6694 (+0.13%) / DXY 107.48 (+0.46%)",
+      "contribution": -3.8,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
       "label": "波动压力",
-      "value": "VIX 18.13",
+      "value": "VIX 17.68",
       "contribution": 0,
       "note": "VIX 越高，全球避险需求通常越强"
     },
@@ -57,8 +57,8 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 1 / 风险词 3",
-      "contribution": -4,
+      "value": "正向词 1 / 风险词 2",
+      "contribution": -2,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
@@ -67,8 +67,8 @@
   ],
   "news_tone": {
     "positive_hits": 1,
-    "negative_hits": 3,
-    "score": -4
+    "negative_hits": 2,
+    "score": -2
   },
   "news": [
     {
@@ -88,12 +88,6 @@
       "source": "TradingView",
       "published": "Thu, 31 Dec 2026 12:32:19 GMT",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5cHhLRHFTSFhHdXRRY0tNUVVrX0wtUnpKVzVNbEhVX2VlZlVwMHhQZkQtSHVHbjVZLUNKM2xiSDR3SFNXZ2M1emtHV0tVcnN6YlZmTG1pYTBicEd4UXM3RDF3Nk5VaTd6Vl9j?oc=5"
-    },
-    {
-      "title": "2027年市场展望：国会换届、地缘风险与全球资产定价的关键变量",
-      "source": "富途牛牛",
-      "published": "Thu, 31 Dec 2026 13:38:28 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOWVHd1NpYVN6VDZsMUJvSi10UmRxb0VHQmFBSllqRUFXcVdlM1BNOWxxR3d6b3F5aUJJWWF3WENEaV80N2RnNnBIUHhRNTR5bHFmemVnUGNmTEE5QU11N2FiR3RfeF9EcWJOVjRVU0l6MFQ1QmY2QkMyVTNaUG1GRHFTZDQ2dlBmYVF3OElkUjBHRGx2NmNpSkxzTDVoMXQyWnZ1Sk1yNFRyTmZ6RW9IOXBSdS04UlhZR3lZ?oc=5"
     },
     {
       "title": "波场TRON行业周报：圣诞行情暂缓市场跌势，量子威胁下降BTC冲击5万美元大关",
@@ -137,13 +131,13 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "107.44 / +0.42%",
+          "value": "107.48 / +0.46%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6686 / +0.12%",
+          "value": "6.6694 / +0.13%",
           "state": "fresh"
         }
       ],
@@ -171,19 +165,19 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "107.44 / +0.42%",
+          "value": "107.48 / +0.46%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6686 / +0.12%",
+          "value": "6.6694 / +0.13%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,818.92 / -0.44%",
+          "value": "12,824.20 / -0.39%",
           "state": "fresh"
         }
       ],
@@ -211,13 +205,13 @@
         {
           "code": "NDX",
           "label": "纳斯达克",
-          "value": "24,434.28 / -1.20%",
+          "value": "24,493.17 / -0.96%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,818.92 / -0.44%",
+          "value": "12,824.20 / -0.39%",
           "state": "fresh"
         },
         {
@@ -251,13 +245,13 @@
         {
           "code": "WTI",
           "label": "原油",
-          "value": "80.74 / +5.74%",
+          "value": "80.70 / +5.68%",
           "state": "fresh"
         },
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,590.87 / +1.62%",
+          "value": "3,589.90 / +1.59%",
           "state": "fresh"
         },
         {
@@ -278,41 +272,6 @@
           "title": "从5600美元到3500美元 黄金的2026换了“剧本”",
           "source": "温州新闻网",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRQlNtWDctWmJyVlN1SzJkMFBfeU9FMXFScXJWQjczLXZZNnlTaEphQ3JINGpsZmFNYVJ4YTVpc2NkT1c5TjFxTWdCQm9CVG91NmZwby1KYkhKbnloSVM2SmowazN0ZkdJcHc?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "geopolitics",
-      "label": "地缘与贸易",
-      "headline_count": 1,
-      "macro_path": "地缘风险 → 油金与波动率 → 通胀预期和风险偏好",
-      "a_share_lens": "黄金、能源、军工、航运与出口链风险敞口",
-      "watch": [
-        {
-          "code": "VIX",
-          "label": "VIX",
-          "value": "18.13",
-          "state": "fresh"
-        },
-        {
-          "code": "GOLD",
-          "label": "黄金",
-          "value": "3,590.87 / +1.62%",
-          "state": "fresh"
-        },
-        {
-          "code": "WTI",
-          "label": "原油",
-          "value": "80.74 / +5.74%",
-          "state": "fresh"
-        }
-      ],
-      "invalidation": "失效条件：若 VIX、黄金和原油没有共振，事件尚未形成可交易的跨资产冲击。",
-      "headlines": [
-        {
-          "title": "2027年市场展望：国会换届、地缘风险与全球资产定价的关键变量",
-          "source": "富途牛牛",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOWVHd1NpYVN6VDZsMUJvSi10UmRxb0VHQmFBSllqRUFXcVdlM1BNOWxxR3d6b3F5aUJJWWF3WENEaV80N2RnNnBIUHhRNTR5bHFmemVnUGNmTEE5QU11N2FiR3RfeF9EcWJOVjRVU0l6MFQ1QmY2QkMyVTNaUG1GRHFTZDQ2dlBmYVF3OElkUjBHRGx2NmNpSkxzTDVoMXQyWnZ1Sk1yNFRyTmZ6RW9IOXBSdS04UlhZR3lZ?oc=5"
         }
       ]
     }
