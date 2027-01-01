@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01 06:48",
+  "generated_at": "2027-01-01 10:43",
   "markets": [
     {
       "code": "SPX",
@@ -96,11 +96,11 @@
       "region": "中国离岸",
       "kind": "fx",
       "role": "scored",
-      "close": 6.6691,
-      "pct": 0.0,
-      "change": 0.0,
+      "close": 6.6683,
+      "pct": -0.011995621598115402,
+      "change": -0.0007999999999999119,
       "previous_close": 6.6691,
-      "quote_time": "2027-01-01 06:41:05",
+      "quote_time": "2027-01-01 10:41:33",
       "stale": false
     },
     {
@@ -109,11 +109,11 @@
       "region": "全球",
       "kind": "index",
       "role": "scored",
-      "close": 107.4611,
-      "pct": -0.011444692361084474,
-      "change": -0.012299999999996203,
+      "close": 107.455,
+      "pct": -0.017120515401947145,
+      "change": -0.01839999999999975,
       "previous_close": 107.4734,
-      "quote_time": "2027-01-01 06:21:40",
+      "quote_time": "2027-01-01 08:00:01",
       "stale": false
     },
     {
@@ -152,7 +152,7 @@
     },
     "us10y": {
       "date": "2026-12-31",
-      "value": 5.066,
+      "value": 5.206,
       "source": "新浪",
       "stale": false
     }
