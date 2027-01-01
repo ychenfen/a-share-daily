@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02 05:43",
-  "score": 14,
+  "generated_at": "2027-01-02 06:51",
+  "score": 16,
   "stance": "谨慎偏多",
   "color": "#e05a47",
   "confidence": "高",
@@ -57,8 +57,8 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 2 / 风险词 3",
-      "contribution": -2,
+      "value": "正向词 2 / 风险词 2",
+      "contribution": 0,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
@@ -67,8 +67,8 @@
   ],
   "news_tone": {
     "positive_hits": 2,
-    "negative_hits": 3,
-    "score": -2
+    "negative_hits": 2,
+    "score": 0
   },
   "news": [
     {
@@ -76,18 +76,6 @@
       "source": "Moomoo",
       "published": "Fri, 01 Jan 2027 19:38:14 GMT",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xelMxSHVOSk1wa3Zac1M3UkRhdXp4eWRRTVJhYktEZnRWUVEyUVNHVzV1QUhZdHltX3Z2cmFmcXBCb09MaTdPWHBZc3FfOWwwNUgzcmhuX19MVVIt?oc=5"
-    },
-    {
-      "title": "美联储，加息大消息！美债收益率站上5%！华尔街大佬喊话美联储：别重蹈十年前的覆辙",
-      "source": "搜狐网",
-      "published": "Fri, 01 Jan 2027 05:09:32 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pX3V3aXp0QTMxTk15SUQ2VGx5UW1RTnFIWDVoelRtZzdvNmU0TFlCbktOdUtJTEVYMHhqUTFLUG9kenRJSkJFU2U2cVlNb2lreXAw?oc=5"
-    },
-    {
-      "title": "跌宕起伏的2026--一文回顾过去12个月海外市场发生了什么？",
-      "source": "富途牛牛",
-      "published": "Fri, 01 Jan 2027 08:14:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2FiZWJjUVVyaEFTWFlvVXIzV0FIdkx3U3E5bElXc3kzRHNQTGphbXRZOW5VdkozQkdiemNqYzdxbDNOOC0wb2dSR0ptSTV2cnFteG13djhfZUtlZFZESWx6ejF0ZzY1cVNUZHJFYWlELWNwOUlaYjRaSlBuSWRxLW5PaVU1WDhfT0JwT2Jlc0R4cUM2NjZHbWI1MG4?oc=5"
     },
     {
       "title": "看着2026 年黄金跌了20%，回顾这40 年全是红盘|凯文沃什|美联储|黄金_新浪新闻",
@@ -112,13 +100,19 @@
       "source": "新浪财经",
       "published": "Fri, 01 Jan 2027 07:09:38 GMT",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jWnhPbElUOTRSTlBCX3cyRDd0ejI5SDBfampFclFTbzg3YVZsekx2Ykx5SDZtclBfM2lMd0gwZmlSUzFkenJjNHVfM0k5SVpQMURfNVVqVUh5eGxfelJuN1NfZElwZjhGeEpwYkZTQQ?oc=5"
+    },
+    {
+      "title": "跌宕起伏的2026--一文回顾过去12个月海外市场发生了什么？",
+      "source": "富途牛牛",
+      "published": "Fri, 01 Jan 2027 08:14:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2FiZWJjUVVyaEFTWFlvVXIzV0FIdkx3U3E5bElXc3kzRHNQTGphbXRZOW5VdkozQkdiemNqYzdxbDNOOC0wb2dSR0ptSTV2cnFteG13djhfZUtlZFZESWx6ejF0ZzY1cVNUZHJFYWlELWNwOUlaYjRaSlBuSWRxLW5PaVU1WDhfT0JwT2Jlc0R4cUM2NjZHbWI1MG4?oc=5"
     }
   ],
   "events": [
     {
       "key": "central_bank",
       "label": "央行与利率",
-      "headline_count": 6,
+      "headline_count": 5,
       "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
       "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
       "watch": [
@@ -149,9 +143,9 @@
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xelMxSHVOSk1wa3Zac1M3UkRhdXp4eWRRTVJhYktEZnRWUVEyUVNHVzV1QUhZdHltX3Z2cmFmcXBCb09MaTdPWHBZc3FfOWwwNUgzcmhuX19MVVIt?oc=5"
         },
         {
-          "title": "美联储，加息大消息！美债收益率站上5%！华尔街大佬喊话美联储：别重蹈十年前的覆辙",
-          "source": "搜狐网",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pX3V3aXp0QTMxTk15SUQ2VGx5UW1RTnFIWDVoelRtZzdvNmU0TFlCbktOdUtJTEVYMHhqUTFLUG9kenRJSkJFU2U2cVlNb2lreXAw?oc=5"
+          "title": "看着2026 年黄金跌了20%，回顾这40 年全是红盘|凯文沃什|美联储|黄金_新浪新闻",
+          "source": "新浪网",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GRGdVc2RiODdzRUpiVGNIX0tJcUdtX0RuUER4V1laLUNPMFBzbk4yWVBsMmhyRzJXd0N3M0pCTmo5QzY0MGFsUjFGYklEc05XTVpzR285M2hzOFJ1YXEzejRIMA?oc=5"
         }
       ]
     },
