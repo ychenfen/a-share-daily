@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01 23:46",
+  "generated_at": "2027-01-02 04:02",
   "score": 16,
   "stance": "谨慎偏多",
   "color": "#e05a47",
@@ -84,6 +84,12 @@
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2FiZWJjUVVyaEFTWFlvVXIzV0FIdkx3U3E5bElXc3kzRHNQTGphbXRZOW5VdkozQkdiemNqYzdxbDNOOC0wb2dSR0ptSTV2cnFteG13djhfZUtlZFZESWx6ejF0ZzY1cVNUZHJFYWlELWNwOUlaYjRaSlBuSWRxLW5PaVU1WDhfT0JwT2Jlc0R4cUM2NjZHbWI1MG4?oc=5"
     },
     {
+      "title": "看着2026 年黄金跌了20%，回顾这40 年全是红盘|凯文沃什|美联储|黄金_新浪新闻",
+      "source": "新浪网",
+      "published": "Fri, 01 Jan 2027 13:57:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GRGdVc2RiODdzRUpiVGNIX0tJcUdtX0RuUER4V1laLUNPMFBzbk4yWVBsMmhyRzJXd0N3M0pCTmo5QzY0MGFsUjFGYklEc05XTVpzR285M2hzOFJ1YXEzejRIMA?oc=5"
+    },
+    {
       "title": "长江证券：黄金牛市尚未终结，2027年一季度或筑底，布局不必等美联储降息-yeeyi",
       "source": "yeeyi",
       "published": "Fri, 01 Jan 2027 00:38:47 GMT",
@@ -94,7 +100,7 @@
     {
       "key": "central_bank",
       "label": "央行与利率",
-      "headline_count": 2,
+      "headline_count": 3,
       "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
       "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
       "watch": [
@@ -123,6 +129,46 @@
           "title": "战火、AI黑客以及大国科技博弈！2027年三大风险压顶美股，“美联储兜底”信仰恐遭颠覆",
           "source": "新浪财经",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jWnhPbElUOTRSTlBCX3cyRDd0ejI5SDBfampFclFTbzg3YVZsekx2Ykx5SDZtclBfM2lMd0gwZmlSUzFkenJjNHVfM0k5SVpQMURfNVVqVUh5eGxfelJuN1NfZElwZjhGeEpwYkZTQQ?oc=5"
+        },
+        {
+          "title": "看着2026 年黄金跌了20%，回顾这40 年全是红盘|凯文沃什|美联储|黄金_新浪新闻",
+          "source": "新浪网",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GRGdVc2RiODdzRUpiVGNIX0tJcUdtX0RuUER4V1laLUNPMFBzbk4yWVBsMmhyRzJXd0N3M0pCTmo5QzY0MGFsUjFGYklEc05XTVpzR285M2hzOFJ1YXEzejRIMA?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "commodities",
+      "label": "商品与成本",
+      "headline_count": 2,
+      "macro_path": "商品价格 → 输入成本与通胀预期 → 企业利润分配",
+      "a_share_lens": "能源、化工、有色、航空运输与中下游成本敏感行业",
+      "watch": [
+        {
+          "code": "WTI",
+          "label": "原油",
+          "value": "80.74 / +5.74%",
+          "state": "fresh"
+        },
+        {
+          "code": "GOLD",
+          "label": "黄金",
+          "value": "3,590.27 / +1.60%",
+          "state": "fresh"
+        },
+        {
+          "code": "US10Y",
+          "label": "美债10Y",
+          "value": "5.21%",
+          "state": "fresh"
+        }
+      ],
+      "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
+      "headlines": [
+        {
+          "title": "看着2026 年黄金跌了20%，回顾这40 年全是红盘|凯文沃什|美联储|黄金_新浪新闻",
+          "source": "新浪网",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GRGdVc2RiODdzRUpiVGNIX0tJcUdtX0RuUER4V1laLUNPMFBzbk4yWVBsMmhyRzJXd0N3M0pCTmo5QzY0MGFsUjFGYklEc05XTVpzR285M2hzOFJ1YXEzejRIMA?oc=5"
         },
         {
           "title": "长江证券：黄金牛市尚未终结，2027年一季度或筑底，布局不必等美联储降息-yeeyi",
@@ -163,41 +209,6 @@
           "title": "战火、AI黑客以及大国科技博弈！2027年三大风险压顶美股，“美联储兜底”信仰恐遭颠覆",
           "source": "新浪财经",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jWnhPbElUOTRSTlBCX3cyRDd0ejI5SDBfampFclFTbzg3YVZsekx2Ykx5SDZtclBfM2lMd0gwZmlSUzFkenJjNHVfM0k5SVpQMURfNVVqVUh5eGxfelJuN1NfZElwZjhGeEpwYkZTQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "commodities",
-      "label": "商品与成本",
-      "headline_count": 1,
-      "macro_path": "商品价格 → 输入成本与通胀预期 → 企业利润分配",
-      "a_share_lens": "能源、化工、有色、航空运输与中下游成本敏感行业",
-      "watch": [
-        {
-          "code": "WTI",
-          "label": "原油",
-          "value": "80.74 / +5.74%",
-          "state": "fresh"
-        },
-        {
-          "code": "GOLD",
-          "label": "黄金",
-          "value": "3,590.27 / +1.60%",
-          "state": "fresh"
-        },
-        {
-          "code": "US10Y",
-          "label": "美债10Y",
-          "value": "5.21%",
-          "state": "fresh"
-        }
-      ],
-      "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
-      "headlines": [
-        {
-          "title": "长江证券：黄金牛市尚未终结，2027年一季度或筑底，布局不必等美联储降息-yeeyi",
-          "source": "yeeyi",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qdFZQdHczRUtRUFp4dExlTG1LMVd2TWM5Z3U1RTFTUmRyV0szMXo0Nko0am1aQlZ3NG5VTWV2ZUJqRzZGTkVhV2RoczZsMUNuZ2h0Uk5n?oc=5"
         }
       ]
     }
