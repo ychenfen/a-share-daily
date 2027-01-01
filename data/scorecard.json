@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01 17:36",
+  "generated_at": "2027-01-01 19:44",
   "method": "每个交易日只取当天 9:15 以前最后记下的一条，和当天上证涨跌对答案；收盘后才记下的不算预测，也不使用回填的全球与新闻数据。",
   "verdict": "60 个有方向的交易日猜对 26 个（43.3%），和抛硬币分不开：这个分数只描述当下，不能当预测用。",
   "status": "ready",
@@ -42,21 +42,21 @@
     }
   ],
   "current": {
-    "captured_at": "2027-01-01 17:36",
+    "captured_at": "2027-01-01 19:44",
     "slot": "night",
     "for_date": null,
-    "score": "14",
+    "score": "16",
     "stance": "谨慎偏多",
     "confidence": "高",
     "health": "fresh"
   },
   "recent": [
     {
-      "captured_at": "2027-01-01 17:36",
+      "captured_at": "2027-01-01 19:44",
       "slot": "night",
       "signal_date": "2027-01-01",
       "market_asof_date": "2026-12-31",
-      "score": "14",
+      "score": "16",
       "stance": "谨慎偏多",
       "confidence": "高",
       "sh_close": "3610.97",
