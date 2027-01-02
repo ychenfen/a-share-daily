@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02 06:51",
+  "generated_at": "2027-01-02 10:41",
   "status": {
     "schema_version": 1,
-    "checked_at": "2027-01-02 06:51",
-    "planned_at": "01:30",
-    "delay_minutes": 321,
-    "slot": "overnight",
-    "slot_label": "外围收盘",
+    "checked_at": "2027-01-02 10:41",
+    "planned_at": "06:15",
+    "delay_minutes": 266,
+    "slot": "night",
+    "slot_label": "夜间校验",
     "target_date": "2026-12-31",
     "market_data_date": "2026-12-31",
     "market_data_time": "2026-12-31 16:14:27",
     "market_state": "non_trading",
-    "pulse_updated": false,
+    "pulse_updated": true,
     "daily_updated": true,
     "daily_file": "data/2026.csv",
     "message": "2026-12-31 收盘数据已复核"
   },
   "global": {
     "schema_version": 1,
-    "generated_at": "2027-01-02 06:51",
+    "generated_at": "2027-01-02 10:41",
     "markets": [
       {
         "code": "SPX",
@@ -202,7 +202,7 @@
   },
   "analysis": {
     "schema_version": 1,
-    "generated_at": "2027-01-02 06:51",
+    "generated_at": "2027-01-02 10:41",
     "score": 16,
     "stance": "谨慎偏多",
     "color": "#e05a47",
@@ -259,7 +259,7 @@
       },
       {
         "label": "新闻语气",
-        "value": "正向词 2 / 风险词 2",
+        "value": "正向词 1 / 风险词 1",
         "contribution": 0,
         "note": "标题关键词只做低权重提示，不代替事实核验"
       }
@@ -268,8 +268,8 @@
       "保留进攻观察清单，同时以市场宽度和外围指数是否续强作为确认条件。"
     ],
     "news_tone": {
-      "positive_hits": 2,
-      "negative_hits": 2,
+      "positive_hits": 1,
+      "negative_hits": 1,
       "score": 0
     },
     "news": [
@@ -280,41 +280,35 @@
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xelMxSHVOSk1wa3Zac1M3UkRhdXp4eWRRTVJhYktEZnRWUVEyUVNHVzV1QUhZdHltX3Z2cmFmcXBCb09MaTdPWHBZc3FfOWwwNUgzcmhuX19MVVIt?oc=5"
       },
       {
-        "title": "看着2026 年黄金跌了20%，回顾这40 年全是红盘|凯文沃什|美联储|黄金_新浪新闻",
-        "source": "新浪网",
-        "published": "Fri, 01 Jan 2027 13:57:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GRGdVc2RiODdzRUpiVGNIX0tJcUdtX0RuUER4V1laLUNPMFBzbk4yWVBsMmhyRzJXd0N3M0pCTmo5QzY0MGFsUjFGYklEc05XTVpzR285M2hzOFJ1YXEzejRIMA?oc=5"
-      },
-      {
-        "title": "全球央行集体“叛变”：2026，降息梦碎的加息年！",
+        "title": "跌宕起伏的2026--一文回顾过去12个月海外市场发生了什么？",
         "source": "富途牛牛",
-        "published": "Fri, 01 Jan 2027 02:31:20 GMT",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ2dMQ2c0TGlvUnZwY0JRUHl1dlJZc2hDYjRnM3A4Ym9yV2Z4U19HVmloUnNxWnhZN2lRcXNOQUIzTzVGN3llZU05WG5yUWRkbFU3SnVkZjNwVFpWYjJqTHNvMVQ3dV81Q2FBSnpzTU9iUHU3TGJ3ZXJzYk5qOTM0RmVFWGRVRkpROGY0ZEpXVGk0SHgyVmhvOUx0TUIydw?oc=5"
+        "published": "Fri, 01 Jan 2027 08:14:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2FiZWJjUVVyaEFTWFlvVXIzV0FIdkx3U3E5bElXc3kzRHNQTGphbXRZOW5VdkozQkdiemNqYzdxbDNOOC0wb2dSR0ptSTV2cnFteG13djhfZUtlZFZESWx6ejF0ZzY1cVNUZHJFYWlELWNwOUlaYjRaSlBuSWRxLW5PaVU1WDhfT0JwT2Jlc0R4cUM2NjZHbWI1MG4?oc=5"
       },
       {
         "title": "长江证券：黄金牛市尚未终结，2027年一季度或筑底，布局不必等美联储降息-yeeyi",
         "source": "yeeyi",
-        "published": "Fri, 01 Jan 2027 00:38:47 GMT",
+        "published": "Fri, 01 Jan 2027 22:22:53 GMT",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qdFZQdHczRUtRUFp4dExlTG1LMVd2TWM5Z3U1RTFTUmRyV0szMXo0Nko0am1aQlZ3NG5VTWV2ZUJqRzZGTkVhV2RoczZsMUNuZ2h0Uk5n?oc=5"
+      },
+      {
+        "title": "华创证券：2026年全球十大投资主线_市场分析",
+        "source": "中金在线",
+        "published": "Sat, 02 Jan 2027 00:53:06 GMT",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95NWZKR1Y3YUtGaE5KZlpQR1hXQ1R1dHNQNUkwR3JUUHlmeGJLYWQwOXZyN3hibnowUmU3d0VMS3pUelkyaWpaVEZIM0JDT0N6dm9pOTZoUU5xRTE1T0psNWZ5S3Y5QlJ5MDBhMGdyUQ?oc=5"
       },
       {
         "title": "战火、AI黑客以及大国科技博弈！2027年三大风险压顶美股，“美联储兜底”信仰恐遭颠覆",
         "source": "新浪财经",
         "published": "Fri, 01 Jan 2027 07:09:38 GMT",
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jWnhPbElUOTRSTlBCX3cyRDd0ejI5SDBfampFclFTbzg3YVZsekx2Ykx5SDZtclBfM2lMd0gwZmlSUzFkenJjNHVfM0k5SVpQMURfNVVqVUh5eGxfelJuN1NfZElwZjhGeEpwYkZTQQ?oc=5"
-      },
-      {
-        "title": "跌宕起伏的2026--一文回顾过去12个月海外市场发生了什么？",
-        "source": "富途牛牛",
-        "published": "Fri, 01 Jan 2027 08:14:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2FiZWJjUVVyaEFTWFlvVXIzV0FIdkx3U3E5bElXc3kzRHNQTGphbXRZOW5VdkozQkdiemNqYzdxbDNOOC0wb2dSR0ptSTV2cnFteG13djhfZUtlZFZESWx6ejF0ZzY1cVNUZHJFYWlELWNwOUlaYjRaSlBuSWRxLW5PaVU1WDhfT0JwT2Jlc0R4cUM2NjZHbWI1MG4?oc=5"
       }
     ],
     "events": [
       {
         "key": "central_bank",
         "label": "央行与利率",
-        "headline_count": 5,
+        "headline_count": 3,
         "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
         "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
         "watch": [
@@ -345,16 +339,16 @@
             "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xelMxSHVOSk1wa3Zac1M3UkRhdXp4eWRRTVJhYktEZnRWUVEyUVNHVzV1QUhZdHltX3Z2cmFmcXBCb09MaTdPWHBZc3FfOWwwNUgzcmhuX19MVVIt?oc=5"
           },
           {
-            "title": "看着2026 年黄金跌了20%，回顾这40 年全是红盘|凯文沃什|美联储|黄金_新浪新闻",
-            "source": "新浪网",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GRGdVc2RiODdzRUpiVGNIX0tJcUdtX0RuUER4V1laLUNPMFBzbk4yWVBsMmhyRzJXd0N3M0pCTmo5QzY0MGFsUjFGYklEc05XTVpzR285M2hzOFJ1YXEzejRIMA?oc=5"
+            "title": "长江证券：黄金牛市尚未终结，2027年一季度或筑底，布局不必等美联储降息-yeeyi",
+            "source": "yeeyi",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qdFZQdHczRUtRUFp4dExlTG1LMVd2TWM5Z3U1RTFTUmRyV0szMXo0Nko0am1aQlZ3NG5VTWV2ZUJqRzZGTkVhV2RoczZsMUNuZ2h0Uk5n?oc=5"
           }
         ]
       },
       {
         "key": "commodities",
         "label": "商品与成本",
-        "headline_count": 3,
+        "headline_count": 2,
         "macro_path": "商品价格 → 输入成本与通胀预期 → 企业利润分配",
         "a_share_lens": "能源、化工、有色、航空运输与中下游成本敏感行业",
         "watch": [
@@ -385,9 +379,9 @@
             "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xelMxSHVOSk1wa3Zac1M3UkRhdXp4eWRRTVJhYktEZnRWUVEyUVNHVzV1QUhZdHltX3Z2cmFmcXBCb09MaTdPWHBZc3FfOWwwNUgzcmhuX19MVVIt?oc=5"
           },
           {
-            "title": "看着2026 年黄金跌了20%，回顾这40 年全是红盘|凯文沃什|美联储|黄金_新浪新闻",
-            "source": "新浪网",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GRGdVc2RiODdzRUpiVGNIX0tJcUdtX0RuUER4V1laLUNPMFBzbk4yWVBsMmhyRzJXd0N3M0pCTmo5QzY0MGFsUjFGYklEc05XTVpzR285M2hzOFJ1YXEzejRIMA?oc=5"
+            "title": "长江证券：黄金牛市尚未终结，2027年一季度或筑底，布局不必等美联储降息-yeeyi",
+            "source": "yeeyi",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qdFZQdHczRUtRUFp4dExlTG1LMVd2TWM5Z3U1RTFTUmRyV0szMXo0Nko0am1aQlZ3NG5VTWV2ZUJqRzZGTkVhV2RoczZsMUNuZ2h0Uk5n?oc=5"
           }
         ]
       },
@@ -467,7 +461,7 @@
   },
   "scorecard": {
     "schema_version": 1,
-    "generated_at": "2027-01-02 06:51",
+    "generated_at": "2027-01-02 10:41",
     "method": "每个交易日只取当天 9:15 以前最后记下的一条，和当天上证涨跌对答案；收盘后才记下的不算预测，也不使用回填的全球与新闻数据。",
     "verdict": "60 个有方向的交易日猜对 26 个（43.3%），和抛硬币分不开：这个分数只描述当下，不能当预测用。",
     "status": "ready",
@@ -509,8 +503,8 @@
       }
     ],
     "current": {
-      "captured_at": "2027-01-02 06:51",
-      "slot": "overnight",
+      "captured_at": "2027-01-02 10:41",
+      "slot": "night",
       "for_date": null,
       "score": "16",
       "stance": "谨慎偏多",
@@ -519,8 +513,8 @@
     },
     "recent": [
       {
-        "captured_at": "2027-01-02 06:51",
-        "slot": "overnight",
+        "captured_at": "2027-01-02 10:41",
+        "slot": "night",
         "signal_date": "2027-01-02",
         "market_asof_date": "2026-12-31",
         "score": "16",
@@ -1086,7 +1080,7 @@
     }
   },
   "latest_pulse": {
-    "captured_at": "2027-01-02 04:01",
+    "captured_at": "2027-01-02 10:41",
     "slot": "night",
     "date": "2026-12-31",
     "上证指数_close": "3610.97",
