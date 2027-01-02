@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02 18:44",
+  "generated_at": "2027-01-02 22:24",
   "status": {
     "schema_version": 1,
-    "checked_at": "2027-01-02 18:44",
-    "planned_at": "11:35",
-    "delay_minutes": 429,
+    "checked_at": "2027-01-02 22:24",
+    "planned_at": "15:10",
+    "delay_minutes": 434,
     "slot": "night",
     "slot_label": "夜间校验",
     "target_date": "2026-12-31",
@@ -19,7 +19,7 @@
   },
   "global": {
     "schema_version": 1,
-    "generated_at": "2027-01-02 18:44",
+    "generated_at": "2027-01-02 22:24",
     "markets": [
       {
         "code": "SPX",
@@ -202,7 +202,7 @@
   },
   "analysis": {
     "schema_version": 1,
-    "generated_at": "2027-01-02 18:44",
+    "generated_at": "2027-01-02 22:24",
     "score": 16,
     "stance": "谨慎偏多",
     "color": "#e05a47",
@@ -290,6 +290,12 @@
         "source": "Moomoo",
         "published": "Fri, 01 Jan 2027 19:38:14 GMT",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xelMxSHVOSk1wa3Zac1M3UkRhdXp4eWRRTVJhYktEZnRWUVEyUVNHVzV1QUhZdHltX3Z2cmFmcXBCb09MaTdPWHBZc3FfOWwwNUgzcmhuX19MVVIt?oc=5"
+      },
+      {
+        "title": "一周展望：美以突袭伊朗将引爆市场连锁反应，特朗普在华盛顿也有一场硬仗",
+        "source": "富途牛牛",
+        "published": "Sat, 02 Jan 2027 12:05:12 GMT",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSWd4S3NucU9JbzRIUnFNc0dCb3BVOTB5TUx1X0E0bHk2ZUhJREdLcXUxczYwQVQwOVdEMnM3TmdjQlZtNmlNTHFFZXZfekJXRDhad1E2VXF6LXJCMmFYb19aUy1DMDREQVlhblVUSUQ0R3c5eVd6ZWhZZXFLd3FlT1kxMnJHTjhMWldsaEJyRUdaTjM2NjQ2V0xvUS1uemM?oc=5"
       },
       {
         "title": "波场TRON行业周报：圣诞行情暂缓市场跌势，量子威胁下降BTC冲击5万美元大关",
@@ -420,7 +426,7 @@
   },
   "scorecard": {
     "schema_version": 1,
-    "generated_at": "2027-01-02 18:44",
+    "generated_at": "2027-01-02 22:24",
     "method": "每个交易日只取当天 9:15 以前最后记下的一条，和当天上证涨跌对答案；收盘后才记下的不算预测，也不使用回填的全球与新闻数据。",
     "verdict": "60 个有方向的交易日猜对 26 个（43.3%），和抛硬币分不开：这个分数只描述当下，不能当预测用。",
     "status": "ready",
@@ -462,7 +468,7 @@
       }
     ],
     "current": {
-      "captured_at": "2027-01-02 18:44",
+      "captured_at": "2027-01-02 22:24",
       "slot": "night",
       "for_date": null,
       "score": "16",
@@ -472,7 +478,7 @@
     },
     "recent": [
       {
-        "captured_at": "2027-01-02 18:44",
+        "captured_at": "2027-01-02 22:24",
         "slot": "night",
         "signal_date": "2027-01-02",
         "market_asof_date": "2026-12-31",
@@ -1039,7 +1045,7 @@
     }
   },
   "latest_pulse": {
-    "captured_at": "2027-01-02 18:44",
+    "captured_at": "2027-01-02 22:24",
     "slot": "night",
     "date": "2026-12-31",
     "上证指数_close": "3610.97",

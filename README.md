@@ -19,7 +19,7 @@
 <a href="https://ychenfen.github.io/a-share-daily/"><img alt="A-Share Pulse 市场天气台" src="assets/social-preview.png"></a>
 
 > [!NOTE]
-> **⚪ 休市 / 未开盘** · 2026-12-31 收盘数据已复核 · 最后检查 `2027-01-02 18:44`（北京时间）
+> **⚪ 休市 / 未开盘** · 2026-12-31 收盘数据已复核 · 最后检查 `2027-01-02 22:24`（北京时间）
 
 [🌐 在线大屏](https://ychenfen.github.io/a-share-daily/) · [一键生成自己的版本](https://github.com/ychenfen/a-share-daily/generate) · [最新 JSON](data/latest.json) · [运行状态](data/status.json) · [完整历史](data/) · [数据字典](docs/DATA_SCHEMA.md) · [自动任务](https://github.com/ychenfen/a-share-daily/actions) · [讨论区](https://github.com/ychenfen/a-share-daily/discussions) · [路线图](ROADMAP.md) · [参与贡献](CONTRIBUTING.md)
 
@@ -110,6 +110,7 @@
 - [美以突袭伊朗引爆新年首战！链上原油合约飙涨逾7% 全球市场紧盯周一开盘_滚动新闻_财经](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TQ2lLdjBwQVc3QWYtTkdqNlNKaXZpb0EybUZNYmw3QlNzTzVJbWRQY2d6Qy1iLW9YV0xtX0VMVHRyeU9VdGpVbHVZR1FVT2M5ZzV2b3VTcGc2SlM1b3dOTg?oc=5) · 证券之星
 - [华创证券：2026年全球十大投资主线_市场分析](https://news.google.com/rss/articles/CBMib0FVX3lxTE95NWZKR1Y3YUtGaE5KZlpQR1hXQ1R1dHNQNUkwR3JUUHlmeGJLYWQwOXZyN3hibnowUmU3d0VMS3pUelkyaWpaVEZIM0JDT0N6dm9pOTZoUU5xRTE1T0psNWZ5S3Y5QlJ5MDBhMGdyUQ?oc=5) · 中金在线
 - [黄金回升至3560美元附近，美联储纪要偏鹰与年末流动性切换角力](https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xelMxSHVOSk1wa3Zac1M3UkRhdXp4eWRRTVJhYktEZnRWUVEyUVNHVzV1QUhZdHltX3Z2cmFmcXBCb09MaTdPWHBZc3FfOWwwNUgzcmhuX19MVVIt?oc=5) · Moomoo
+- [一周展望：美以突袭伊朗将引爆市场连锁反应，特朗普在华盛顿也有一场硬仗](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSWd4S3NucU9JbzRIUnFNc0dCb3BVOTB5TUx1X0E0bHk2ZUhJREdLcXUxczYwQVQwOVdEMnM3TmdjQlZtNmlNTHFFZXZfekJXRDhad1E2VXF6LXJCMmFYb19aUy1DMDREQVlhblVUSUQ0R3c5eVd6ZWhZZXFLd3FlT1kxMnJHTjhMWldsaEJyRUdaTjM2NjQ2V0xvUS1uemM?oc=5) · 富途牛牛
 - [波场TRON行业周报：圣诞行情暂缓市场跌势，量子威胁下降BTC冲击5万美元大关](https://news.google.com/rss/articles/CBMif0FVX3lxTE9zSWtmY2VrS2ZzSGdpa25xWnQtNUE3WjVBQm1Bd3RPMmNlenZDdXZ2WWZ0UTFvQjdveDFqb3RXeXRSQW1fYl82c2FlLUYxQkx5RXpHejNlcTJha2NGaTBXQlprMVJJY0EtUmpValFlb2t4QWNMOXNjQ1h4THRiRmc?oc=5) · PANews
 
 方法：透明规则评分：A股动量、市场宽度、短线情绪、外围股市、A50先行、美元与人民币、VIX、美债10Y和新闻标题低权重语气；黄金与原油只作背景，事件传导链不直接计分。
