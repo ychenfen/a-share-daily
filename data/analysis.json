@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02 10:41",
-  "score": 16,
+  "generated_at": "2027-01-02 16:57",
+  "score": 14,
   "stance": "谨慎偏多",
   "color": "#e05a47",
   "confidence": "高",
@@ -57,8 +57,8 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 1 / 风险词 1",
-      "contribution": 0,
+      "value": "正向词 0 / 风险词 1",
+      "contribution": -2,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
@@ -66,28 +66,22 @@
     "保留进攻观察清单，同时以市场宽度和外围指数是否续强作为确认条件。"
   ],
   "news_tone": {
-    "positive_hits": 1,
+    "positive_hits": 0,
     "negative_hits": 1,
-    "score": 0
+    "score": -2
   },
   "news": [
+    {
+      "title": "美以突袭伊朗引爆新年首战！链上原油合约飙涨逾7% 全球市场紧盯周一开盘_滚动新闻_财经",
+      "source": "证券之星",
+      "published": "Sat, 02 Jan 2027 05:34:30 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TQ2lLdjBwQVc3QWYtTkdqNlNKaXZpb0EybUZNYmw3QlNzTzVJbWRQY2d6Qy1iLW9YV0xtX0VMVHRyeU9VdGpVbHVZR1FVT2M5ZzV2b3VTcGc2SlM1b3dOTg?oc=5"
+    },
     {
       "title": "黄金回升至3560美元附近，美联储纪要偏鹰与年末流动性切换角力",
       "source": "Moomoo",
       "published": "Fri, 01 Jan 2027 19:38:14 GMT",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xelMxSHVOSk1wa3Zac1M3UkRhdXp4eWRRTVJhYktEZnRWUVEyUVNHVzV1QUhZdHltX3Z2cmFmcXBCb09MaTdPWHBZc3FfOWwwNUgzcmhuX19MVVIt?oc=5"
-    },
-    {
-      "title": "跌宕起伏的2026--一文回顾过去12个月海外市场发生了什么？",
-      "source": "富途牛牛",
-      "published": "Fri, 01 Jan 2027 08:14:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2FiZWJjUVVyaEFTWFlvVXIzV0FIdkx3U3E5bElXc3kzRHNQTGphbXRZOW5VdkozQkdiemNqYzdxbDNOOC0wb2dSR0ptSTV2cnFteG13djhfZUtlZFZESWx6ejF0ZzY1cVNUZHJFYWlELWNwOUlaYjRaSlBuSWRxLW5PaVU1WDhfT0JwT2Jlc0R4cUM2NjZHbWI1MG4?oc=5"
-    },
-    {
-      "title": "长江证券：黄金牛市尚未终结，2027年一季度或筑底，布局不必等美联储降息-yeeyi",
-      "source": "yeeyi",
-      "published": "Fri, 01 Jan 2027 22:22:53 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qdFZQdHczRUtRUFp4dExlTG1LMVd2TWM5Z3U1RTFTUmRyV0szMXo0Nko0am1aQlZ3NG5VTWV2ZUJqRzZGTkVhV2RoczZsMUNuZ2h0Uk5n?oc=5"
     },
     {
       "title": "华创证券：2026年全球十大投资主线_市场分析",
@@ -96,17 +90,23 @@
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95NWZKR1Y3YUtGaE5KZlpQR1hXQ1R1dHNQNUkwR3JUUHlmeGJLYWQwOXZyN3hibnowUmU3d0VMS3pUelkyaWpaVEZIM0JDT0N6dm9pOTZoUU5xRTE1T0psNWZ5S3Y5QlJ5MDBhMGdyUQ?oc=5"
     },
     {
-      "title": "战火、AI黑客以及大国科技博弈！2027年三大风险压顶美股，“美联储兜底”信仰恐遭颠覆",
-      "source": "新浪财经",
-      "published": "Fri, 01 Jan 2027 07:09:38 GMT",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jWnhPbElUOTRSTlBCX3cyRDd0ejI5SDBfampFclFTbzg3YVZsekx2Ykx5SDZtclBfM2lMd0gwZmlSUzFkenJjNHVfM0k5SVpQMURfNVVqVUh5eGxfelJuN1NfZElwZjhGeEpwYkZTQQ?oc=5"
+      "title": "波场TRON行业周报：圣诞行情暂缓市场跌势，量子威胁下降BTC冲击5万美元大关",
+      "source": "PANews",
+      "published": "Sat, 02 Jan 2027 03:42:14 GMT",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zSWtmY2VrS2ZzSGdpa25xWnQtNUE3WjVBQm1Bd3RPMmNlenZDdXZ2WWZ0UTFvQjdveDFqb3RXeXRSQW1fYl82c2FlLUYxQkx5RXpHejNlcTJha2NGaTBXQlprMVJJY0EtUmpValFlb2t4QWNMOXNjQ1h4THRiRmc?oc=5"
+    },
+    {
+      "title": "战火、AI黑客以及大国科技博弈！2027年三大风险压顶美股，“美联储兜底”信仰恐遭颠覆｜长桥证券",
+      "source": "Longbridge",
+      "published": "Fri, 01 Jan 2027 09:19:03 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84R3lzbllDMXM4YjNYNWlDRFRaV3hLRVJkbHhBdWhFb3BxajFSdXdkZnViS20yZ3h6bnc1WVJxUE5BRFBqbmdpbWJ4czNENGpFTDdGZ1RR?oc=5"
     }
   ],
   "events": [
     {
       "key": "central_bank",
       "label": "央行与利率",
-      "headline_count": 3,
+      "headline_count": 2,
       "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
       "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
       "watch": [
@@ -137,9 +137,9 @@
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xelMxSHVOSk1wa3Zac1M3UkRhdXp4eWRRTVJhYktEZnRWUVEyUVNHVzV1QUhZdHltX3Z2cmFmcXBCb09MaTdPWHBZc3FfOWwwNUgzcmhuX19MVVIt?oc=5"
         },
         {
-          "title": "长江证券：黄金牛市尚未终结，2027年一季度或筑底，布局不必等美联储降息-yeeyi",
-          "source": "yeeyi",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qdFZQdHczRUtRUFp4dExlTG1LMVd2TWM5Z3U1RTFTUmRyV0szMXo0Nko0am1aQlZ3NG5VTWV2ZUJqRzZGTkVhV2RoczZsMUNuZ2h0Uk5n?oc=5"
+          "title": "战火、AI黑客以及大国科技博弈！2027年三大风险压顶美股，“美联储兜底”信仰恐遭颠覆｜长桥证券",
+          "source": "Longbridge",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84R3lzbllDMXM4YjNYNWlDRFRaV3hLRVJkbHhBdWhFb3BxajFSdXdkZnViS20yZ3h6bnc1WVJxUE5BRFBqbmdpbWJ4czNENGpFTDdGZ1RR?oc=5"
         }
       ]
     },
@@ -172,14 +172,54 @@
       "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
       "headlines": [
         {
+          "title": "美以突袭伊朗引爆新年首战！链上原油合约飙涨逾7% 全球市场紧盯周一开盘_滚动新闻_财经",
+          "source": "证券之星",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TQ2lLdjBwQVc3QWYtTkdqNlNKaXZpb0EybUZNYmw3QlNzTzVJbWRQY2d6Qy1iLW9YV0xtX0VMVHRyeU9VdGpVbHVZR1FVT2M5ZzV2b3VTcGc2SlM1b3dOTg?oc=5"
+        },
+        {
+          "title": "黄金回升至3560美元附近，美联储纪要偏鹰与年末流动性切换角力",
+          "source": "Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xelMxSHVOSk1wa3Zac1M3UkRhdXp4eWRRTVJhYktEZnRWUVEyUVNHVzV1QUhZdHltX3Z2cmFmcXBCb09MaTdPWHBZc3FfOWwwNUgzcmhuX19MVVIt?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "currency",
+      "label": "美元与人民币",
+      "headline_count": 2,
+      "macro_path": "美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好",
+      "a_share_lens": "外资敏感权重、航空造纸、出口链与离岸中国资产",
+      "watch": [
+        {
+          "code": "DXY",
+          "label": "美元指数",
+          "value": "107.44 / -0.03%",
+          "state": "fresh"
+        },
+        {
+          "code": "USDCNH",
+          "label": "USD/CNH",
+          "value": "6.6681 / -0.01%",
+          "state": "fresh"
+        },
+        {
+          "code": "A50",
+          "label": "富时A50",
+          "value": "12,824.20 / -0.39%",
+          "state": "fresh"
+        }
+      ],
+      "invalidation": "失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。",
+      "headlines": [
+        {
           "title": "黄金回升至3560美元附近，美联储纪要偏鹰与年末流动性切换角力",
           "source": "Moomoo",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xelMxSHVOSk1wa3Zac1M3UkRhdXp4eWRRTVJhYktEZnRWUVEyUVNHVzV1QUhZdHltX3Z2cmFmcXBCb09MaTdPWHBZc3FfOWwwNUgzcmhuX19MVVIt?oc=5"
         },
         {
-          "title": "长江证券：黄金牛市尚未终结，2027年一季度或筑底，布局不必等美联储降息-yeeyi",
-          "source": "yeeyi",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qdFZQdHczRUtRUFp4dExlTG1LMVd2TWM5Z3U1RTFTUmRyV0szMXo0Nko0am1aQlZ3NG5VTWV2ZUJqRzZGTkVhV2RoczZsMUNuZ2h0Uk5n?oc=5"
+          "title": "波场TRON行业周报：圣诞行情暂缓市场跌势，量子威胁下降BTC冲击5万美元大关",
+          "source": "PANews",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zSWtmY2VrS2ZzSGdpa25xWnQtNUE3WjVBQm1Bd3RPMmNlenZDdXZ2WWZ0UTFvQjdveDFqb3RXeXRSQW1fYl82c2FlLUYxQkx5RXpHejNlcTJha2NGaTBXQlprMVJJY0EtUmpValFlb2t4QWNMOXNjQ1h4THRiRmc?oc=5"
         }
       ]
     },
@@ -212,44 +252,9 @@
       "invalidation": "失效条件：若纳指走弱、A50 不确认或长端利率继续上行，主题热度不等于趋势。",
       "headlines": [
         {
-          "title": "战火、AI黑客以及大国科技博弈！2027年三大风险压顶美股，“美联储兜底”信仰恐遭颠覆",
-          "source": "新浪财经",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jWnhPbElUOTRSTlBCX3cyRDd0ejI5SDBfampFclFTbzg3YVZsekx2Ykx5SDZtclBfM2lMd0gwZmlSUzFkenJjNHVfM0k5SVpQMURfNVVqVUh5eGxfelJuN1NfZElwZjhGeEpwYkZTQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "currency",
-      "label": "美元与人民币",
-      "headline_count": 1,
-      "macro_path": "美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好",
-      "a_share_lens": "外资敏感权重、航空造纸、出口链与离岸中国资产",
-      "watch": [
-        {
-          "code": "DXY",
-          "label": "美元指数",
-          "value": "107.44 / -0.03%",
-          "state": "fresh"
-        },
-        {
-          "code": "USDCNH",
-          "label": "USD/CNH",
-          "value": "6.6681 / -0.01%",
-          "state": "fresh"
-        },
-        {
-          "code": "A50",
-          "label": "富时A50",
-          "value": "12,824.20 / -0.39%",
-          "state": "fresh"
-        }
-      ],
-      "invalidation": "失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。",
-      "headlines": [
-        {
-          "title": "黄金回升至3560美元附近，美联储纪要偏鹰与年末流动性切换角力",
-          "source": "Moomoo",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xelMxSHVOSk1wa3Zac1M3UkRhdXp4eWRRTVJhYktEZnRWUVEyUVNHVzV1QUhZdHltX3Z2cmFmcXBCb09MaTdPWHBZc3FfOWwwNUgzcmhuX19MVVIt?oc=5"
+          "title": "战火、AI黑客以及大国科技博弈！2027年三大风险压顶美股，“美联储兜底”信仰恐遭颠覆｜长桥证券",
+          "source": "Longbridge",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84R3lzbllDMXM4YjNYNWlDRFRaV3hLRVJkbHhBdWhFb3BxajFSdXdkZnViS20yZ3h6bnc1WVJxUE5BRFBqbmdpbWJ4czNENGpFTDdGZ1RR?oc=5"
         }
       ]
     }
